@@ -1,12 +1,120 @@
 {
-  "updated_at": "2026-11-28T07:43:51.889928+00:00",
-  "count": 22,
+  "updated_at": "2026-11-28T19:58:12.022792+00:00",
+  "count": 23,
   "counts": {
     "Fantasy NFL": 15,
     "Fantasy NBA": 5,
-    "Fantasy MLB": 2
+    "Fantasy MLB": 3
   },
   "articles": [
+    {
+      "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 12)",
+      "url": "https://www.fantasypros.com/2026/11/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-12-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-28T12:10:48+00:00",
+      "timestamp": 1795867848,
+      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
+    },
+    {
+      "title": "Tyler Herro: Won't play against OKC",
+      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T11:37:00+00:00",
+      "timestamp": 1795865820,
+      "summary": "Herro (foot) has been ruled out for Saturday's game against the Thunder. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tua Tagovailoa: Cut loose by Atlanta",
+      "url": "https://www.rotowire.com//football/player/tua-tagovailoa-14465",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-28T10:35:00+00:00",
+      "timestamp": 1795862100,
+      "summary": "The Falcons waived Tagovailoa on Saturday, Jonathan Jones of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Josh Giddey: Iffy to play Saturday",
+      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T10:23:00+00:00",
+      "timestamp": 1795861380,
+      "summary": "Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Colston Loveland: Avoids IR for now",
+      "url": "https://www.rotowire.com//football/player/colston-loveland-18460",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-28T10:19:00+00:00",
+      "timestamp": 1795861140,
+      "summary": "Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tetairoa McMillan: Will play Monday night",
+      "url": "https://www.rotowire.com//football/player/tetairoa-mcmillan-18547",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-28T09:32:00+00:00",
+      "timestamp": 1795858320,
+      "summary": "McMillan (foot) doesn't have an injury designation for Monday's game against Tampa Bay, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tyler Mahle: Back with Atlanta",
+      "url": "https://www.rotowire.com//baseball/player/tyler-mahle-14058",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-28T09:16:00+00:00",
+      "timestamp": 1795857360,
+      "summary": "Mahle signed a two-year, $40 million contract with Atlanta on Saturday, Grant McAuley of the Marietta Daily Journal reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tyler Higbee: Diagnosed with pulmonary contusion",
+      "url": "https://www.rotowire.com//football/player/tyler-higbee-10854",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-28T08:48:00+00:00",
+      "timestamp": 1795855680,
+      "summary": "Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't..."
+    },
+    {
+      "title": "Nikola Jokic: Just misses triple-double in Utah",
+      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T08:47:00+00:00",
+      "timestamp": 1795855620,
+      "summary": "Jokic closed with 17 points (7-19 FG, 2-3 3Pt, 1-2 FT), nine rebounds, 15 assists and two steals in 36 minutes during Friday's 120-107 victory over the Jazz. Visit RotoWire.com for more analysis..."
+    },
+    {
+      "title": "Davante Adams: Won't return for Week 13",
+      "url": "https://www.rotowire.com//football/player/davante-adams-9455",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-28T08:40:00+00:00",
+      "timestamp": 1795855200,
+      "summary": "The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports. Visit RotoWire.com for..."
+    },
+    {
+      "title": "Austin Reaves: Strong numbers in return to lineup",
+      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T08:29:00+00:00",
+      "timestamp": 1795854540,
+      "summary": "Reaves finished with 21 points (8-15 FG, 5-9 3Pt), eight rebounds and one assist across 36 minutes during Friday's 99-96 loss to the Spurs. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tyrese Haliburton: Recalled from G League",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-haliburton-5114",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T07:25:00+00:00",
+      "timestamp": 1795850700,
+      "summary": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report. Visit RotoWire.com for more analysis on this update."
+    },
     {
       "title": "Fantasy Football Week 12 Player Grades & Start/Sit Advice (2026)",
       "url": "https://www.fantasypros.com/2026/11/fantasy-football-week-12-player-grades-start-sit-advice-2026/",
@@ -53,51 +161,6 @@
       "summary": "The Diamondbacks acquired Davis from the Pirates on Friday in exchange for Tim Tawa, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Victor Wembanyama: Posts double-double Friday",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-27T10:00:00+00:00",
-      "timestamp": 1795773600,
-      "summary": "Wembanyama posted 25 points (10-25 FG, 2-5 3Pt, 3-8 FT), 16 rebounds, two assists, four steals and two blocks across 35 minutes in Friday's 99-96 win over the Lakers. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Joel Embiid: Won't play Saturday",
-      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-27T09:48:00+00:00",
-      "timestamp": 1795772880,
-      "summary": "Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "LeBron James: Won't play Saturday",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-27T09:46:00+00:00",
-      "timestamp": 1795772760,
-      "summary": "James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Luka Doncic: Struggles from deep in loss",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-27T09:41:00+00:00",
-      "timestamp": 1795772460,
-      "summary": "Doncic registered 31 points (14-31 FG, 1-13 3Pt, 2-3 FT), six rebounds, eight assists and three steals over 38 minutes during Friday's 99-96 loss to the Spurs. Visit RotoWire.com for more analysis..."
-    },
-    {
-      "title": "Yaxel Lendeborg: Leads GS in scoring in loss",
-      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-27T09:29:00+00:00",
-      "timestamp": 1795771740,
-      "summary": "Lendeborg finished with 18 points (5-14 FG, 1-4 3Pt, 7-9 FT), seven rebounds, two assists, a steal and two blocks across 30 minutes in Friday's 116-94 loss to the Trail Blazers. Visit RotoWire.com..."
-    },
-    {
       "title": "Fantasy Football Week 12 Rankings (2026)",
       "url": "https://www.fantasypros.com/2026/11/fantasy-football-week-12-rankings-2026/",
       "source": "FantasyPros",
@@ -105,51 +168,6 @@
       "published": "2026-11-27T08:15:36+00:00",
       "timestamp": 1795767336,
       "summary": "Set your lineup with our Week 12 fantasy football rankings for the 2026 NFL season. Our analysts break down the rankings by position, with half-PPR tiers for quarterbacks, running backs, wide..."
-    },
-    {
-      "title": "Michael Pittman: Just one catch in return to lineup",
-      "url": "https://www.rotowire.com//football/player/michael-pittman-14378",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T04:54:00+00:00",
-      "timestamp": 1795755240,
-      "summary": "Pittman caught one of two targets for seven yards in Friday's 27-5 win over the Broncos. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "DK Metcalf: Finds end zone against Broncos",
-      "url": "https://www.rotowire.com//football/player/dk-metcalf-13424",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T04:27:00+00:00",
-      "timestamp": 1795753620,
-      "summary": "Metcalf caught three of four targets for 36 yards and a touchdown in Friday's 27-5 win over Denver. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Rico Dowdle: Leading rusher in Week 12 win",
-      "url": "https://www.rotowire.com//football/player/rico-dowdle-14657",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T04:22:00+00:00",
-      "timestamp": 1795753320,
-      "summary": "Dowdle carried the ball 11 times for 71 yards in Friday's 27-5 win over the Broncos. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jaylen Warren: Held in check against Denver",
-      "url": "https://www.rotowire.com//football/player/jaylen-warren-15984",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T04:18:00+00:00",
-      "timestamp": 1795753080,
-      "summary": "Warren carried the ball 20 times for 46 yards and caught one of two targets for zero yards in Friday's 27-5 win over the Broncos. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Mason Rudolph: Avoids mistakes in Friday's win",
-      "url": "https://www.rotowire.com//football/player/mason-rudolph-12629",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T04:12:00+00:00",
-      "timestamp": 1795752720,
-      "summary": "Rudolph completed nine of 15 passes for 142 yards and a touchdown in Friday's 27-5 win over the Broncos. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Jazz Chisholm: Agrees to terms with Toronto",
@@ -195,15 +213,6 @@
       "published": "2026-11-26T11:53:41+00:00",
       "timestamp": 1795694021,
       "summary": "NFL action began on Wednesday. Three games are on Thanksgiving, and another is on Black Friday. As a result, even with zero teams on a bye, Sunday's NFL DFS main slate features nine games, and..."
-    },
-    {
-      "title": "16 Injuries to Know for Week 12 (2026 Fantasy Football)",
-      "url": "https://www.fantasypros.com/2026/11/16-injuries-to-know-for-week-12-2026-fantasy-football/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-26T11:53:23+00:00",
-      "timestamp": 1795694003,
-      "summary": "Every week, fantasy football matchups are won and lost based on who's available. Below are some of the bigger names on this week's injury report, along with what to expect. Waiver Wire Advice..."
     }
   ]
 }
