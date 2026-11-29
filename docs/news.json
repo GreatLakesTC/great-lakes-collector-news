@@ -1,27 +1,76 @@
 {
-  "updated_at": "2026-11-28T20:06:25.270504+00:00",
+  "updated_at": "2026-11-29T07:29:53.217362+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Twins, versatile veteran Sosa agree to 2-year contract (source)",
+      "url": "https://www.mlb.com/news/edmundo-sosa-twins-contract",
+      "source": "MLB",
+      "published": "Sun, 29 Nov 2026 05:08:00 GMT",
+      "timestamp": 1795928880.0
+    },
+    {
+      "title": "A 2026 performance from each team to be thankful for",
+      "url": "https://www.mlb.com/news/best-2026-performance-from-each-mlb-team",
+      "source": "MLB",
+      "published": "Sun, 29 Nov 2026 03:09:30 GMT",
+      "timestamp": 1795921770.0
+    },
+    {
+      "title": "How will AL champs' rotation stack up for 2027?",
+      "url": "https://www.mlb.com/news/rays-rotation-outlook-for-2027",
+      "source": "MLB",
+      "published": "Sun, 29 Nov 2026 00:34:03 GMT",
+      "timestamp": 1795912443.0
+    },
+    {
+      "title": "Mets secure Benge with 8-year, $130M extension (source)",
+      "url": "https://www.mlb.com/news/carson-benge-mets-extension",
+      "source": "MLB",
+      "published": "Sun, 29 Nov 2026 00:15:00 GMT",
+      "timestamp": 1795911300.0
+    },
+    {
+      "title": "Carson Benge agrees to eight-year, $130 million extension as Mets lock up another young outfielder, per report",
+      "url": "https://www.cbssports.com/mlb/news/carson-benge-new-york-mets-contract-extension/",
+      "source": "CBS MLB",
+      "published": "Sat, 28 Nov 2026 23:25:21 +0000",
+      "timestamp": 1795908321.0
+    },
     {
       "title": "2026-27 MLB free agent tracker: Pre-Thanksgiving frenzy finds new homes for Skubal, Rogers, Peralta, more",
       "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
       "source": "CBS MLB",
-      "published": "Sat, 28 Nov 2026 19:51:28 +0000",
-      "timestamp": 1795895488.0
+      "published": "Sat, 28 Nov 2026 22:29:48 +0000",
+      "timestamp": 1795904988.0
     },
     {
-      "title": "Tyler Mahle re-signs with Braves, will resume key role in Atlanta's rotation on two-year, $40 million deal",
-      "url": "https://www.cbssports.com/mlb/news/tyler-mahle-braves-contract-mlb-free-agency/",
+      "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal, per reports",
+      "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
       "source": "CBS MLB",
-      "published": "Sat, 28 Nov 2026 17:46:21 +0000",
-      "timestamp": 1795887981.0
+      "published": "Sat, 28 Nov 2026 22:20:45 +0000",
+      "timestamp": 1795904445.0
     },
     {
-      "title": "Which righty starter could balance Red Sox's rotation?",
-      "url": "https://www.mlb.com/news/red-sox-options-for-right-handed-starters-on-free-agent-market",
+      "title": "Caleb Holt - 2026-27 Panini Instant NIL College Basketball",
+      "url": "https://insider.cards/story/caleb-holt-2026-27-panini-instant-nil-college-basketball-cb662a/",
+      "source": "Hobby",
+      "published": "Sat, 28 Nov 2026 21:31:32 +0000",
+      "timestamp": 1795901492.0
+    },
+    {
+      "title": "This rookie had one of the best seasons by any reliever in 2026. Here's how he did it",
+      "url": "https://www.mlb.com/news/bradgley-rodriguez-2026-analysis",
       "source": "MLB",
-      "published": "Sat, 28 Nov 2026 17:11:00 GMT",
-      "timestamp": 1795885860.0
+      "published": "Sat, 28 Nov 2026 21:01:00 GMT",
+      "timestamp": 1795899660.0
+    },
+    {
+      "title": "2026 Topps Inception Football – First Day Issue",
+      "url": "https://insider.cards/story/2026-topps-inception-football-first-day-issue-1daf0a/",
+      "source": "Hobby",
+      "published": "Sat, 28 Nov 2026 16:58:02 +0000",
+      "timestamp": 1795885082.0
     },
     {
       "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
@@ -29,6 +78,20 @@
       "source": "CBS NBA",
       "published": "Sat, 28 Nov 2026 13:58:31 +0000",
       "timestamp": 1795874311.0
+    },
+    {
+      "title": "Harry Kane - 2026 Panini Instant All-Time England Appearance Record: 126 Caps - Blue /99",
+      "url": "https://insider.cards/story/harry-kane-2026-panini-instant-all-time-england-appearance-record-126-e37b67/",
+      "source": "Hobby",
+      "published": "Sat, 28 Nov 2026 09:02:57 +0000",
+      "timestamp": 1795856577.0
+    },
+    {
+      "title": "10-Card 2025 Panini Instant Unrivaled Championship Set",
+      "url": "https://insider.cards/story/10-card-2025-panini-instant-unrivaled-championship-set-608a3d/",
+      "source": "Hobby",
+      "published": "Sat, 28 Nov 2026 08:34:11 +0000",
+      "timestamp": 1795854851.0
     },
     {
       "title": "Emmett Mosley V - 2026 Panini Instant NIL College Football",
@@ -59,60 +122,11 @@
       "timestamp": 1795835201.0
     },
     {
-      "title": "These milestones made 2026 a season to remember",
-      "url": "https://www.mlb.com/news/mlb-milestones-2026",
-      "source": "MLB",
-      "published": "Sat, 28 Nov 2026 02:38:52 GMT",
-      "timestamp": 1795833532.0
-    },
-    {
       "title": "NFL Week 12 injury report: Brock Purdy, Justin Herbert out as QB health dwindles across league",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/",
       "source": "CBS NFL",
       "published": "Sat, 28 Nov 2026 02:36:32 +0000",
       "timestamp": 1795833392.0
-    },
-    {
-      "title": "Alex Yankowski - 2026 Panini Instant World of Outlaws #3",
-      "url": "https://insider.cards/story/alex-yankowski-2026-panini-instant-world-of-outlaws-3-5484e7/",
-      "source": "Hobby",
-      "published": "Sat, 28 Nov 2026 02:09:57 +0000",
-      "timestamp": 1795831797.0
-    },
-    {
-      "title": "Colton Joseph - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/colton-joseph-2026-panini-instant-nil-college-football-ec30c8/",
-      "source": "Hobby",
-      "published": "Sat, 28 Nov 2026 02:09:55 +0000",
-      "timestamp": 1795831795.0
-    },
-    {
-      "title": "Drake Lindsey - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/drake-lindsey-2026-panini-instant-nil-college-football-968cf9/",
-      "source": "Hobby",
-      "published": "Sat, 28 Nov 2026 02:09:54 +0000",
-      "timestamp": 1795831794.0
-    },
-    {
-      "title": "Jadan Baugh - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/jadan-baugh-2026-panini-instant-nil-college-football-b85f98/",
-      "source": "Hobby",
-      "published": "Sat, 28 Nov 2026 02:09:54 +0000",
-      "timestamp": 1795831794.0
-    },
-    {
-      "title": "Panini Shockingly Announces Marvel and Disney Prizm Sets",
-      "url": "https://insider.cards/story/panini-shockingly-announces-marvel-and-disney-prizm-sets-19996c/",
-      "source": "Hobby",
-      "published": "Fri, 27 Nov 2026 23:37:54 +0000",
-      "timestamp": 1795822674.0
-    },
-    {
-      "title": "2026 Topps Holiday Baseball Advent Calendar: Buying Vs Topps Holiday Boxes",
-      "url": "https://insider.cards/story/2026-topps-holiday-baseball-advent-calendar-should-you-buy-over-topps-6d0448/",
-      "source": "Hobby",
-      "published": "Fri, 27 Nov 2026 22:37:13 +0000",
-      "timestamp": 1795819033.0
     },
     {
       "title": "Jaguars lose WR Parker Washington, RB Bhayshul Tuten to injury as playoffs draw near",
@@ -134,20 +148,6 @@
       "source": "CBS MLB",
       "published": "Fri, 27 Nov 2026 21:31:11 +0000",
       "timestamp": 1795815071.0
-    },
-    {
-      "title": "Sato already had some Cubs connections before signing 6-year contract",
-      "url": "https://www.mlb.com/news/teruaki-sato-prior-cubs-connections-before-contract",
-      "source": "MLB",
-      "published": "Fri, 27 Nov 2026 20:49:53 GMT",
-      "timestamp": 1795812593.0
-    },
-    {
-      "title": "D-backs trade for 2021's No. 1 overall Draft pick, send utility man to Pirates",
-      "url": "https://www.mlb.com/news/henry-davis-traded-to-d-backs-for-tim-tawa",
-      "source": "MLB",
-      "published": "Fri, 27 Nov 2026 20:09:00 GMT",
-      "timestamp": 1795810140.0
     },
     {
       "title": "How Shohei Ohtani and the Dodgers are handling his two-way status after injury-riddled 2026 season",
@@ -178,13 +178,6 @@
       "timestamp": 1795801554.0
     },
     {
-      "title": "Collect the Top Rookie Cards in 2026 Topps Chrome® Update Series Baseball",
-      "url": "https://insider.cards/story/collect-the-top-rookie-cards-in-2026-topps-chrome-update-series-baseball-b9456d/",
-      "source": "Hobby",
-      "published": "Fri, 27 Nov 2026 17:16:45 +0000",
-      "timestamp": 1795799805.0
-    },
-    {
       "title": "Week 12 bold predictions: Vikings set season sack record, J.J. McCarthy has best game of career",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-12-bold-predictions-vikings-sack-record-j-j-mccarthy-giants/",
       "source": "CBS NFL",
@@ -197,6 +190,13 @@
       "source": "CBS MLB",
       "published": "Fri, 27 Nov 2026 14:58:22 +0000",
       "timestamp": 1795791502.0
+    },
+    {
+      "title": "Each MLB club's best prospect acquired via trade",
+      "url": "https://www.mlb.com/news/best-prospects-who-were-trade-acquisitions",
+      "source": "MLB",
+      "published": "Thu, 26 Nov 2026 00:00:00 GMT",
+      "timestamp": 1795651200.0
     },
     {
       "title": "Padres add World Series standout reliever JoJo Romero as San Diego bulks up bullpen again, per report",
