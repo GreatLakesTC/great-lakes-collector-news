@@ -1,12 +1,21 @@
 {
-  "updated_at": "2026-11-28T19:58:12.022792+00:00",
-  "count": 23,
+  "updated_at": "2026-11-29T07:20:55.600274+00:00",
+  "count": 25,
   "counts": {
     "Fantasy NFL": 15,
     "Fantasy NBA": 5,
-    "Fantasy MLB": 3
+    "Fantasy MLB": 5
   },
   "articles": [
+    {
+      "title": "5 Fantasy Football Waiver Wire Stashes: Week 12 (2026)",
+      "url": "https://www.fantasypros.com/2026/11/5-fantasy-football-waiver-wire-stashes-week-12-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-28T21:39:07+00:00",
+      "timestamp": 1795901947,
+      "summary": "As we head into Week 12, one smart strategy is to stash players before Sunday's games. That way, you can get ahead of next week's fantasy football waiver wire rush. That's where this article comes..."
+    },
     {
       "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 12)",
       "url": "https://www.fantasypros.com/2026/11/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-12-2026/",
@@ -17,15 +26,6 @@
       "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
     },
     {
-      "title": "Tyler Herro: Won't play against OKC",
-      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-28T11:37:00+00:00",
-      "timestamp": 1795865820,
-      "summary": "Herro (foot) has been ruled out for Saturday's game against the Thunder. Visit RotoWire.com for more analysis on this update."
-    },
-    {
       "title": "Tua Tagovailoa: Cut loose by Atlanta",
       "url": "https://www.rotowire.com//football/player/tua-tagovailoa-14465",
       "source": "RotoWire",
@@ -33,15 +33,6 @@
       "published": "2026-11-28T10:35:00+00:00",
       "timestamp": 1795862100,
       "summary": "The Falcons waived Tagovailoa on Saturday, Jonathan Jones of The Athletic reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Josh Giddey: Iffy to play Saturday",
-      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-28T10:23:00+00:00",
-      "timestamp": 1795861380,
-      "summary": "Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Colston Loveland: Avoids IR for now",
@@ -71,49 +62,94 @@
       "summary": "Mahle signed a two-year, $40 million contract with Atlanta on Saturday, Grant McAuley of the Marietta Daily Journal reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Tyler Higbee: Diagnosed with pulmonary contusion",
-      "url": "https://www.rotowire.com//football/player/tyler-higbee-10854",
+      "title": "Tyrese Maxey: Underwhelms in blowout loss",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T08:43:00+00:00",
+      "timestamp": 1795855380,
+      "summary": "Maxey ended with 17 points (6-15 FG, 2-5 3Pt, 3-3 FT), two rebounds and seven assists over 26 minutes in Saturday's 131-93 loss to Houston. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Amen Thompson: Scores 20 points in blowout win",
+      "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T08:28:00+00:00",
+      "timestamp": 1795854480,
+      "summary": "Thompson finished with 20 points (8-11 FG, 0-1 3Pt, 4-5 FT), five rebounds, five assists and one steal across 26 minutes in Saturday's 131-93 victory over Philadelphia. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Edmundo Sosa: Inks two-year, $17.5M deal with Twins",
+      "url": "https://www.rotowire.com//baseball/player/edmundo-sosa-14026",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-28T08:27:00+00:00",
+      "timestamp": 1795854420,
+      "summary": "The Twins and Sosa agreed to terms on a two-year, $17.5 million contract Saturday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Kel'el Ware: Delivers career-best scoring effort",
+      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T07:57:00+00:00",
+      "timestamp": 1795852620,
+      "summary": "Ware finished with 30 points (12-16 FG, 2-4 3Pt, 4-7 FT), 13 rebounds, one assist, one steal and one block across 31 minutes in Saturday's 119-111 win over the Thunder. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Shai Gilgeous-Alexander: Paces OKC with 31 points",
+      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T07:43:00+00:00",
+      "timestamp": 1795851780,
+      "summary": "Gilgeous-Alexander recorded 31 points (13-27 FG, 4-7 3Pt, 1-2 FT), one rebound and eight assists across 35 minutes during Saturday's 119-111 loss to Milwaukee. Visit RotoWire.com for more analysis..."
+    },
+    {
+      "title": "Ivica Zubac: Pulls down 16 rebounds in loss",
+      "url": "https://www.rotowire.com//basketball/player/ivica-zubac-3888",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-28T07:41:00+00:00",
+      "timestamp": 1795851660,
+      "summary": "Zubac recorded 14 points (5-10 FG, 4-4 FT), 16 rebounds and four assists across 34 minutes during Saturday's 108-107 loss to the Bulls. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Carson Benge: Lands eight-year extension",
+      "url": "https://www.rotowire.com//baseball/player/carson-benge-19509",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-28T03:09:00+00:00",
+      "timestamp": 1795835340,
+      "summary": "Benge signed an eight-year, $130 million contract extension with the Mets on Saturday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "J.K. Dobbins: Has suspension lifted",
+      "url": "https://www.rotowire.com//football/player/jk-dobbins-14418",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-11-28T08:48:00+00:00",
-      "timestamp": 1795855680,
-      "summary": "Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't..."
+      "published": "2026-11-28T02:10:00+00:00",
+      "timestamp": 1795831800,
+      "summary": "The Broncos lifted Dobbins' (personal) suspension Saturday, Parker Gabriel of The Denver Postl reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Nikola Jokic: Just misses triple-double in Utah",
-      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
+      "title": "Adrian Morejon: Inks five-year deal with TOR",
+      "url": "https://www.rotowire.com//baseball/player/adrian-morejon-14068",
       "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-28T08:47:00+00:00",
-      "timestamp": 1795855620,
-      "summary": "Jokic closed with 17 points (7-19 FG, 2-3 3Pt, 1-2 FT), nine rebounds, 15 assists and two steals in 36 minutes during Friday's 120-107 victory over the Jazz. Visit RotoWire.com for more analysis..."
+      "sport": "Fantasy MLB",
+      "published": "2026-11-28T02:07:00+00:00",
+      "timestamp": 1795831620,
+      "summary": "Morejon signed a five-year, $115 million contract with the Blue Jays on Saturday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Davante Adams: Won't return for Week 13",
-      "url": "https://www.rotowire.com//football/player/davante-adams-9455",
+      "title": "A.J. Brown: Placed on injured reserve",
+      "url": "https://www.rotowire.com//football/player/aj-brown-13432",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-11-28T08:40:00+00:00",
-      "timestamp": 1795855200,
-      "summary": "The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Austin Reaves: Strong numbers in return to lineup",
-      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-28T08:29:00+00:00",
-      "timestamp": 1795854540,
-      "summary": "Reaves finished with 21 points (8-15 FG, 5-9 3Pt), eight rebounds and one assist across 36 minutes during Friday's 99-96 loss to the Spurs. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Tyrese Haliburton: Recalled from G League",
-      "url": "https://www.rotowire.com//basketball/player/tyrese-haliburton-5114",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-28T07:25:00+00:00",
-      "timestamp": 1795850700,
-      "summary": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-11-28T01:13:00+00:00",
+      "timestamp": 1795828380,
+      "summary": "The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Fantasy Football Week 12 Player Grades & Start/Sit Advice (2026)",
@@ -150,15 +186,6 @@
       "published": "2026-11-27T12:03:38+00:00",
       "timestamp": 1795781018,
       "summary": "My fantasy football bold predictions produced a winner last week, bringing my season record to 8-24-1. My record isn't where I'd like it, but last week's winner was a no-doubter. I predicted the..."
-    },
-    {
-      "title": "Henry Davis: Shipped to Arizona in trade",
-      "url": "https://www.rotowire.com//baseball/player/henry-davis-17301",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-27T10:55:00+00:00",
-      "timestamp": 1795776900,
-      "summary": "The Diamondbacks acquired Davis from the Pirates on Friday in exchange for Tim Tawa, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Fantasy Football Week 12 Rankings (2026)",
@@ -204,15 +231,6 @@
       "published": "2026-11-26T11:53:59+00:00",
       "timestamp": 1795694039,
       "summary": "FantasyPros publishes approximately 7.7 million pieces of weekly fantasy football content to help you win your league and eventually take home fantasy gold. It can be difficult to read such a vast..."
-    },
-    {
-      "title": "NFL DFS Lineup Advice: Picks & Predictions (Week 12)",
-      "url": "https://www.fantasypros.com/2026/11/nfl-dfs-lineup-advice-picks-predictions-week-12-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-26T11:53:41+00:00",
-      "timestamp": 1795694021,
-      "summary": "NFL action began on Wednesday. Three games are on Thanksgiving, and another is on Black Friday. As a result, even with zero teams on a bye, Sunday's NFL DFS main slate features nine games, and..."
     }
   ]
 }
