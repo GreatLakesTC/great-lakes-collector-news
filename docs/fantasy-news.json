@@ -1,12 +1,21 @@
 {
-  "updated_at": "2026-11-29T20:28:15.000916+00:00",
-  "count": 24,
+  "updated_at": "2026-11-30T08:12:42.802641+00:00",
+  "count": 25,
   "counts": {
-    "Fantasy NFL": 14,
+    "Fantasy NFL": 15,
     "Fantasy NBA": 5,
     "Fantasy MLB": 5
   },
   "articles": [
+    {
+      "title": "Week 13 Early Waiver Wire Additions (2026 Fantasy Football)",
+      "url": "https://www.fantasypros.com/2026/11/week-13-early-waiver-wire-additions-2026-fantasy-football/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-29T22:30:08+00:00",
+      "timestamp": 1795991408,
+      "summary": "Welcome back, and Happy Thanksgiving! We're in the playoff (or avoiding the Loser Bowl) push in your fantasy league now. The best early Week 13 waiver wire pickups are Joe Milton, Anthony..."
+    },
     {
       "title": "Fantasy Football Week 12 Player Grades & Start/Sit Advice (2026)",
       "url": "https://www.fantasypros.com/2026/11/fantasy-football-week-12-player-grades-start-sit-advice-2026/",
@@ -15,15 +24,6 @@
       "published": "2026-11-29T13:05:23+00:00",
       "timestamp": 1795957523,
       "summary": "Welcome to Week 12, friends. As always, we're here to provide you with some fantasy football Quick Grades (or Start/Sit Grades, if you prefer) for the week. We tappedÂ our consensus projections..."
-    },
-    {
-      "title": "Malik Washington: Won't return Sunday",
-      "url": "https://www.rotowire.com//football/player/malik-washington-17863",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-29T12:19:00+00:00",
-      "timestamp": 1795954740,
-      "summary": "Washington (knee) won't return to Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "The Primer: Week 12 Edition (2026 Fantasy Football)",
@@ -53,103 +53,139 @@
       "summary": "Set your lineup with our 2026 Week 12 fantasy football rankings from the most accurate experts. Whether you're weighing two flex options or looking for a replacement for an injured starter, these..."
     },
     {
-      "title": "Tyler Shough: Returns to Sunday's contest",
-      "url": "https://www.rotowire.com//football/player/tyler-shough-17037",
+      "title": "Shedeur Sanders: Likely to start after Watson's injury",
+      "url": "https://www.rotowire.com//football/player/shedeur-sanders-18479",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-11-29T12:13:00+00:00",
-      "timestamp": 1795954380,
-      "summary": "Shough (right shoulder) returned to Sunday's game in Cincinnati, Jay Morrison of SI.com reports. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-11-29T09:43:00+00:00",
+      "timestamp": 1795945380,
+      "summary": "Sanders didn't complete his only pass in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Kenneth Walker: On the practice field Sunday",
-      "url": "https://www.rotowire.com//football/player/kenneth-walker-15909",
+      "title": "KC Concepcion: Five catches as Watson goes down",
+      "url": "https://www.rotowire.com//football/player/kc-concepcion-19242",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-11-29T12:10:00+00:00",
-      "timestamp": 1795954200,
-      "summary": "Walker (groin) participated in Sunday's practice, according to Pete Sweeney of the Kansas City Star. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-11-29T09:42:00+00:00",
+      "timestamp": 1795945320,
+      "summary": "Concepcion caught five of eight targets for 62 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Jaylon Tyson: Enters starting lineup Sunday",
-      "url": "https://www.rotowire.com//basketball/player/jaylon-tyson-6277",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T12:10:00+00:00",
-      "timestamp": 1795954200,
-      "summary": "Tyson will start Sunday's game against the Heat. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Keldon Johnson: Good to go Sunday",
-      "url": "https://www.rotowire.com//basketball/player/keldon-johnson-4782",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T12:05:00+00:00",
-      "timestamp": 1795953900,
-      "summary": "Johnson (knee) is available for Sunday's game against the Celtics. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Mike Evans: Active for Sunday's game",
-      "url": "https://www.rotowire.com//football/player/mike-evans-9253",
+      "title": "Jerry Jeudy: Scores first TD of 2026 while Boston sits",
+      "url": "https://www.rotowire.com//football/player/jerry-jeudy-14458",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-11-29T11:58:00+00:00",
-      "timestamp": 1795953480,
-      "summary": "Evans (Achilles) is listed as active Sunday against the Seahawks. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-11-29T09:41:00+00:00",
+      "timestamp": 1795945260,
+      "summary": "Jeudy caught five of eight targets for 70 yards and a touchdown in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Zach LaVine: Ruled out Sunday",
-      "url": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
+      "title": "Harold Fannin: Six catches in loss on SNF",
+      "url": "https://www.rotowire.com//football/player/harold-fannin-18472",
       "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T11:50:00+00:00",
-      "timestamp": 1795953000,
-      "summary": "LaVine (knee) has been ruled out for Sunday's game against Minnesota. Visit RotoWire.com for more analysis on this update."
+      "sport": "Fantasy NFL",
+      "published": "2026-11-29T09:39:00+00:00",
+      "timestamp": 1795945140,
+      "summary": "Fannin caught six of seven targets for 52 yards and rushed once for minus-3 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Mitchell Robinson: Out again with illness",
-      "url": "https://www.rotowire.com//basketball/player/mitchell-robinson-4426",
+      "title": "Quinshon Judkins: Remains inefficient in Week 12 loss",
+      "url": "https://www.rotowire.com//football/player/quinshon-judkins-18516",
       "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T11:38:00+00:00",
-      "timestamp": 1795952280,
-      "summary": "Robinson (illness) has been ruled out for Sunday's game against the Spurs, Zack Cox of the Boston Herald reports. Visit RotoWire.com for more analysis on this update."
+      "sport": "Fantasy NFL",
+      "published": "2026-11-29T09:38:00+00:00",
+      "timestamp": 1795945080,
+      "summary": "Judkins rushed 12 times for 42 yards and caught both of his targets for 24 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Dylan Harper: Coming off bench again Sunday",
-      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T11:32:00+00:00",
-      "timestamp": 1795951920,
-      "summary": "Spurs head coach Mitch Johnson said Harper will come off the bench again for Sunday's game against the Celtics, Bobby Krivitsky of Forbes.com reports. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "Cedric Mullins: Links up with Rangers",
-      "url": "https://www.rotowire.com//baseball/player/cedric-mullins-14740",
+      "title": "Kenley Jansen: Signs with San Francisco",
+      "url": "https://www.rotowire.com//baseball/player/kenley-jansen-11289",
       "source": "RotoWire",
       "sport": "Fantasy MLB",
-      "published": "2026-11-29T10:17:00+00:00",
-      "timestamp": 1795947420,
-      "summary": "Mullins agreed to a one-year, $3.75 million contract with the Rangers on Sunday, Ken Rosenthal of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-11-29T09:36:00+00:00",
+      "timestamp": 1795944960,
+      "summary": "The Giants agreed to terms on a one-year, $9 million deal with Jansen on Sunday, Alex Pavlovic of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Luke Raley: Signing with Texas",
-      "url": "https://www.rotowire.com//baseball/player/luke-raley-15646",
+      "title": "Ayo Dosunmu: Goes for 34 in win",
+      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
       "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-29T07:30:00+00:00",
-      "timestamp": 1795937400,
-      "summary": "Raley agreed to a one-year contract with the Rangers on Sunday, Jon Heyman of the New York Post reports. Visit RotoWire.com for more analysis on this update."
+      "sport": "Fantasy NBA",
+      "published": "2026-11-29T08:44:00+00:00",
+      "timestamp": 1795941840,
+      "summary": "Dosunmu recorded 34 points (14-20 FG, 4-7 3Pt, 2-2 FT), six rebounds, six assists and two steals in 37 minutes during Sunday's 116-98 win over the Kings. Visit RotoWire.com for more analysis on..."
     },
     {
-      "title": "Shota Imanaga: Heading to Rangers",
-      "url": "https://www.rotowire.com//baseball/player/shota-imanaga-18478",
+      "title": "Yaxel Lendeborg: Leads scoring effort",
+      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-29T08:38:00+00:00",
+      "timestamp": 1795941480,
+      "summary": "Lendeborg recorded 26 points (10-18 FG, 3-7 3Pt, 3-4 FT), eight rebounds and six assists in 38 minutes during Sunday's 105-103 win over the Clippers. Visit RotoWire.com for more analysis on this..."
+    },
+    {
+      "title": "Stephen Curry: Expected to return next week",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-29T08:27:00+00:00",
+      "timestamp": 1795940820,
+      "summary": "Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Shane Bieber: Joining San Diego",
+      "url": "https://www.rotowire.com//baseball/player/shane-bieber-14383",
       "source": "RotoWire",
       "sport": "Fantasy MLB",
-      "published": "2026-11-29T06:56:00+00:00",
-      "timestamp": 1795935360,
-      "summary": "Imanaga agreed to a three-year, $51 million contract with the Rangers on Sunday, Patrick Mooney of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-11-29T07:09:00+00:00",
+      "timestamp": 1795936140,
+      "summary": "The Padres agreed to terms on a contract with Bieber on Sunday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Fernando Tatis: Will get chance to play shortstop",
+      "url": "https://www.rotowire.com//baseball/player/fernando-tatis-14469",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-29T07:01:00+00:00",
+      "timestamp": 1795935660,
+      "summary": "Following the Padres' signing of Seiya Suzuki on Sunday, the team is expected to try Tatis at shortstop in 2027, Dennis Lin of The Athletic reports. Visit RotoWire.com for more analysis on this..."
+    },
+    {
+      "title": "Ty France: Agrees to deal to return to San Diego",
+      "url": "https://www.rotowire.com//baseball/player/ty-france-15038",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-29T06:53:00+00:00",
+      "timestamp": 1795935180,
+      "summary": "The Padres agreed to terms with France on a new contract Sunday, Mark Feinsand of MLB.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Alec Burleson: Lands $55M extension from St. Louis",
+      "url": "https://www.rotowire.com//baseball/player/alec-burleson-16770",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-29T06:45:00+00:00",
+      "timestamp": 1795934700,
+      "summary": "The Cardinals signed Burleson to a four-year, $55 million contract extension Sunday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Ja Morant: Posts double-double in return",
+      "url": "https://www.rotowire.com//basketball/player/ja-morant-4761",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-29T06:27:00+00:00",
+      "timestamp": 1795933620,
+      "summary": "Morant recorded 24 points (9-17 FG, 2-6 3Pt, 4-4 FT), 10 assists, three rebounds, one steal and a block in 28 minutes during Sunday's 112-109 win over the Pelicans. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Scottie Barnes: Goes for 41 in win",
+      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-29T06:20:00+00:00",
+      "timestamp": 1795933200,
+      "summary": "Barnes totaled 41 points (16-29 FG, 2-5 3Pt, 7-8 FT), 10 rebounds, four assists and a block in 37 minutes during Sunday's 118-105 win over the Nuggets. Visit RotoWire.com for more analysis on this..."
     },
     {
       "title": "5 Fantasy Football Waiver Wire Stashes: Week 12 (2026)",
@@ -168,24 +204,6 @@
       "published": "2026-11-28T12:10:48+00:00",
       "timestamp": 1795867848,
       "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
-    },
-    {
-      "title": "Edmundo Sosa: Inks two-year, $17.5M deal with Twins",
-      "url": "https://www.rotowire.com//baseball/player/edmundo-sosa-14026",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-28T08:27:00+00:00",
-      "timestamp": 1795854420,
-      "summary": "The Twins and Sosa agreed to terms on a two-year, $17.5 million contract Saturday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Carson Benge: Lands eight-year extension",
-      "url": "https://www.rotowire.com//baseball/player/carson-benge-19509",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-28T03:09:00+00:00",
-      "timestamp": 1795835340,
-      "summary": "Benge signed an eight-year, $130 million contract extension with the Mets on Saturday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Fantasy Football IDP Start/Sit Lineup Advice: Week 12 (2026)Â",
@@ -213,15 +231,6 @@
       "published": "2026-11-27T12:03:38+00:00",
       "timestamp": 1795781018,
       "summary": "My fantasy football bold predictions produced a winner last week, bringing my season record to 8-24-1. My record isn't where I'd like it, but last week's winner was a no-doubter. I predicted the..."
-    },
-    {
-      "title": "Fantasy Football Week 12 Rankings (2026)",
-      "url": "https://www.fantasypros.com/2026/11/fantasy-football-week-12-rankings-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T08:15:36+00:00",
-      "timestamp": 1795767336,
-      "summary": "Set your lineup with our Week 12 fantasy football rankings for the 2026 NFL season. Our analysts break down the rankings by position, with half-PPR tiers for quarterbacks, running backs, wide..."
     }
   ]
 }
