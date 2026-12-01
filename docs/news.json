@@ -1,55 +1,195 @@
 {
-  "updated_at": "2026-11-30T08:26:50.631464+00:00",
+  "updated_at": "2026-12-01T02:08:56.334522+00:00",
   "count": 30,
   "articles": [
     {
-      "title": "King returning to Padres on four-year, $108M deal (sources)",
-      "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "title": "Antonetti 'elated' with deals for Bubic, Griffin as rotation looks to be strength",
+      "url": "https://www.mlb.com/news/guardians-rotation-picture-after-signing-kris-bubic-foster-griffin",
       "source": "MLB",
-      "published": "Mon, 30 Nov 2026 05:51:00 GMT",
-      "timestamp": 1796017860.0
+      "published": "Mon, 30 Nov 2026 23:50:55 GMT",
+      "timestamp": 1796082655.0
     },
     {
-      "title": "Deshaun Watson injury: Browns quarterback carted off with apparent leg injury late in loss to Raiders",
-      "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
+      "title": "Seahawks' Mike Macdonald makes decision on starting QB; pushes back on idea of firing OC Brian Fleury",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-mike-macdonald-makes-decision-starting-qb/",
       "source": "CBS NFL",
-      "published": "Mon, 30 Nov 2026 05:09:42 +0000",
-      "timestamp": 1796015382.0
+      "published": "Mon, 30 Nov 2026 23:42:58 +0000",
+      "timestamp": 1796082178.0
     },
     {
-      "title": "Burleson agrees to extension with Cardinals (source)",
-      "url": "https://www.mlb.com/news/alec-burleson-st-louis-cardinals-extension",
+      "title": "Rays ink ace Rasmussen to 3-year extension",
+      "url": "https://www.mlb.com/news/drew-rasmussen-rays-extension",
       "source": "MLB",
-      "published": "Mon, 30 Nov 2026 03:18:00 GMT",
-      "timestamp": 1796008680.0
+      "published": "Mon, 30 Nov 2026 23:37:00 GMT",
+      "timestamp": 1796081820.0
     },
     {
-      "title": "2026-27 MLB free agent tracker: Yankees add Luis Arraez; Padres splurge with Seiya Suzuki, Michael King",
+      "title": "'A good week for the Stephenson family': Catcher re-signs with Reds, welcomes daughter",
+      "url": "https://www.mlb.com/news/tyler-stephenson-re-signs-with-reds",
+      "source": "MLB",
+      "published": "Mon, 30 Nov 2026 23:23:29 GMT",
+      "timestamp": 1796081009.0
+    },
+    {
+      "title": "Phillies add Gleyber Torres on $12 million contract: What that could mean for Aidan Miller, Trea Turner, more",
+      "url": "https://www.cbssports.com/mlb/news/phillies-gleyber-torres-free-agency-contract-infield-aidan-miller-trea-turner/",
+      "source": "CBS MLB",
+      "published": "Mon, 30 Nov 2026 23:05:26 +0000",
+      "timestamp": 1796079926.0
+    },
+    {
+      "title": "Rays add Boyd to rotation on 1-year contract, reunite with Littell on Minors deal (source)",
+      "url": "https://www.mlb.com/news/matthew-boyd-rays-contract",
+      "source": "MLB",
+      "published": "Mon, 30 Nov 2026 22:53:00 GMT",
+      "timestamp": 1796079180.0
+    },
+    {
+      "title": "2026-27 MLB free agent tracker: Frenzy continues for Dodgers, Phillies, more as lockout nears",
       "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
       "source": "CBS MLB",
-      "published": "Mon, 30 Nov 2026 03:16:39 +0000",
-      "timestamp": 1796008599.0
+      "published": "Mon, 30 Nov 2026 22:46:11 +0000",
+      "timestamp": 1796078771.0
     },
     {
-      "title": "Every team's longest home run of 2026",
-      "url": "https://www.mlb.com/news/longest-home-run-for-each-mlb-team-in-2026",
+      "title": "Bradley, Twins agree on 5-year extension after breakout season (source)",
+      "url": "https://www.mlb.com/news/taj-bradley-extension-with-twins",
       "source": "MLB",
-      "published": "Mon, 30 Nov 2026 01:00:00 GMT",
-      "timestamp": 1796000400.0
+      "published": "Mon, 30 Nov 2026 22:19:00 GMT",
+      "timestamp": 1796077140.0
     },
     {
-      "title": "Did you know that a Rangers top prospect is one of the Baseball Bat Bros?",
-      "url": "https://www.mlb.com/news/baseball-bat-bros-youtube-rangers-prospect-john-taylor",
-      "source": "MLB",
-      "published": "Mon, 30 Nov 2026 00:30:00 GMT",
-      "timestamp": 1795998600.0
-    },
-    {
-      "title": "Jets' David Bailey has eyes set on Defensive Player of the Year campaign in dominant rookie season",
-      "url": "https://www.cbssports.com/nfl/news/jets-david-bailey-defensive-player-of-the-year-campaign-dominant-rookie-season/",
+      "title": "Lions LB Jack Campbell 'is still improving'; Dan Campbell calls improvement 'encouraging' after neck injury",
+      "url": "https://www.cbssports.com/nfl/news/lions-lb-jack-campbell-still-improving-dan-campbell-improvement-encouraging-neck-injury/",
       "source": "CBS NFL",
-      "published": "Sun, 29 Nov 2026 22:57:59 +0000",
-      "timestamp": 1795993079.0
+      "published": "Mon, 30 Nov 2026 21:32:23 +0000",
+      "timestamp": 1796074343.0
+    },
+    {
+      "title": "Dodgers add Clay Holmes on two-year, $34 million contract after sitting out race for top pitchers",
+      "url": "https://www.cbssports.com/mlb/news/dodgers-clay-holmes-free-agency-contract/",
+      "source": "CBS MLB",
+      "published": "Mon, 30 Nov 2026 21:32:22 +0000",
+      "timestamp": 1796074342.0
+    },
+    {
+      "title": "LHP Okert returning to Twins on 1-year deal with club option (sources)",
+      "url": "https://www.mlb.com/news/steven-okert-contract-with-twins",
+      "source": "MLB",
+      "published": "Mon, 30 Nov 2026 21:31:00 GMT",
+      "timestamp": 1796074260.0
+    },
+    {
+      "title": "When will Daniel Jones start for Falcons? Why QB could make Atlanta debut shortly after Week 13 signing",
+      "url": "https://www.cbssports.com/nfl/news/when-will-daniel-jones-start-falcons-qb-could-make-atlanta-debut-week-13-signing/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 21:07:47 +0000",
+      "timestamp": 1796072867.0
+    },
+    {
+      "title": "Miami Heat to host 2028 NBA All-Star Weekend, first time since 1990",
+      "url": "https://www.cbssports.com/nba/news/nba-all-star-weekend-2028-miami-heat/",
+      "source": "CBS NBA",
+      "published": "Mon, 30 Nov 2026 20:08:04 +0000",
+      "timestamp": 1796069284.0
+    },
+    {
+      "title": "Pirates bolster rotation with Sears, catching depth with Wong (sources)",
+      "url": "https://www.mlb.com/news/jp-sears-connor-wong-pirates-contracts",
+      "source": "MLB",
+      "published": "Mon, 30 Nov 2026 20:08:00 GMT",
+      "timestamp": 1796069280.0
+    },
+    {
+      "title": "Cam Ward makes NFL history with 24th career loss: Why Titans QB will bounce back, emerge as long-term starter",
+      "url": "https://www.cbssports.com/nfl/news/cam-ward-nfl-history-24th-career-loss-why-titans-qb-bounce-back-emerge-long-term-starter/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 19:59:39 +0000",
+      "timestamp": 1796068779.0
+    },
+    {
+      "title": "Falcons signing Daniel Jones, per report: Former Colts starter finds new home after being released",
+      "url": "https://www.cbssports.com/nfl/news/falcons-signing-daniel-jones-report-former-colts-starter-new-home-being-released/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 19:36:57 +0000",
+      "timestamp": 1796067417.0
+    },
+    {
+      "title": "Peralta radiates trademark warmth, enthusiasm in O’s introduction",
+      "url": "https://www.mlb.com/news/freddy-peralta-discusses-joining-orioles-belief-in-new-team",
+      "source": "MLB",
+      "published": "Mon, 30 Nov 2026 19:34:00 GMT",
+      "timestamp": 1796067240.0
+    },
+    {
+      "title": "Deshaun Watson injury: Browns QB out for the season with knee injury, requires multiple surgeries",
+      "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 19:31:24 +0000",
+      "timestamp": 1796067084.0
+    },
+    {
+      "title": "Browns' QB options after Deshaun Watson injury: Aaron Rodgers headlines list of available candidates",
+      "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-options-aaron-rodgers/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 19:12:34 +0000",
+      "timestamp": 1796065954.0
+    },
+    {
+      "title": "2026 Topps Inception Football – First Day Issue",
+      "url": "https://insider.cards/story/2026-topps-inception-football-first-day-issue-1daf0a/",
+      "source": "Hobby",
+      "published": "Mon, 30 Nov 2026 18:58:54 +0000",
+      "timestamp": 1796065134.0
+    },
+    {
+      "title": "Commanders expected to lose one of their top WRs to injury as Washington challenges for NFC East",
+      "url": "https://www.cbssports.com/nfl/news/commanders-antonio-williams-expected-to-have-surgery-miss-few-weeks/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 18:57:20 +0000",
+      "timestamp": 1796065040.0
+    },
+    {
+      "title": "Pick Six: NFL Week 12 losers, plus Deshaun Watson injury details and Panthers-Buccaneers picks for MNF",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-nfl-week-12-losers-deshaun-watson-injury-details-panthers-buccaneers-picks-mnf/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 18:11:37 +0000",
+      "timestamp": 1796062297.0
+    },
+    {
+      "title": "Cardlines Break Auctions Ending Monday: 2025 Panini Prospect Edition MLB Hobby Boxes, 2026 Panini Prizm Preferred Hobby Boxes, 2026 ONIT Gravity Hobby Boxes, 2026 Topps Pro Debut Hobby Boxes",
+      "url": "https://insider.cards/story/cardlines-break-auctions-ending-wednesday-2026-topps-2-fanatics-mlb-8a44d7/",
+      "source": "Hobby",
+      "published": "Mon, 30 Nov 2026 17:55:00 +0000",
+      "timestamp": 1796061300.0
+    },
+    {
+      "title": "2026 Bowman U Signature Football Collector’s Guide",
+      "url": "https://insider.cards/story/2026-bowman-u-signature-football-collectors-guide-e95c44/",
+      "source": "Hobby",
+      "published": "Mon, 30 Nov 2026 17:49:57 +0000",
+      "timestamp": 1796060997.0
+    },
+    {
+      "title": "Texans announce Will Anderson Jr.'s Week 13 outlook after eye injury against Ravens",
+      "url": "https://www.cbssports.com/nfl/news/texans-will-anderson-jr-ruled-out-eye-vs-ravens/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 17:44:16 +0000",
+      "timestamp": 1796060656.0
+    },
+    {
+      "title": "Can Shedeur Sanders save the Browns season? Examining Cleveland's playoff chances after Deshaun Watson injury",
+      "url": "https://www.cbssports.com/nfl/news/can-shedeur-sanders-save-browns-season-clevelands-playoff-chances-deshaun-watson-injury/",
+      "source": "CBS NFL",
+      "published": "Mon, 30 Nov 2026 14:19:57 +0000",
+      "timestamp": 1796048397.0
+    },
+    {
+      "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal",
+      "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
+      "source": "CBS MLB",
+      "published": "Mon, 30 Nov 2026 13:33:41 +0000",
+      "timestamp": 1796045621.0
     },
     {
       "title": "Jazz Chisholm Jr. signing with Blue Jays: Two-time All-Star staying in AL East on one-year deal",
@@ -59,111 +199,6 @@
       "timestamp": 1795990117.0
     },
     {
-      "title": "Rangers adding Imanaga to rotation on 3-year deal (sources)",
-      "url": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
-      "source": "MLB",
-      "published": "Sun, 29 Nov 2026 20:45:00 GMT",
-      "timestamp": 1795985100.0
-    },
-    {
-      "title": "Sato starts Cubs tenure with visits to Bulls, Blackhawks games ... with MVPCA in tow",
-      "url": "https://www.mlb.com/news/teruaki-sato-visits-bulls-blackhawks-games-with-pete-crow-armstrong",
-      "source": "MLB",
-      "published": "Sun, 29 Nov 2026 20:34:58 GMT",
-      "timestamp": 1795984498.0
-    },
-    {
-      "title": "Texans lose key defensive star: Will Anderson Jr. ruled out for remainder of game vs. Ravens",
-      "url": "https://www.cbssports.com/nfl/news/texans-will-anderson-jr-ruled-out-eye-vs-ravens/",
-      "source": "CBS NFL",
-      "published": "Sun, 29 Nov 2026 20:11:03 +0000",
-      "timestamp": 1795983063.0
-    },
-    {
-      "title": "Joe Milton resisted leaving Cowboys after being signed by Eagles but may have found a home in Philly",
-      "url": "https://www.cbssports.com/nfl/news/eagles-joe-milton-resisted-leaving-cowboys-thanksgiving-comeback/",
-      "source": "CBS NFL",
-      "published": "Sun, 29 Nov 2026 18:18:41 +0000",
-      "timestamp": 1795976321.0
-    },
-    {
-      "title": "A.J. Brown to injured reserve again: Patriots join list of bad trades for aging receivers",
-      "url": "https://www.cbssports.com/nfl/news/a-j-brown-injured-reserve-patriots-pro-bowl-wr-latest-whiff-aging-receiver-bad-trade/",
-      "source": "CBS NFL",
-      "published": "Sun, 29 Nov 2026 18:16:28 +0000",
-      "timestamp": 1795976188.0
-    },
-    {
-      "title": "Jadan Baugh - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/jadan-baugh-2026-panini-instant-nil-college-football-b85f98/",
-      "source": "Hobby",
-      "published": "Sun, 29 Nov 2026 14:35:28 +0000",
-      "timestamp": 1795962928.0
-    },
-    {
-      "title": "Colton Joseph - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/colton-joseph-2026-panini-instant-nil-college-football-ec30c8/",
-      "source": "Hobby",
-      "published": "Sun, 29 Nov 2026 14:35:27 +0000",
-      "timestamp": 1795962927.0
-    },
-    {
-      "title": "Drake Lindsey - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/drake-lindsey-2026-panini-instant-nil-college-football-968cf9/",
-      "source": "Hobby",
-      "published": "Sun, 29 Nov 2026 14:35:27 +0000",
-      "timestamp": 1795962927.0
-    },
-    {
-      "title": "Dylan Raiola - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/dylan-raiola-2026-panini-instant-nil-college-football-70e40e/",
-      "source": "Hobby",
-      "published": "Sun, 29 Nov 2026 14:35:26 +0000",
-      "timestamp": 1795962926.0
-    },
-    {
-      "title": "Alex Yankowski - 2026 Panini Instant World of Outlaws #3",
-      "url": "https://insider.cards/story/alex-yankowski-2026-panini-instant-world-of-outlaws-3-5484e7/",
-      "source": "Hobby",
-      "published": "Sun, 29 Nov 2026 14:35:24 +0000",
-      "timestamp": 1795962924.0
-    },
-    {
-      "title": "10-Card 2025 Panini Instant Unrivaled Championship Set",
-      "url": "https://insider.cards/story/10-card-2025-panini-instant-unrivaled-championship-set-c3652c/",
-      "source": "Hobby",
-      "published": "Sun, 29 Nov 2026 14:35:24 +0000",
-      "timestamp": 1795962924.0
-    },
-    {
-      "title": "Shedeur Sanders' best card sale was $5,321 in 2024; in 2025, a printing mistake made one of his rookie cards worth $50,680",
-      "url": "https://insider.cards/story/shedeur-sanders-best-card-sale-was-usd-5-321-in-2024-in-2025-a-printing-6a9e94/",
-      "source": "Hobby",
-      "published": "Sun, 29 Nov 2026 12:29:30 +0000",
-      "timestamp": 1795955370.0
-    },
-    {
-      "title": "2026 Topps Inception Football – First Day Issue",
-      "url": "https://insider.cards/story/2026-topps-inception-football-first-day-issue-1daf0a/",
-      "source": "Hobby",
-      "published": "Sun, 29 Nov 2026 07:04:35 +0000",
-      "timestamp": 1795935875.0
-    },
-    {
-      "title": "A 2026 performance from each team to be thankful for",
-      "url": "https://www.mlb.com/news/best-2026-performance-from-each-mlb-team",
-      "source": "MLB",
-      "published": "Sun, 29 Nov 2026 03:09:30 GMT",
-      "timestamp": 1795921770.0
-    },
-    {
-      "title": "Mets secure Benge with 8-year, $130M extension (source)",
-      "url": "https://www.mlb.com/news/carson-benge-mets-extension",
-      "source": "MLB",
-      "published": "Sun, 29 Nov 2026 00:15:00 GMT",
-      "timestamp": 1795911300.0
-    },
-    {
       "title": "Carson Benge agrees to eight-year, $130 million extension as Mets lock up another young outfielder, per report",
       "url": "https://www.cbssports.com/mlb/news/carson-benge-new-york-mets-contract-extension/",
       "source": "CBS MLB",
@@ -171,46 +206,11 @@
       "timestamp": 1795908321.0
     },
     {
-      "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal, per reports",
-      "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
-      "source": "CBS MLB",
-      "published": "Sat, 28 Nov 2026 22:20:45 +0000",
-      "timestamp": 1795904445.0
-    },
-    {
       "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
       "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/",
       "source": "CBS NBA",
       "published": "Sat, 28 Nov 2026 13:58:31 +0000",
       "timestamp": 1795874311.0
-    },
-    {
-      "title": "Henry Davis trade grades: Pirates cut ties with former No. 1 pick, add utilityman Tim Tawa from Diamondbacks",
-      "url": "https://www.cbssports.com/mlb/news/henry-davis-trade-grades-pirates-diamondbacks-tim-tawa/",
-      "source": "CBS MLB",
-      "published": "Fri, 27 Nov 2026 22:08:08 +0000",
-      "timestamp": 1795817288.0
-    },
-    {
-      "title": "How Shohei Ohtani and the Dodgers are handling his two-way status after injury-riddled 2026 season",
-      "url": "https://www.cbssports.com/mlb/news/shohei-ohtani-dodgers-two-way-status-2027-season/",
-      "source": "CBS MLB",
-      "published": "Fri, 27 Nov 2026 18:38:05 +0000",
-      "timestamp": 1795804685.0
-    },
-    {
-      "title": "Cubs signing NPB slugger Teruaki Sato on six-year, $120 million contract as offseason overhaul continues",
-      "url": "https://www.cbssports.com/mlb/news/cubs-teruaki-sato-free-agency-contract/",
-      "source": "CBS MLB",
-      "published": "Fri, 27 Nov 2026 17:59:06 +0000",
-      "timestamp": 1795802346.0
-    },
-    {
-      "title": "Luka Dončić reveals he 'wanted Walker' Kessler, helped push Lakers GM Rob Pelinka for big trade",
-      "url": "https://www.cbssports.com/nba/news/luka-doncic-walker-kessler-lakers-rob-pelinka-trade/",
-      "source": "CBS NBA",
-      "published": "Fri, 27 Nov 2026 17:46:57 +0000",
-      "timestamp": 1795801617.0
     }
   ]
 }
