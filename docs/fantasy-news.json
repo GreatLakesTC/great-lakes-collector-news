@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:12:42.802641+00:00",
+  "updated_at": "2026-12-01T01:56:21.146903+00:00",
   "count": 25,
   "counts": {
     "Fantasy NFL": 15,
@@ -8,7 +8,187 @@
   },
   "articles": [
     {
-      "title": "Week 13 Early Waiver Wire Additions (2026 Fantasy Football)",
+      "title": "Fantasy Football QB Streamers & Waiver Wire Targets (Week 13)",
+      "url": "https://www.fantasypros.com/2026/11/fantasy-football-qb-streamers-waiver-wire-targets-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-01T00:05:54+00:00",
+      "timestamp": 1796083554,
+      "summary": "Week 12 of the 2026 NFL season is in the books. Hopefully, your fantasy team earned a victory. However, the only easy win came last week. So, let's look at the top streaming quarterback options..."
+    },
+    {
+      "title": "Fantasy Football Waiver Wire Advice: Players to Add, Stash & Drop (Week 13)",
+      "url": "https://www.fantasypros.com/2026/11/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T17:32:11+00:00",
+      "timestamp": 1796059931,
+      "summary": "There are only two weeks left in the regular season of most fantasy football leagues. Teams that are not yet assured of playoff spots have two weeks to accumulate enough wins to qualify. Some of..."
+    },
+    {
+      "title": "Fantasy Football Panic Meter: Week 13 (2026)",
+      "url": "https://www.fantasypros.com/2026/11/fantasy-football-panic-meter-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T17:29:36+00:00",
+      "timestamp": 1796059776,
+      "summary": "Week 12 reminded us that in fantasy football, nothing makes sense. Josh Allen managed just 81 passing yards and 3.5 fantasy points. Jayden Daniels couldn't find the end zone against one of the..."
+    },
+    {
+      "title": "Fantasy Football Waiver Wire Rankings & Pickups: Week 13 (2026)",
+      "url": "https://www.fantasypros.com/2026/11/fantasy-football-waiver-wire-rankings-pickups-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T17:29:24+00:00",
+      "timestamp": 1796059764,
+      "summary": "Our analysts combine to provide rankings for weekly fantasy football waiver wire targets. We'll help you prioritize your bids for the week ahead. Check out our full expert consensus fantasy..."
+    },
+    {
+      "title": "Top 5 Fantasy Football Takeaways: Surprises & Disappointments",
+      "url": "https://www.fantasypros.com/2026/11/top-5-fantasy-football-takeaways-surprises-disappointments-week-12-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T11:58:18+00:00",
+      "timestamp": 1796039898,
+      "summary": "Week 12 was a departure from the norm in the sense that games were played on Wednesday (Thanksgiving Eve), Thursday (Thanksgiving), Friday (Black Friday) and Sunday. Still, some things remained..."
+    },
+    {
+      "title": "Hugo Gonzalez: Sliding back to bench",
+      "url": "https://www.rotowire.com//basketball/player/hugo-gonzalez-6553",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-30T04:53:00+00:00",
+      "timestamp": 1796014380,
+      "summary": "Gonzalez is not listed in the starting lineup for Monday's game against the Celtics, Sean Grande of NBC Sports Boston reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jordan Walsh: Starting Monday",
+      "url": "https://www.rotowire.com//basketball/player/jordan-walsh-5942",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-30T04:50:00+00:00",
+      "timestamp": 1796014200,
+      "summary": "Walsh is in the starting lineup for Monday's matchup with the Mavericks. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "P.J. Washington: Shifting back to bench Monday",
+      "url": "https://www.rotowire.com//basketball/player/pj-washington-4781",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-30T04:43:00+00:00",
+      "timestamp": 1796013780,
+      "summary": "Washington is not listed in the starting lineup for Monday's game against the Celtics. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Max Christie: Starting Monday",
+      "url": "https://www.rotowire.com//basketball/player/max-christie-5723",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-30T04:41:00+00:00",
+      "timestamp": 1796013660,
+      "summary": "Christie will start Monday against the Celtics. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Damian Lillard: Missing third straight game Tuesday",
+      "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-11-30T04:22:00+00:00",
+      "timestamp": 1796012520,
+      "summary": "Lillard (calf) won't play in Tuesday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Kyren Williams: Listed as limited in Monday's practice",
+      "url": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T04:11:00+00:00",
+      "timestamp": 1796011860,
+      "summary": "Williams (toe) was deemed a limited participant in Monday's practice, Adam Caplan of SiriusXM NFL Radio reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Emmett Johnson: Likely headed back to RB2 duties",
+      "url": "https://www.rotowire.com//football/player/emmett-johnson-19240",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T03:55:00+00:00",
+      "timestamp": 1796010900,
+      "summary": "With Kenneth Walker (groin) returning to a full practice Monday, Johnson will likely return to RB2 duties for Thursday night's game against the Rams. Visit RotoWire.com for more analysis on this..."
+    },
+    {
+      "title": "Justin Herbert: Remains in concussion protocol",
+      "url": "https://www.rotowire.com//football/player/justin-herbert-14446",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T03:41:00+00:00",
+      "timestamp": 1796010060,
+      "summary": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of boltbeat.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Deshaun Watson: Faces extended recovery",
+      "url": "https://www.rotowire.com//football/player/deshaun-watson-11712",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T03:32:00+00:00",
+      "timestamp": 1796009520,
+      "summary": "Watson who suffered a fractured left tibial plateau and lateral ligament damage during Sunday night's loss to the Raiders, also suffered a torn left ACL, Tom Pelissero of Netflix reports. Visit..."
+    },
+    {
+      "title": "Kimani Vidal: Expected to miss time due to knee injury",
+      "url": "https://www.rotowire.com//football/player/kimani-vidal-17821",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-11-30T03:23:00+00:00",
+      "timestamp": 1796008980,
+      "summary": "Vidal is expected to be sidelined multiple weeks after suffering a sprained MCL in Sunday's loss to the Patriots, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Gleyber Torres: Lands one-year deal with Phillies",
+      "url": "https://www.rotowire.com//baseball/player/gleyber-torres-13137",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-30T02:48:00+00:00",
+      "timestamp": 1796006880,
+      "summary": "The Phillies and Torres agreed to a one-year, $12 million contract Monday, Robert Murray of FanSided.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Matthew Boyd: Inks $13 million deal with Rays",
+      "url": "https://www.rotowire.com//baseball/player/matthew-boyd-13007",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-30T01:51:00+00:00",
+      "timestamp": 1796003460,
+      "summary": "The Rays signed Boyd to a one-year, $13 million contract Monday, Jon Heyman of the New York Post reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Daulton Varsho: Nets one-year deal from Phillies",
+      "url": "https://www.rotowire.com//baseball/player/daulton-varsho-14886",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-30T01:41:00+00:00",
+      "timestamp": 1796002860,
+      "summary": "The Phillies and Varsho (wrist) agreed to a one-year, $12 million contract Monday, Matt Gelb of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Paul Blackburn: Re-ups with Yanks for $12 million",
+      "url": "https://www.rotowire.com//baseball/player/paul-blackburn-12505",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-30T01:31:00+00:00",
+      "timestamp": 1796002260,
+      "summary": "The Yankee re-signed Blackburn to a two-year, $12 million contract Monday, Jorge Castillo of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Clay Holmes: Agrees to contract with Dodgers",
+      "url": "https://www.rotowire.com//baseball/player/clay-holmes-14607",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-11-30T01:21:00+00:00",
+      "timestamp": 1796001660,
+      "summary": "The Dodgers and Holmes agreed to a contract Monday, Katie Woo of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Week 13 Early Waiver Wire Pickups (2026 Fantasy Football)",
       "url": "https://www.fantasypros.com/2026/11/week-13-early-waiver-wire-additions-2026-fantasy-football/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
@@ -51,186 +231,6 @@
       "published": "2026-11-29T12:14:00+00:00",
       "timestamp": 1795954440,
       "summary": "Set your lineup with our 2026 Week 12 fantasy football rankings from the most accurate experts. Whether you're weighing two flex options or looking for a replacement for an injured starter, these..."
-    },
-    {
-      "title": "Shedeur Sanders: Likely to start after Watson's injury",
-      "url": "https://www.rotowire.com//football/player/shedeur-sanders-18479",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-29T09:43:00+00:00",
-      "timestamp": 1795945380,
-      "summary": "Sanders didn't complete his only pass in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "KC Concepcion: Five catches as Watson goes down",
-      "url": "https://www.rotowire.com//football/player/kc-concepcion-19242",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-29T09:42:00+00:00",
-      "timestamp": 1795945320,
-      "summary": "Concepcion caught five of eight targets for 62 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jerry Jeudy: Scores first TD of 2026 while Boston sits",
-      "url": "https://www.rotowire.com//football/player/jerry-jeudy-14458",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-29T09:41:00+00:00",
-      "timestamp": 1795945260,
-      "summary": "Jeudy caught five of eight targets for 70 yards and a touchdown in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Harold Fannin: Six catches in loss on SNF",
-      "url": "https://www.rotowire.com//football/player/harold-fannin-18472",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-29T09:39:00+00:00",
-      "timestamp": 1795945140,
-      "summary": "Fannin caught six of seven targets for 52 yards and rushed once for minus-3 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Quinshon Judkins: Remains inefficient in Week 12 loss",
-      "url": "https://www.rotowire.com//football/player/quinshon-judkins-18516",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-29T09:38:00+00:00",
-      "timestamp": 1795945080,
-      "summary": "Judkins rushed 12 times for 42 yards and caught both of his targets for 24 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Kenley Jansen: Signs with San Francisco",
-      "url": "https://www.rotowire.com//baseball/player/kenley-jansen-11289",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-29T09:36:00+00:00",
-      "timestamp": 1795944960,
-      "summary": "The Giants agreed to terms on a one-year, $9 million deal with Jansen on Sunday, Alex Pavlovic of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Ayo Dosunmu: Goes for 34 in win",
-      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T08:44:00+00:00",
-      "timestamp": 1795941840,
-      "summary": "Dosunmu recorded 34 points (14-20 FG, 4-7 3Pt, 2-2 FT), six rebounds, six assists and two steals in 37 minutes during Sunday's 116-98 win over the Kings. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "Yaxel Lendeborg: Leads scoring effort",
-      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T08:38:00+00:00",
-      "timestamp": 1795941480,
-      "summary": "Lendeborg recorded 26 points (10-18 FG, 3-7 3Pt, 3-4 FT), eight rebounds and six assists in 38 minutes during Sunday's 105-103 win over the Clippers. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "Stephen Curry: Expected to return next week",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T08:27:00+00:00",
-      "timestamp": 1795940820,
-      "summary": "Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Shane Bieber: Joining San Diego",
-      "url": "https://www.rotowire.com//baseball/player/shane-bieber-14383",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-29T07:09:00+00:00",
-      "timestamp": 1795936140,
-      "summary": "The Padres agreed to terms on a contract with Bieber on Sunday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Fernando Tatis: Will get chance to play shortstop",
-      "url": "https://www.rotowire.com//baseball/player/fernando-tatis-14469",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-29T07:01:00+00:00",
-      "timestamp": 1795935660,
-      "summary": "Following the Padres' signing of Seiya Suzuki on Sunday, the team is expected to try Tatis at shortstop in 2027, Dennis Lin of The Athletic reports. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "Ty France: Agrees to deal to return to San Diego",
-      "url": "https://www.rotowire.com//baseball/player/ty-france-15038",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-29T06:53:00+00:00",
-      "timestamp": 1795935180,
-      "summary": "The Padres agreed to terms with France on a new contract Sunday, Mark Feinsand of MLB.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Alec Burleson: Lands $55M extension from St. Louis",
-      "url": "https://www.rotowire.com//baseball/player/alec-burleson-16770",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-11-29T06:45:00+00:00",
-      "timestamp": 1795934700,
-      "summary": "The Cardinals signed Burleson to a four-year, $55 million contract extension Sunday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Ja Morant: Posts double-double in return",
-      "url": "https://www.rotowire.com//basketball/player/ja-morant-4761",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T06:27:00+00:00",
-      "timestamp": 1795933620,
-      "summary": "Morant recorded 24 points (9-17 FG, 2-6 3Pt, 4-4 FT), 10 assists, three rebounds, one steal and a block in 28 minutes during Sunday's 112-109 win over the Pelicans. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Scottie Barnes: Goes for 41 in win",
-      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-11-29T06:20:00+00:00",
-      "timestamp": 1795933200,
-      "summary": "Barnes totaled 41 points (16-29 FG, 2-5 3Pt, 7-8 FT), 10 rebounds, four assists and a block in 37 minutes during Sunday's 118-105 win over the Nuggets. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "5 Fantasy Football Waiver Wire Stashes: Week 12 (2026)",
-      "url": "https://www.fantasypros.com/2026/11/5-fantasy-football-waiver-wire-stashes-week-12-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-28T21:39:07+00:00",
-      "timestamp": 1795901947,
-      "summary": "As we head into Week 12, one smart strategy is to stash players before Sunday's games. That way, you can get ahead of next week's fantasy football waiver wire rush. That's where this article comes..."
-    },
-    {
-      "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 12)",
-      "url": "https://www.fantasypros.com/2026/11/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-12-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-28T12:10:48+00:00",
-      "timestamp": 1795867848,
-      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
-    },
-    {
-      "title": "Fantasy Football IDP Start/Sit Lineup Advice: Week 12 (2026)Â",
-      "url": "https://www.fantasypros.com/2026/11/fantasy-football-idp-start-sit-lineup-advice-week-12-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T16:18:40+00:00",
-      "timestamp": 1795796320,
-      "summary": "Thursday Night Football is complete, and fantasy football managers now turn their attention to the weekend's contests as we try to decide which players to start and which players to sit. For IDP..."
-    },
-    {
-      "title": "If Your Fantasy Football League Drafted Today (2026)",
-      "url": "https://www.fantasypros.com/2026/11/if-your-fantasy-football-league-drafted-today-2026-week-12/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T14:43:24+00:00",
-      "timestamp": 1795790604,
-      "summary": "What if we could go back to August and draft our fantasy football team again, using what we know now? Quite a bit would look different, and that's exactly what I'll be discussing today. Who would..."
-    },
-    {
-      "title": "3 Bold Predictions for Week 12 (2026 Fantasy Football)",
-      "url": "https://www.fantasypros.com/2026/11/3-bold-predictions-for-week-12-2026-fantasy-football/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-11-27T12:03:38+00:00",
-      "timestamp": 1795781018,
-      "summary": "My fantasy football bold predictions produced a winner last week, bringing my season record to 8-24-1. My record isn't where I'd like it, but last week's winner was a no-doubter. I predicted the..."
     }
   ]
 }
