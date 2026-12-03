@@ -1,34 +1,76 @@
 {
-  "updated_at": "2026-12-02T02:36:16.924282+00:00",
+  "updated_at": "2026-12-03T07:26:08.416369+00:00",
   "count": 30,
   "articles": [
     {
-      "title": "Pivetta signs incentive-packed 1-year deal with Nationals",
-      "url": "https://www.mlb.com/news/nick-pivetta-nationals-contract",
-      "source": "MLB",
-      "published": "Wed, 02 Dec 2026 02:25:15 GMT",
-      "timestamp": 1796178315.0
+      "title": "NBA rumors: Pelicans, Suns making progress on potential Dejounte Murray for Jalen Green trade",
+      "url": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-suns-dejounte-murray-jalen-green-trade/",
+      "source": "CBS NBA",
+      "published": "Thu, 03 Dec 2026 02:17:58 +0000",
+      "timestamp": 1796264278.0
     },
     {
-      "title": "2026-27 MLB free agent tracker: Frenzy continues for Dodgers, Phillies, more as lockout nears",
+      "title": "NFL Week 13 injury update: Chiefs' Kenneth Walker III returns vs. Rams; 49ers' Brock Purdy practices",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/",
+      "source": "CBS NFL",
+      "published": "Thu, 03 Dec 2026 00:59:21 +0000",
+      "timestamp": 1796259561.0
+    },
+    {
+      "title": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
+      "url": "https://www.cbssports.com/nfl/news/an-agents-take-deshaun-watson-expensive-exit-cleveland-browns-contract/",
+      "source": "CBS NFL",
+      "published": "Wed, 02 Dec 2026 23:02:06 +0000",
+      "timestamp": 1796252526.0
+    },
+    {
+      "title": "Cardinals could make NFL history at QB: Kedon Slovis preparing to be Arizona's fifth starter in six weeks",
+      "url": "https://www.cbssports.com/nfl/news/cardinals-could-join-nfl-history-kedon-slovis-arizona-fifth-starting-qb-six-weeks/",
+      "source": "CBS NFL",
+      "published": "Wed, 02 Dec 2026 20:19:03 +0000",
+      "timestamp": 1796242743.0
+    },
+    {
+      "title": "2026-27 MLB free agent tracker: Who's left on the market as lockout shuts down offseason",
       "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
       "source": "CBS MLB",
-      "published": "Wed, 02 Dec 2026 02:20:33 +0000",
-      "timestamp": 1796178033.0
+      "published": "Wed, 02 Dec 2026 20:07:28 +0000",
+      "timestamp": 1796242048.0
     },
     {
-      "title": "Padres acquire Duran for 3 prospects in trade with Red Sox",
-      "url": "https://www.mlb.com/news/jarren-duran-padres-trade",
-      "source": "MLB",
-      "published": "Wed, 02 Dec 2026 02:20:00 GMT",
-      "timestamp": 1796178000.0
+      "title": "NBA Power Rankings: LeBron James heating up as 76ers stay perfect in clutch games; Rockets, Heat on the rise",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-lebron-james-spurs-rockets-heat-lakers/",
+      "source": "CBS NBA",
+      "published": "Wed, 02 Dec 2026 18:54:02 +0000",
+      "timestamp": 1796237642.0
     },
     {
-      "title": "Free agent re-rank! The top names still available after flurry of deals",
-      "url": "https://www.mlb.com/news/ranking-2026-2027-mlb-free-agents-remaining-on-market",
+      "title": "AFC playoff picture: Ranking six wild-card contenders after Deshaun Watson's season-ending injury",
+      "url": "https://www.cbssports.com/nfl/news/nfl-afc-playoff-picture-ranking-deshaun-watson-injury/",
+      "source": "CBS NFL",
+      "published": "Wed, 02 Dec 2026 13:43:56 +0000",
+      "timestamp": 1796219036.0
+    },
+    {
+      "title": "NFL Week 13 QB Power Rankings: Why Joe Burrow reclaims No. 1 spot",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-qb-power-rankings-joe-burrow-2026/",
+      "source": "CBS NFL",
+      "published": "Wed, 02 Dec 2026 13:23:34 +0000",
+      "timestamp": 1796217814.0
+    },
+    {
+      "title": "Warren Sapp arrested after confrontation with Florida officers, bodycam video released",
+      "url": "https://www.cbssports.com/nfl/news/warren-sapp-arrested-video-florida-police/",
+      "source": "CBS NFL",
+      "published": "Wed, 02 Dec 2026 12:44:49 +0000",
+      "timestamp": 1796215489.0
+    },
+    {
+      "title": "Best debut season in each team's history",
+      "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
       "source": "MLB",
-      "published": "Wed, 02 Dec 2026 02:17:00 GMT",
-      "timestamp": 1796177820.0
+      "published": "Wed, 02 Dec 2026 05:30:00 GMT",
+      "timestamp": 1796189400.0
     },
     {
       "title": "Jarren Duran trade grades: Padres make buy-low addition that could reap benefits; Red Sox finally move on",
@@ -38,11 +80,11 @@
       "timestamp": 1796176064.0
     },
     {
-      "title": "Star closer Miller signs long-term extension with Padres",
-      "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
-      "source": "MLB",
-      "published": "Wed, 02 Dec 2026 00:43:00 GMT",
-      "timestamp": 1796172180.0
+      "title": "Failed Porsche Deal, Sports Card Losses Land California Man in Jail",
+      "url": "https://insider.cards/story/failed-porsche-deal-sports-card-losses-land-california-man-in-jail-fc0de2/",
+      "source": "Hobby",
+      "published": "Wed, 02 Dec 2026 01:33:09 +0000",
+      "timestamp": 1796175189.0
     },
     {
       "title": "Dodgers add Clay Holmes on two-year, $34 million contract after sitting out race for top pitchers",
@@ -50,13 +92,6 @@
       "source": "CBS MLB",
       "published": "Wed, 02 Dec 2026 00:02:12 +0000",
       "timestamp": 1796169732.0
-    },
-    {
-      "title": "Red Sox add Northeastern alum Civale to rotation mix",
-      "url": "https://www.mlb.com/news/aaron-civale-red-sox-contract",
-      "source": "MLB",
-      "published": "Tue, 01 Dec 2026 23:22:00 GMT",
-      "timestamp": 1796167320.0
     },
     {
       "title": "Drew Lock placed on IR with elbow injury after pushing Sam Darnold for Seahawks QB1 job",
@@ -87,6 +122,20 @@
       "timestamp": 1796152903.0
     },
     {
+      "title": "Cardlines Break Auctions Ending Tuesday: 2026 Donruss Football Hobby Boxes, 2026 ONIT Gravity Hobby Boxes, 2026 Topps Chrome Football Blasters, 2026 WNBA Prizm Blaster Boxes",
+      "url": "https://insider.cards/story/cardlines-break-auctions-ending-wednesday-2026-topps-2-fanatics-mlb-8a44d7/",
+      "source": "Hobby",
+      "published": "Tue, 01 Dec 2026 17:55:00 +0000",
+      "timestamp": 1796147700.0
+    },
+    {
+      "title": "Remembering '27 HOF candidates as prospects",
+      "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-as-prospects",
+      "source": "MLB",
+      "published": "Tue, 01 Dec 2026 16:28:47 GMT",
+      "timestamp": 1796142527.0
+    },
+    {
       "title": "NBA Rookie Rankings: Darius Acuff Jr. skyrockets to No. 1, AJ Dybantsa moves up",
       "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-dec-1-darius-acuff-jr-yaxel-lendeborg-cameron-boozer-aj-dybantsa-darryn-peterson/",
       "source": "CBS NBA",
@@ -115,46 +164,18 @@
       "timestamp": 1796136996.0
     },
     {
+      "title": "Goldin Headlines 2026 Fall Pop Culture Elite Auction with 1977 Topps 'Star Wars' Master Set and Christopher Reeve's 'Superman' Costume",
+      "url": "https://insider.cards/story/goldin-headlines-2026-fall-pop-culture-elite-auction-with-1977-topps-f63ddc/",
+      "source": "Hobby",
+      "published": "Tue, 01 Dec 2026 14:54:28 +0000",
+      "timestamp": 1796136868.0
+    },
+    {
       "title": "Early predictions for top 2027 NFL free agents: Potential landing spots for Puka Nacua, George Pickens, more",
       "url": "https://www.cbssports.com/nfl/news/early-predictions-top-2027-nfl-free-agents-landing-spots-puka-nacua-george-pickens/",
       "source": "CBS NFL",
       "published": "Tue, 01 Dec 2026 12:48:25 +0000",
       "timestamp": 1796129305.0
-    },
-    {
-      "title": "2026 Topps Inception Football – First Day Issue",
-      "url": "https://insider.cards/story/2026-topps-inception-football-first-day-issue-1daf0a/",
-      "source": "Hobby",
-      "published": "Tue, 01 Dec 2026 06:53:32 +0000",
-      "timestamp": 1796108012.0
-    },
-    {
-      "title": "LaNorris Sellers - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/lanorris-sellers-2026-panini-instant-nil-college-football-b56bed/",
-      "source": "Hobby",
-      "published": "Tue, 01 Dec 2026 01:50:47 +0000",
-      "timestamp": 1796089847.0
-    },
-    {
-      "title": "Seahawks' Mike Macdonald makes decision on starting QB; pushes back on idea of firing OC Brian Fleury",
-      "url": "https://www.cbssports.com/nfl/news/seahawks-mike-macdonald-makes-decision-starting-qb/",
-      "source": "CBS NFL",
-      "published": "Mon, 30 Nov 2026 23:42:58 +0000",
-      "timestamp": 1796082178.0
-    },
-    {
-      "title": "Lions LB Jack Campbell 'is still improving'; Dan Campbell calls improvement 'encouraging' after neck injury",
-      "url": "https://www.cbssports.com/nfl/news/lions-lb-jack-campbell-still-improving-dan-campbell-improvement-encouraging-neck-injury/",
-      "source": "CBS NFL",
-      "published": "Mon, 30 Nov 2026 21:32:23 +0000",
-      "timestamp": 1796074343.0
-    },
-    {
-      "title": "When will Daniel Jones start for Falcons? Why QB could make Atlanta debut shortly after Week 13 signing",
-      "url": "https://www.cbssports.com/nfl/news/when-will-daniel-jones-start-falcons-qb-could-make-atlanta-debut-week-13-signing/",
-      "source": "CBS NFL",
-      "published": "Mon, 30 Nov 2026 21:07:47 +0000",
-      "timestamp": 1796072867.0
     },
     {
       "title": "Miami Heat to host 2028 NBA All-Star Weekend, first time since 1990",
@@ -164,25 +185,11 @@
       "timestamp": 1796069284.0
     },
     {
-      "title": "Cam Ward makes NFL history with 24th career loss: Why Titans QB will bounce back, emerge as long-term starter",
-      "url": "https://www.cbssports.com/nfl/news/cam-ward-nfl-history-24th-career-loss-why-titans-qb-bounce-back-emerge-long-term-starter/",
-      "source": "CBS NFL",
-      "published": "Mon, 30 Nov 2026 19:59:39 +0000",
-      "timestamp": 1796068779.0
-    },
-    {
       "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal",
       "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
       "source": "CBS MLB",
       "published": "Mon, 30 Nov 2026 13:33:41 +0000",
       "timestamp": 1796045621.0
-    },
-    {
-      "title": "Every team's longest home run of 2026",
-      "url": "https://www.mlb.com/news/longest-home-run-for-each-mlb-team-in-2026",
-      "source": "MLB",
-      "published": "Mon, 30 Nov 2026 01:00:00 GMT",
-      "timestamp": 1796000400.0
     },
     {
       "title": "Jazz Chisholm Jr. signing with Blue Jays: Two-time All-Star staying in AL East on one-year deal",
@@ -204,13 +211,6 @@
       "source": "CBS NBA",
       "published": "Sat, 28 Nov 2026 13:58:31 +0000",
       "timestamp": 1795874311.0
-    },
-    {
-      "title": "Henry Davis trade grades: Pirates cut ties with former No. 1 pick, add utilityman Tim Tawa from Diamondbacks",
-      "url": "https://www.cbssports.com/mlb/news/henry-davis-trade-grades-pirates-diamondbacks-tim-tawa/",
-      "source": "CBS MLB",
-      "published": "Fri, 27 Nov 2026 22:08:08 +0000",
-      "timestamp": 1795817288.0
     }
   ]
 }
