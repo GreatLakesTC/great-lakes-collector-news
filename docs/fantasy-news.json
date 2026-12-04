@@ -1,12 +1,39 @@
 {
-  "updated_at": "2026-12-03T15:02:22.697007+00:00",
-  "count": 25,
+  "updated_at": "2026-12-04T09:39:42.171734+00:00",
+  "count": 22,
   "counts": {
     "Fantasy NFL": 15,
     "Fantasy NBA": 5,
-    "Fantasy MLB": 5
+    "Fantasy MLB": 2
   },
   "articles": [
+    {
+      "title": "Fantasy Football Week 13 Rankings (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-13-rankings-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-04T08:01:27+00:00",
+      "timestamp": 1796371287,
+      "summary": "Our Week 13 fantasy football rankings for the 2026 NFL season can help you make tough start/sit decisions and set your lineup as the fantasy playoffs approach. Below, you'll find individual..."
+    },
+    {
+      "title": "Fantasy Football Week 13 Start/Sit Advice: 15 Sleepers & Busts (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-13-start-sit-advice-15-sleepers-busts-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-03T17:25:43+00:00",
+      "timestamp": 1796318743,
+      "summary": "Cooper Kupp is the top Week 13 fantasy football sleeper, named by six of the 14 experts we surveyed as a start from outside the top 100 in the FantasyPros Flex rankings. Kupp has scored in three..."
+    },
+    {
+      "title": "10 Fantasy Football Stats You Need to Know (Week 13)",
+      "url": "https://www.fantasypros.com/2026/12/10-fantasy-football-stats-you-need-to-know-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-03T16:28:39+00:00",
+      "timestamp": 1796315319,
+      "summary": "FantasyPros publishes approximately 7.7 million pieces of weekly fantasy football content to help you win your league and eventually take home fantasy gold. It can be difficult to read such a vast..."
+    },
     {
       "title": "The Primer: Week 13 Edition (2026 Fantasy Football)",
       "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
@@ -53,6 +80,87 @@
       "summary": "Do you have difficult fantasy football start/sit lineup decisions to be made? A great way to get ready for the week is to use our FREE Who Should I Start tool! Beyond that, you can check out our..."
     },
     {
+      "title": "Darryn Peterson: Strong two-way showing in loss",
+      "url": "https://www.rotowire.com//basketball/player/darryn-peterson-6924",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-03T09:44:00+00:00",
+      "timestamp": 1796291040,
+      "summary": "Peterson posted 22 points (7-16 FG, 1-6 3Pt, 7-9 FT), six blocks, three assists, two rebounds and one steal across 37 minutes in Thursday's 118-109 loss to Portland. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Brandon Lowe: Does not sign before lockout",
+      "url": "https://www.rotowire.com//baseball/player/brandon-lowe-13897",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-12-03T09:40:00+00:00",
+      "timestamp": 1796290800,
+      "summary": "Lowe didn't sign with a team prior to the expiration of the CBA at 11:59 pm ET on Dec. 1, mlb reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Deni Avdija: Sniffs triple-double in win",
+      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-03T09:37:00+00:00",
+      "timestamp": 1796290620,
+      "summary": "Avdija supplied 27 points (6-11 FG, 3-6 3Pt, 12-14 FT), 10 assists, eight rebounds and one block across 33 minutes in Thursday's 118-109 win over the Jazz. Visit RotoWire.com for more analysis on..."
+    },
+    {
+      "title": "Matthew Stafford: Appears headed for imaging",
+      "url": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-03T09:05:00+00:00",
+      "timestamp": 1796288700,
+      "summary": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orange County Register reports. Visit..."
+    },
+    {
+      "title": "Travis Kelce: Modest production on three catches",
+      "url": "https://www.rotowire.com//football/player/travis-kelce-8783",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-03T08:59:00+00:00",
+      "timestamp": 1796288340,
+      "summary": "Kelce secured three of seven targets for 14 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Josh Downs: Season-best performance in win",
+      "url": "https://www.rotowire.com//football/player/josh-downs-16689",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-03T08:55:00+00:00",
+      "timestamp": 1796288100,
+      "summary": "Downs secured eight of 10 targets for 86 yards and returned two punts for 23 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Randy Arozarena: Remains on open market",
+      "url": "https://www.rotowire.com//baseball/player/randy-arozarena-14452",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-12-03T08:55:00+00:00",
+      "timestamp": 1796288100,
+      "summary": "Arozarena did not sign with a team prior to the expiration of the CBA at 11:59 pm ET on Dec. 1, MLB.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Rashee Rice: Four catches in Week 13 win",
+      "url": "https://www.rotowire.com//football/player/rashee-rice-16963",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-03T08:51:00+00:00",
+      "timestamp": 1796287860,
+      "summary": "Rice secured four of seven targets for 52 yards in the Chiefs' 17-10 win over the Rams on Thursday. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Kyren Williams: Limited to five touches in loss",
+      "url": "https://www.rotowire.com//football/player/kyren-williams-15807",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-03T08:44:00+00:00",
+      "timestamp": 1796287440,
+      "summary": "Williams rushed four times for 14 yards and brought in one of two targets for one yard in the Rams' 17-10 loss to the Chiefs on Thursday. Visit RotoWire.com for more analysis on this update."
+    },
+    {
       "title": "Fantasy Football Rest of Season Rankings (2026)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-rest-of-season-rankings-2026-week-13/",
       "source": "FantasyPros",
@@ -62,22 +170,31 @@
       "summary": "Our 2026 fantasy football rest-of-season rankings are updated for Week 13 to help you decide who to add, drop, or stash for the fantasy playoffs. Below, you'll find complete rest-of-season (ROS)..."
     },
     {
-      "title": "VJ Edgecombe: Hits five threes Wednesday",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "title": "Buddy Hield: Paces Chicago in loss",
+      "url": "https://www.rotowire.com//basketball/player/buddy-hield-3884",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-03T06:44:00+00:00",
-      "timestamp": 1796280240,
-      "summary": "Edgecombe closed Wednesday's 119-103 win over Denver with 26 points (10-19 FG, 5-8 3Pt, 1-1 FT), three rebounds, four assists, one block and two steals across 32 minutes. Visit RotoWire.com for..."
+      "published": "2026-12-03T07:47:00+00:00",
+      "timestamp": 1796284020,
+      "summary": "Hield had 17 points (5-7 FG, 5-6 3Pt, 2-3 FT), eight rebounds, one assist and one steal across 30 minutes in Thursday's 116-104 loss to the Cavaliers. Visit RotoWire.com for more analysis on this..."
     },
     {
-      "title": "Nikola Jokic: Triple-double in losing effort",
-      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
+      "title": "Jarrett Allen: Double-doubles in win",
+      "url": "https://www.rotowire.com//basketball/player/jarrett-allen-4122",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-03T06:29:00+00:00",
-      "timestamp": 1796279340,
-      "summary": "Jokic had 18 points (6-11 FG, 1-1 3Pt, 5-6 FT), 13 rebounds, 11 assists, two blocks and one steal across 39 minutes during Wednesday's 119-103 loss to the 76ers. Visit RotoWire.com for more..."
+      "published": "2026-12-03T07:33:00+00:00",
+      "timestamp": 1796283180,
+      "summary": "Allen amassed 22 points (7-9 FG, 8-12 FT), 12 rebounds, two blocks and one assist across 32 minutes in Thursday's 116-104 win over the Bulls. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "AJ Dybantsa: Logs career highs in loss",
+      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-03T07:22:00+00:00",
+      "timestamp": 1796282520,
+      "summary": "Dybantsa notched 25 points (12-20 FG, 1-3 3Pt), 14 rebounds, three assists and one steal across 35 minutes in Thursday's 125-121 loss to the Heat. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "6 Fantasy Football Risers & Fallers: Week 13 (2026)",
@@ -87,150 +204,6 @@
       "published": "2026-12-02T12:29:35+00:00",
       "timestamp": 1796214575,
       "summary": "The 2026 NFL season is rolling along, so it's time to look ahead to Week 13. In this article, we'll focus on the biggest fantasy football risers and fallers heading into Week 13. Waiver Wire..."
-    },
-    {
-      "title": "Fantasy Football Trade Advice: Players to Buy, Sell or Hold (Week 13)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-trade-advice-players-to-buy-sell-or-hold-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-02T12:29:30+00:00",
-      "timestamp": 1796214570,
-      "summary": "It's hard to believe we're already in Week 13 of the fantasy football season. As the weeks go by, buy, sell and hold calls only get harder to make. Now it's less about zooming out and betting on..."
-    },
-    {
-      "title": "Fantasy Football Kicker Rankings: Week 13 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-kicker-rankings-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-02T12:29:27+00:00",
-      "timestamp": 1796214567,
-      "summary": "Who should you start at kicker in Week 13? Will Reichard (vs. CAR) is the No. 1 kicker in our analysts' Week 13 fantasy football kicker rankings, followed by Cam Little (at CHI) and Tyler Bass (at..."
-    },
-    {
-      "title": "Fantasy Football TE Rankings: Week 13 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-te-rankings-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-02T12:29:19+00:00",
-      "timestamp": 1796214559,
-      "summary": "Who should you start at TE in Week 13? Trey McBride (vs. PHI) is the No. 1 tight end in our analysts' Week 13 fantasy football TE rankings, followed by George Kittle (at NYG) and Harold Fannin Jr...."
-    },
-    {
-      "title": "Darius Garland: Questionable to return Wednesday",
-      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-02T09:47:00+00:00",
-      "timestamp": 1796204820,
-      "summary": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Dejounte Murray: Heading to Phoenix",
-      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-02T09:32:00+00:00",
-      "timestamp": 1796203920,
-      "summary": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix on Wednesday in exchange for Jalen Green (illness), Shams Charania of ESPN reports. Visit..."
-    },
-    {
-      "title": "Jalen Green: Traded to New Orleans",
-      "url": "https://www.rotowire.com//basketball/player/jalen-green-5230",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-02T09:13:00+00:00",
-      "timestamp": 1796202780,
-      "summary": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports. Visit RotoWire.com for..."
-    },
-    {
-      "title": "RJ Harvey: Logs full practice Wednesday",
-      "url": "https://www.rotowire.com//football/player/rj-harvey-18522",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-02T03:50:00+00:00",
-      "timestamp": 1796183400,
-      "summary": "Harvey (knee) practiced fully Wednesday. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Ollie Gordon: Limited in Wednesday's practice",
-      "url": "https://www.rotowire.com//football/player/ollie-gordon-18450",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-02T03:17:00+00:00",
-      "timestamp": 1796181420,
-      "summary": "Gordon (ankle) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "DeVonta Smith: Misses Wednesday's practice",
-      "url": "https://www.rotowire.com//football/player/devonta-smith-15406",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-02T03:07:00+00:00",
-      "timestamp": 1796180820,
-      "summary": "Smith (glute/elbow) was listed as a non-participant on Wednesday's injury report for the Eagles. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Denzel Boston: Sidelined for Wednesday's practice",
-      "url": "https://www.rotowire.com//football/player/denzel-boston-19298",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-02T03:07:00+00:00",
-      "timestamp": 1796180820,
-      "summary": "The Browns listed Boston (quadriceps) as a non-participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "David Montgomery: Limited at Wednesday's practice",
-      "url": "https://www.rotowire.com//football/player/david-montgomery-13556",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-02T03:04:00+00:00",
-      "timestamp": 1796180640,
-      "summary": "Montgomery (foot) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Nick Pivetta: Inks one-year deal with Washington",
-      "url": "https://www.rotowire.com//baseball/player/nick-pivetta-14014",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-01T06:26:00+00:00",
-      "timestamp": 1796106360,
-      "summary": "Pivetta and the Nationals agreed to terms on a one-year, $10 million contract Tuesday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jarren Duran: Traded to Padres",
-      "url": "https://www.rotowire.com//baseball/player/jarren-duran-15692",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-01T04:56:00+00:00",
-      "timestamp": 1796100960,
-      "summary": "The Red Sox traded Duran to the Padres on Tuesday in exchange for Ryan Lynch, Alex Conover and Kannon Kemp, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Michael Soroka: Signs with Milwaukee",
-      "url": "https://www.rotowire.com//baseball/player/michael-soroka-13863",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-01T04:05:00+00:00",
-      "timestamp": 1796097900,
-      "summary": "Soroka signed a one-year, $16.5 million contract with the Brewers on Tuesday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Pete Fairbanks: Lands in St. Louis",
-      "url": "https://www.rotowire.com//baseball/player/pete-fairbanks-16252",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-01T02:59:00+00:00",
-      "timestamp": 1796093940,
-      "summary": "Fairbanks (shoulder) signed a one-year, $4 million contract with the Cardinals on Tuesday, Katie Woo of The Athletic reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Rafael Devers: Staying with San Francisco",
-      "url": "https://www.rotowire.com//baseball/player/rafael-devers-13179",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-01T02:52:00+00:00",
-      "timestamp": 1796093520,
-      "summary": "The Giants plan to retain Devers (abdomen) through the expiration of the CBA on Tuesday night, Ken Rosenthal of The Athletic reports. Visit RotoWire.com for more analysis on this update."
     }
   ]
 }
