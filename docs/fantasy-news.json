@@ -1,12 +1,120 @@
 {
-  "updated_at": "2026-12-05T07:39:55.038960+00:00",
-  "count": 22,
+  "updated_at": "2026-12-05T20:26:13.236302+00:00",
+  "count": 20,
   "counts": {
     "Fantasy NFL": 15,
     "Fantasy NBA": 5,
-    "Fantasy MLB": 2
+    "Fantasy MLB": 0
   },
   "articles": [
+    {
+      "title": "5 Fantasy Football Waiver Wire Stashes: Week 13 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-05T19:19:51+00:00",
+      "timestamp": 1796498391,
+      "summary": "As we head into Week 13, one smart strategy is to stash players before Sunday's games. That way, you can get ahead of next week's fantasy football waiver wire rush. That's where this article comes..."
+    },
+    {
+      "title": "The Primer: Week 13 Edition (2026 Fantasy Football)",
+      "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-05T12:22:31+00:00",
+      "timestamp": 1796473351,
+      "summary": "The Primer is presented by Leaguebase. Leaguebase is the private clubhouse for the one league that actually matters: the one with a decade of rivalries and inside jokes behind it. Connect your..."
+    },
+    {
+      "title": "Brock Purdy: Traveling to New York",
+      "url": "https://www.rotowire.com//football/player/brock-purdy-15834",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-05T12:21:00+00:00",
+      "timestamp": 1796473260,
+      "summary": "Purdy (personal) is flying to join the 49ers ahead of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jadarian Price: Suffers season-ending ACL tear",
+      "url": "https://www.rotowire.com//football/player/jadarian-price-19299",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-05T12:06:00+00:00",
+      "timestamp": 1796472360,
+      "summary": "Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jalen Green: Expected to play Monday",
+      "url": "https://www.rotowire.com//basketball/player/jalen-green-5230",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-05T11:31:00+00:00",
+      "timestamp": 1796470260,
+      "summary": "Head coach Jamahl Mosley said Saturday that the plan is for Green (illness) to make his Pelicans debut in Monday's game against Golden State, Jim Eichenhofer of the Pelicans' official site..."
+    },
+    {
+      "title": "Karl-Anthony Towns: Practices Saturday",
+      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-05T10:36:00+00:00",
+      "timestamp": 1796466960,
+      "summary": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Norman Powell: Practicing but won't play Monday",
+      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-05T10:26:00+00:00",
+      "timestamp": 1796466360,
+      "summary": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago..."
+    },
+    {
+      "title": "Harold Fannin: Clears concussion protocol",
+      "url": "https://www.rotowire.com//football/player/harold-fannin-18472",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-05T10:19:00+00:00",
+      "timestamp": 1796465940,
+      "summary": "Fannin has cleared the league's concussion protocol and no longer has an injury designation for Sunday's game against the Bengals. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Immanuel Quickley: Good to go for Monday",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-05T10:10:00+00:00",
+      "timestamp": 1796465400,
+      "summary": "Quickley (foot) is good to go for Monday's game against the Hornets, Vivek Jacob of the Raptors' official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Scottie Barnes: Will play Monday",
+      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-05T10:07:00+00:00",
+      "timestamp": 1796465220,
+      "summary": "Barnes (knee/elbow) will play in Monday's game against the Hornets, Vivek Jacob of the Raptors' official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Romeo Doubs: Set to return for Week 13",
+      "url": "https://www.rotowire.com//football/player/romeo-doubs-16027",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-05T09:57:00+00:00",
+      "timestamp": 1796464620,
+      "summary": "The Patriots are expected to activate Doubs (shoulder) from injured reserve Saturday, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Justin Herbert: Set to return Sunday",
+      "url": "https://www.rotowire.com//football/player/justin-herbert-14446",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-05T09:52:00+00:00",
+      "timestamp": 1796464320,
+      "summary": "Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update."
+    },
     {
       "title": "Fantasy Football Start/Sit Lineup Advice: Running Backs (Week 13)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-running-backs-week-13-2026/",
@@ -78,132 +186,6 @@
       "published": "2026-12-04T12:06:29+00:00",
       "timestamp": 1796385989,
       "summary": "Every week, fantasy football matchups are won and lost based on who's available. Below are some of the bigger names on this week's injury report, along with what to expect. Waiver Wire Advice..."
-    },
-    {
-      "title": "Cooper Flagg: Scores 38 in loss",
-      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-04T09:41:00+00:00",
-      "timestamp": 1796377260,
-      "summary": "Flagg logged 38 points (13-25 FG, 2-7 3Pt, 10-10 FT), seven rebounds, eight assists and a block in 41 minutes during Friday's 129-122 loss to the Spurs. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "Victor Wembanyama: Drops 40 points with three stocks in win",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-04T09:25:00+00:00",
-      "timestamp": 1796376300,
-      "summary": "Wembanyama erupted for 40 points (13-21 FG, 3-7 3Pt, 11-13 FT), six rebounds, two assists, one steal and two blocks over 36 minutes in Friday's 129-122 win over the Mavs. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Fantasy Football Start/Sit Lineup Advice: Quarterbacks (Week 13)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-quarterbacks-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T09:22:39+00:00",
-      "timestamp": 1796376159,
-      "summary": "Sam Darnold, Joe Milton III and Cam Ward are among the quarterbacks fantasy managers are weighing as the fantasy football playoffs approach. Use our Who Should I Start? tool to compare players or..."
-    },
-    {
-      "title": "Fantasy Football Start/Sit Lineup Advice: Wide Receivers (Week 13)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-wide-receivers-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T09:19:27+00:00",
-      "timestamp": 1796375967,
-      "summary": "Josh Cameron, Malachi Fields and KC Concepcion Jr. are among the wide receivers fantasy managers are weighing as the fantasy football playoffs approach. Use our Who Should I Start? tool to compare..."
-    },
-    {
-      "title": "Jalen Johnson: Drops 23 points in win",
-      "url": "https://www.rotowire.com//basketball/player/jalen-johnson-5329",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-04T07:15:00+00:00",
-      "timestamp": 1796368500,
-      "summary": "Johnson amassed 23 points (8-13 FG, 0-2 3Pt, 7-8 FT), nine rebounds and six assists over 33 minutes during Friday's 107-98 win over the 76ers. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "LeBron James: Scores game-high 28 points in loss",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-04T07:06:00+00:00",
-      "timestamp": 1796367960,
-      "summary": "James finished with 28 points (10-16 FG, 5-7 3Pt, 3-3 FT), four rebounds, four assists and one steal over 36 minutes in Friday's 107-98 loss to the Hawks. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "Luguentz Dort: Won't return Friday",
-      "url": "https://www.rotowire.com//basketball/player/luguentz-dort-4808",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-04T05:32:00+00:00",
-      "timestamp": 1796362320,
-      "summary": "Dort (shoulder) won't return to Friday's game against the 76ers. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jeremiyah Love: 'Looked good' in return to practice",
-      "url": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T04:46:00+00:00",
-      "timestamp": 1796359560,
-      "summary": "Head coach Mike LaFleur said Friday that Love \"looked good\" in his return to practice this week, Josh Weinfuss of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jadarian Price: No practice Friday",
-      "url": "https://www.rotowire.com//football/player/jadarian-price-19299",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T04:18:00+00:00",
-      "timestamp": 1796357880,
-      "summary": "Price (knee) didn't participate in Friday's practice, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Brock Purdy: Now questionable for Sunday",
-      "url": "https://www.rotowire.com//football/player/brock-purdy-15834",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T04:09:00+00:00",
-      "timestamp": 1796357340,
-      "summary": "Purdy won't travel with the 49ers ahead of Sunday's game at the Giants and now is listed as questionable for that matchup due to personal reasons, Matt Barrows of The Athletic reports. Visit..."
-    },
-    {
-      "title": "Tank Dell: Late addition to injury report",
-      "url": "https://www.rotowire.com//football/player/tank-dell-16935",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T02:28:00+00:00",
-      "timestamp": 1796351280,
-      "summary": "Dell (shoulder) was added to Houston's injury report Friday, as he's listed as questionable for Sunday's game at Pittsburgh after logging a limited practice. Visit RotoWire.com for more analysis..."
-    },
-    {
-      "title": "David Montgomery: Cleared for Sunday night",
-      "url": "https://www.rotowire.com//football/player/david-montgomery-13556",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T02:25:00+00:00",
-      "timestamp": 1796351100,
-      "summary": "Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Brandon Lowe: Does not sign before lockout",
-      "url": "https://www.rotowire.com//baseball/player/brandon-lowe-13897",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-03T09:40:00+00:00",
-      "timestamp": 1796290800,
-      "summary": "Lowe didn't sign with a team prior to the expiration of the CBA at 11:59 pm ET on Dec. 1, mlb reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Randy Arozarena: Remains on open market",
-      "url": "https://www.rotowire.com//baseball/player/randy-arozarena-14452",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-03T08:55:00+00:00",
-      "timestamp": 1796288100,
-      "summary": "Arozarena did not sign with a team prior to the expiration of the CBA at 11:59 pm ET on Dec. 1, MLB.com reports. Visit RotoWire.com for more analysis on this update."
     }
   ]
 }
