@@ -1,38 +1,182 @@
 {
-  "updated_at": "2026-12-06T07:27:11.813470+00:00",
-  "count": 19,
+  "updated_at": "2026-12-06T20:27:28.355761+00:00",
+  "count": 20,
   "counts": {
-    "Fantasy NFL": 14,
+    "Fantasy NFL": 15,
     "Fantasy NBA": 5,
     "Fantasy MLB": 0
   },
   "articles": [
     {
-      "title": "5 Fantasy Football Waiver Wire Stashes: Week 13 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-13-2026/",
+      "title": "Fantasy Football Week 13 Player Grades & Start/Sit Advice (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-13-player-grades-start-sit-advice-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-05T19:19:51+00:00",
-      "timestamp": 1796498391,
-      "summary": "As we head into Week 13, one smart strategy is to stash players before Sunday's games. That way, you can get ahead of next week's fantasy football waiver wire rush. That's where this article comes..."
+      "published": "2026-12-06T13:11:34+00:00",
+      "timestamp": 1796562694,
+      "summary": "Josh Allen (A+) is the top-graded quarterback in our Week 13 fantasy football Quick Grades against New England, while Jahmyr Gibbs and Bijan Robinson earn A+ grades at running back in the..."
     },
     {
       "title": "The Primer: Week 13 Edition (2026 Fantasy Football)",
       "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-05T12:22:31+00:00",
-      "timestamp": 1796473351,
+      "published": "2026-12-06T13:11:31+00:00",
+      "timestamp": 1796562691,
       "summary": "The Primer is presented by Leaguebase. Leaguebase is the private clubhouse for the one league that actually matters: the one with a decade of rivalries and inside jokes behind it. Connect your..."
     },
     {
-      "title": "Jadarian Price: Suffers season-ending ACL tear",
-      "url": "https://www.rotowire.com//football/player/jadarian-price-19299",
+      "title": "5 Fantasy Football Waiver Wire Stashes: Week 13 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T13:10:51+00:00",
+      "timestamp": 1796562651,
+      "summary": "As we head into Week 13, one smart strategy is to stash players before Sunday's games. That way, you can get ahead of next week's fantasy football waiver wire rush. That's where this article comes..."
+    },
+    {
+      "title": "Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 13)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T13:10:44+00:00",
+      "timestamp": 1796562644,
+      "summary": "Feel free to use these tiered half-point PPR fantasy football rankings as a tiebreaker for your difficult lineup decisions. Beneath the tiers, I'll offer brief thoughts on a few of the borderline..."
+    },
+    {
+      "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 13)",
+      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T13:10:41+00:00",
+      "timestamp": 1796562641,
+      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
+    },
+    {
+      "title": "3 Bold Predictions for Week 13 (2026 Fantasy Football)",
+      "url": "https://www.fantasypros.com/2026/12/3-bold-predictions-for-week-13-2026-fantasy-football/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T13:10:33+00:00",
+      "timestamp": 1796562633,
+      "summary": "The bold predictions were disastrous again last week. With three more incorrect bold predictions, my season record sits at a wholly unacceptable 8-27-1. I've got a lot of work to do, and it starts..."
+    },
+    {
+      "title": "Fantasy Football: Last-Minute Advice for Week 13 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-last-minute-advice-for-week-13-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T12:27:52+00:00",
+      "timestamp": 1796560072,
+      "summary": "We're here for three straight hours leading up to kickoff with live coverage to get you ready for NFL Sunday and help you dominate your fantasy football league. We'll be here for all your..."
+    },
+    {
+      "title": "Fantasy Football Week 13 Rankings From the Most Accurate Experts",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-13-rankings-from-the-most-accurate-experts-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T12:25:25+00:00",
+      "timestamp": 1796559925,
+      "summary": "Every fantasy football lineup decision carries extra weight in Week 13 of the 2026 NFL season. Whether you are fighting for a fantasy playoff spot, chasing a first-round bye or looking for a..."
+    },
+    {
+      "title": "Jonathon Brooks: Officially active in Week 13",
+      "url": "https://www.rotowire.com//football/player/jonathon-brooks-17747",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-05T12:06:00+00:00",
-      "timestamp": 1796472360,
-      "summary": "Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-06T12:05:00+00:00",
+      "timestamp": 1796558700,
+      "summary": "Brooks (groin) is active for Sunday's Week 13 matchup against the Vikings, Darin Gantt of the team's official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Keon Coleman: Inactive for Week 13 in coach's decision",
+      "url": "https://www.rotowire.com//football/player/keon-coleman-17732",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T12:03:00+00:00",
+      "timestamp": 1796558580,
+      "summary": "Coleman is inactive for Sunday's game against the Patriots in a coach's decision. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Romeo Doubs: Active for Sunday's game",
+      "url": "https://www.rotowire.com//football/player/romeo-doubs-16027",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T12:02:00+00:00",
+      "timestamp": 1796558520,
+      "summary": "Doubs (shoulder) is listed as active for Sunday's game against the Bills, Mark Daniels of MassLive.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jordan Addison: Officially back in Week 13",
+      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T12:00:00+00:00",
+      "timestamp": 1796558400,
+      "summary": "Addison (thumb) is active for Sunday's game against the Panthers, Ben Goessling of The Minnesota Star Tribune reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "DeVonta Smith: Active for Week 13",
+      "url": "https://www.rotowire.com//football/player/devonta-smith-15406",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T11:38:00+00:00",
+      "timestamp": 1796557080,
+      "summary": "Smith (glute/elbow) is listed as active Sunday in Arizona. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Dejounte Murray: Won't suit up Sunday",
+      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-06T11:13:00+00:00",
+      "timestamp": 1796555580,
+      "summary": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Norman Powell: Officially doubtful for Monday",
+      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-06T11:08:00+00:00",
+      "timestamp": 1796555280,
+      "summary": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tobias Harris: Practices in full Sunday",
+      "url": "https://www.rotowire.com//basketball/player/tobias-harris-3211",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-06T10:52:00+00:00",
+      "timestamp": 1796554320,
+      "summary": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Is Carnell Tate Playing Today? Fantasy Football Injury Update & Week 13 Outlook (2026)",
+      "url": "https://www.fantasypros.com/2026/12/is-carnell-tate-playing-today-fantasy-football-injury-update-week-13-outlook-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T09:59:56+00:00",
+      "timestamp": 1796551196,
+      "summary": "Another weekend of NFL football has arrived! Unfortunately, the injury watch for fantasy football managers is also here, and that's certainly the case for Carnell Tate. Players who appear on the..."
+    },
+    {
+      "title": "Is DeVonta Smith Playing Today? Fantasy Football Injury Update & Week 13 Outlook (2026)",
+      "url": "https://www.fantasypros.com/2026/12/is-devonta-smith-playing-today-fantasy-football-injury-update-week-13-outlook-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-06T09:53:58+00:00",
+      "timestamp": 1796550838,
+      "summary": "Another weekend of NFL football has arrived! Unfortunately, the injury watch for fantasy football managers is also here, and that's certainly the case for DeVonta Smith. Players who appear on the..."
+    },
+    {
+      "title": "Jaden McDaniels: Late addition to injury report",
+      "url": "https://www.rotowire.com//basketball/player/jaden-mcdaniels-5221",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-06T09:27:00+00:00",
+      "timestamp": 1796549220,
+      "summary": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Ja Morant: Plays well against former club",
@@ -42,141 +186,6 @@
       "published": "2026-12-05T10:00:00+00:00",
       "timestamp": 1796464800,
       "summary": "Morant finished with 26 points (10-21 FG, 4-8 3Pt, 2-3 FT), three rebounds, one assist and one steal over 33 minutes in Saturday's 102-88 loss to Memphis. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "Paul George: Records double-double",
-      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-05T08:39:00+00:00",
-      "timestamp": 1796459940,
-      "summary": "George posted 16 points (5-12 FG, 0-5 3Pt, 6-7 FT), 10 rebounds and three assists across 34 minutes during Saturday's 117-103 win over Detroit. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Payton Pritchard: Pours in 23 points off bench",
-      "url": "https://www.rotowire.com//basketball/player/payton-pritchard-5131",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-05T08:36:00+00:00",
-      "timestamp": 1796459760,
-      "summary": "Pritchard amassed 23 points (11-18 FG, 1-6 3Pt), a rebound, five assists and a steal across 33 minutes during Saturday's 117-103 win over Detroit. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Derrick White: Hands out eight assists Saturday",
-      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-05T08:34:00+00:00",
-      "timestamp": 1796459640,
-      "summary": "White registered 12 points (4-6 FG, 2-2 3Pt, 2-2 FT), six rebounds, eight assists, a steal and a block across 34 minutes during Saturday's 117-103 win over the Pistons. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Daniss Jenkins: Leads Detroit with 22 points",
-      "url": "https://www.rotowire.com//basketball/player/daniss-jenkins-6336",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-05T08:33:00+00:00",
-      "timestamp": 1796459580,
-      "summary": "Jenkins notched 22 points (8-12 FG, 4-7 3Pt, 2-2 FT), two rebounds, three assists, two steals and a block across 37 minutes during Saturday's 117-103 loss to Boston. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Brock Purdy: Joins team in New Jersey, playing Sunday",
-      "url": "https://www.rotowire.com//football/player/brock-purdy-15834",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-05T04:13:00+00:00",
-      "timestamp": 1796443980,
-      "summary": "Purdy (personal) has joined the 49ers in New Jersey and will play in Sunday's game against the Giants, per Dianna Russini of BetUS TV. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Romeo Doubs: Officially activated from IR",
-      "url": "https://www.rotowire.com//football/player/romeo-doubs-16027",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-05T01:43:00+00:00",
-      "timestamp": 1796434980,
-      "summary": "The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "RJ Harvey: Activated from injured reserve",
-      "url": "https://www.rotowire.com//football/player/rj-harvey-18522",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-05T01:33:00+00:00",
-      "timestamp": 1796434380,
-      "summary": "The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Fantasy Football Start/Sit Lineup Advice: Running Backs (Week 13)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-running-backs-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T19:23:20+00:00",
-      "timestamp": 1796412200,
-      "summary": "Chris Rodriguez Jr., Ollie Gordon II and Travis Etienne Jr. are among the running backs fantasy managers are weighing as the fantasy football playoffs approach. Use our Who Should I Start? tool to..."
-    },
-    {
-      "title": "Fantasy Football Week 13 Player Grades & Start/Sit Advice (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-13-player-grades-start-sit-advice-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T18:43:34+00:00",
-      "timestamp": 1796409814,
-      "summary": "Josh Allen (A+) is the top-graded quarterback in our Week 13 fantasy football Quick Grades against New England, while Jahmyr Gibbs and Bijan Robinson both earn A+ grades at running back in the..."
-    },
-    {
-      "title": "The 10 Most Intriguing Fantasy Players of Week 13 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/the-10-most-intriguing-fantasy-players-of-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T16:02:22+00:00",
-      "timestamp": 1796400142,
-      "summary": "It's the holiday season, a time of goodwill and gratitude. It's also the home stretch of the fantasy season, a time of excitement and angst. Some of you will reach the end of the line in your..."
-    },
-    {
-      "title": "Fantasy Football IDP Start/Sit Lineup Advice: Week 13 (2026)Â",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-idp-start-sit-lineup-advice-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T14:14:57+00:00",
-      "timestamp": 1796393697,
-      "summary": "Thursday Night Football is complete, and fantasy football managers now turn their attention to the weekend's contests as we try to decide which players to start and which players to sit. For IDP..."
-    },
-    {
-      "title": "Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 13)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T12:06:44+00:00",
-      "timestamp": 1796386004,
-      "summary": "Feel free to use these tiered half-point PPR fantasy football rankings as a tiebreaker for your difficult lineup decisions. Beneath the tiers, I'll offer brief thoughts on a few of the borderline..."
-    },
-    {
-      "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 13)",
-      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T12:06:41+00:00",
-      "timestamp": 1796386001,
-      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
-    },
-    {
-      "title": "3 Bold Predictions for Week 13 (2026 Fantasy Football)",
-      "url": "https://www.fantasypros.com/2026/12/3-bold-predictions-for-week-13-2026-fantasy-football/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T12:06:33+00:00",
-      "timestamp": 1796385993,
-      "summary": "The bold predictions were disastrous again last week. With three more incorrect bold predictions, my season record sits at a wholly unacceptable 8-27-1. I've got a lot of work to do, and it starts..."
-    },
-    {
-      "title": "18 Injuries to Know for Week 13 (2026 Fantasy Football)",
-      "url": "https://www.fantasypros.com/2026/12/18-injuries-to-know-for-week-13-2026-fantasy-football/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-04T12:06:29+00:00",
-      "timestamp": 1796385989,
-      "summary": "Every week, fantasy football matchups are won and lost based on who's available. Below are some of the bigger names on this week's injury report, along with what to expect. Waiver Wire Advice..."
     }
   ]
 }
