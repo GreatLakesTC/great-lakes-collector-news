@@ -1,20 +1,62 @@
 {
-  "updated_at": "2026-12-08T02:02:12.429895+00:00",
-  "count": 30,
+  "updated_at": "2026-12-08T18:30:47.266261+00:00",
+  "count": 28,
   "articles": [
+    {
+      "title": "Historic OPOY race: Jahmyr Gibbs, Jaxon Smith-Njigba battle for award as both look to rewrite record books",
+      "url": "https://www.cbssports.com/nfl/news/historic-opoy-race-jahmyr-gibbs-jaxon-smith-njigba-award-rewrite-record-books/",
+      "source": "CBS NFL",
+      "published": "Tue, 08 Dec 2026 16:13:45 +0000",
+      "timestamp": 1796746425.0
+    },
+    {
+      "title": "Seahawks improve NFL playoffs outlook with rout of Cowboys; Michigan must pivot after DeBoer rejection",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-improve-nfl-playoffs-outlook-with-rout-of-cowboys-michigan-must-pivot-after-deboer-rejection/",
+      "source": "CBS NBA",
+      "published": "Tue, 08 Dec 2026 13:56:20 +0000",
+      "timestamp": 1796738180.0
+    },
+    {
+      "title": "Prisco's NFL Week 14 Power Rankings: Steelers changing the narrative, Bears climb to No. 2",
+      "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/",
+      "source": "CBS NFL",
+      "published": "Tue, 08 Dec 2026 09:59:24 +0000",
+      "timestamp": 1796723964.0
+    },
+    {
+      "title": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem",
+      "url": "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/",
+      "source": "CBS NFL",
+      "published": "Tue, 08 Dec 2026 04:46:22 +0000",
+      "timestamp": 1796705182.0
+    },
+    {
+      "title": "Brittany Raphino - 2026 Panini Instant CONCACAF #12",
+      "url": "https://insider.cards/story/brittany-raphino-2026-panini-instant-concacaf-12-eaa4ab/",
+      "source": "Hobby",
+      "published": "Tue, 08 Dec 2026 03:21:43 +0000",
+      "timestamp": 1796700103.0
+    },
+    {
+      "title": "Top 10 Basketball Card Rookies To Invest In For The 2026-27 NBA Class",
+      "url": "https://insider.cards/story/top-10-basketball-card-rookies-to-invest-in-for-the-2026-27-nba-class-9272b4/",
+      "source": "Hobby",
+      "published": "Tue, 08 Dec 2026 02:36:00 +0000",
+      "timestamp": 1796697360.0
+    },
+    {
+      "title": "Shedeur Sanders’ Iconic Move Inspires Unexpected Decision by Topps Trading Cards",
+      "url": "https://insider.cards/story/shedeur-sanders-iconic-move-inspires-unexpected-decision-by-topps-3ccb69/",
+      "source": "Hobby",
+      "published": "Tue, 08 Dec 2026 00:05:00 +0000",
+      "timestamp": 1796688300.0
+    },
     {
       "title": "1958 Topps Cello Box Sells for $799,500, Josh Gibson Signed Photo Brings $356,700 at REA",
       "url": "https://insider.cards/story/1958-topps-cello-box-sells-for-usd-799-500-josh-gibson-signed-photo-70ada9/",
       "source": "Hobby",
-      "published": "Mon, 07 Dec 2026 23:51:00 +0000",
-      "timestamp": 1796687460.0
-    },
-    {
-      "title": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense",
-      "url": "https://www.cbssports.com/nfl/draft/news/wilsons-2027-nfl-mock-draft-cj-carr-qb1-cards-trade-up-passer-eagles-offense/",
-      "source": "CBS NFL",
-      "published": "Mon, 07 Dec 2026 22:26:05 +0000",
-      "timestamp": 1796682365.0
+      "published": "Mon, 07 Dec 2026 23:52:51 +0000",
+      "timestamp": 1796687571.0
     },
     {
       "title": "How to Collect 2026 Topps Chrome® Update Mickey & Friends",
@@ -25,10 +67,24 @@
     },
     {
       "title": "2026 Topps Chrome® Update Series Baseball: Top RDPAs to Collect",
-      "url": "https://insider.cards/story/2026-topps-chrome-update-series-baseball-top-rdpas-to-collect-7bef04/",
+      "url": "https://insider.cards/story/2026-topps-chrome-update-series-baseball-product-history-9913d8/",
       "source": "Hobby",
       "published": "Mon, 07 Dec 2026 20:52:10 +0000",
       "timestamp": 1796676730.0
+    },
+    {
+      "title": "2026 Topps T205 Baseball Review: Vintage Design, New Chases And Is It Worth Buying?",
+      "url": "https://insider.cards/story/2026-topps-t205-baseball-review-vintage-design-new-chases-and-is-it-d8fe7e/",
+      "source": "Hobby",
+      "published": "Mon, 07 Dec 2026 20:45:00 +0000",
+      "timestamp": 1796676300.0
+    },
+    {
+      "title": "2026 Topps T205 Product History",
+      "url": "https://insider.cards/story/2026-topps-t205-product-history-312373/",
+      "source": "Hobby",
+      "published": "Mon, 07 Dec 2026 20:34:50 +0000",
+      "timestamp": 1796675690.0
     },
     {
       "title": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
@@ -43,41 +99,6 @@
       "source": "Hobby",
       "published": "Mon, 07 Dec 2026 19:58:06 +0000",
       "timestamp": 1796673486.0
-    },
-    {
-      "title": "Take a look at Topps’ 1 of 1 Debut Patch cards of Carter Jensen, Jac Caglianone",
-      "url": "https://insider.cards/story/take-a-look-at-topps-1-of-1-debut-patch-cards-of-carter-jensen-jac-15d9fd/",
-      "source": "Hobby",
-      "published": "Mon, 07 Dec 2026 18:43:04 +0000",
-      "timestamp": 1796668984.0
-    },
-    {
-      "title": "Michael Penix Jr. to miss Week 14 with shoulder injury as Falcons' quarterback woes intensify",
-      "url": "https://www.cbssports.com/nfl/news/michael-penix-jr-ruled-out-for-week-13-matchup-vs-lions-with-shoulder-injury/",
-      "source": "CBS NFL",
-      "published": "Mon, 07 Dec 2026 17:47:09 +0000",
-      "timestamp": 1796665629.0
-    },
-    {
-      "title": "Topps Merlin UCC 2025/26: Collector’s Guide & Top Cards",
-      "url": "https://insider.cards/story/topps-merlin-ucc-2025-26-collectors-guide-and-top-cards-316d89/",
-      "source": "Hobby",
-      "published": "Mon, 07 Dec 2026 16:45:27 +0000",
-      "timestamp": 1796661927.0
-    },
-    {
-      "title": "J.K. Dobbins signs with Jaguars: Jacksonville adds former Broncos RB with Bhayshul Tuten ailing, per report",
-      "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-signs-jaguars-jacksonville-broncos-rb-bhayshul-tuten-ailing-report/",
-      "source": "CBS NFL",
-      "published": "Mon, 07 Dec 2026 16:34:20 +0000",
-      "timestamp": 1796661260.0
-    },
-    {
-      "title": "Raiders QB Fernando Mendoza’s Biggest Topps Chrome Rookie Card Just Surfaced",
-      "url": "https://insider.cards/story/raiders-qb-fernando-mendozas-biggest-topps-chrome-rookie-card-just-598088/",
-      "source": "Hobby",
-      "published": "Mon, 07 Dec 2026 16:24:51 +0000",
-      "timestamp": 1796660691.0
     },
     {
       "title": "Legendary track record has Bochy set for just due in Cooperstown",
@@ -115,13 +136,6 @@
       "timestamp": 1796391094.0
     },
     {
-      "title": "2026 Topps Chrome Update Series Baseball Product History",
-      "url": "https://insider.cards/story/2026-topps-chrome-update-series-baseball-product-history-9913d8/",
-      "source": "Hobby",
-      "published": "Thu, 03 Dec 2026 18:28:23 +0000",
-      "timestamp": 1796322503.0
-    },
-    {
       "title": "Dejounte Murray-Jalen Green trade grades: Pelicans, Suns swap problems as two guards get fresh starts",
       "url": "https://www.cbssports.com/nba/news/dejounte-murray-jalen-green-trade-grades-pelicans-suns/",
       "source": "CBS NBA",
@@ -129,25 +143,11 @@
       "timestamp": 1796304629.0
     },
     {
-      "title": "NBA rumors: Pelicans, Suns making progress on potential Dejounte Murray for Jalen Green trade",
-      "url": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-suns-dejounte-murray-jalen-green-trade/",
-      "source": "CBS NBA",
-      "published": "Thu, 03 Dec 2026 02:17:58 +0000",
-      "timestamp": 1796264278.0
-    },
-    {
       "title": "2026-27 MLB free agent tracker: Who's left on the market as lockout shuts down offseason",
       "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
       "source": "CBS MLB",
       "published": "Wed, 02 Dec 2026 20:07:28 +0000",
       "timestamp": 1796242048.0
-    },
-    {
-      "title": "NBA Power Rankings: LeBron James heating up as 76ers stay perfect in clutch games; Rockets, Heat on the rise",
-      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-lebron-james-spurs-rockets-heat-lakers/",
-      "source": "CBS NBA",
-      "published": "Wed, 02 Dec 2026 18:54:02 +0000",
-      "timestamp": 1796237642.0
     },
     {
       "title": "Jarren Duran trade grades: Padres make buy-low addition that could reap benefits; Red Sox finally move on",
@@ -178,13 +178,6 @@
       "timestamp": 1796156174.0
     },
     {
-      "title": "NBA Rookie Rankings: Darius Acuff Jr. skyrockets to No. 1, AJ Dybantsa moves up",
-      "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-dec-1-darius-acuff-jr-yaxel-lendeborg-cameron-boozer-aj-dybantsa-darryn-peterson/",
-      "source": "CBS NBA",
-      "published": "Tue, 01 Dec 2026 16:07:42 +0000",
-      "timestamp": 1796141262.0
-    },
-    {
       "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal",
       "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
       "source": "CBS MLB",
@@ -204,13 +197,6 @@
       "source": "CBS MLB",
       "published": "Sat, 28 Nov 2026 23:25:21 +0000",
       "timestamp": 1795908321.0
-    },
-    {
-      "title": "Henry Davis trade grades: Pirates cut ties with former No. 1 pick, add utilityman Tim Tawa from Diamondbacks",
-      "url": "https://www.cbssports.com/mlb/news/henry-davis-trade-grades-pirates-diamondbacks-tim-tawa/",
-      "source": "CBS MLB",
-      "published": "Fri, 27 Nov 2026 22:08:08 +0000",
-      "timestamp": 1795817288.0
     }
   ]
 }
