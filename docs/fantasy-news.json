@@ -1,12 +1,165 @@
 {
-  "updated_at": "2026-12-07T08:01:21.371190+00:00",
+  "updated_at": "2026-12-08T01:56:45.762541+00:00",
   "count": 20,
   "counts": {
     "Fantasy NFL": 15,
-    "Fantasy NBA": 5,
-    "Fantasy MLB": 0
+    "Fantasy NBA": 4,
+    "Fantasy MLB": 1
   },
   "articles": [
+    {
+      "title": "Fantasy Football Running Back Handcuff Rankings: Week 14 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-running-back-handcuff-rankings-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-08T00:46:49+00:00",
+      "timestamp": 1796690809,
+      "summary": "This is the regular-season finale in most leagues, and things across the fantasy football landscape are wilder than ever. Week 13 was a wild ride, with breakout performances, disappointing outings..."
+    },
+    {
+      "title": "Fantasy Football QB Streamers & Waiver Wire Targets (Week 14)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-qb-streamers-waiver-wire-targets-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-08T00:46:48+00:00",
+      "timestamp": 1796690808,
+      "summary": "Week 13 of the 2026 NFL season is in the books. Hopefully, your fantasy team earned a victory. However, the only easy win came last week. So, let's look at the top streaming quarterback options..."
+    },
+    {
+      "title": "Fantasy Football Panic Meter: Week 14 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-panic-meter-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T18:53:24+00:00",
+      "timestamp": 1796669604,
+      "summary": "The fantasy football playoffs are just one week away. Congratulations to those who already clinched. If your entire season comes down to the wire this week, it's probably thanks to a player on..."
+    },
+    {
+      "title": "Fantasy Football Rest of Season Rankings: Week 14 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rest-of-season-rankings-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T18:53:21+00:00",
+      "timestamp": 1796669601,
+      "summary": "Each week through the NFL season, we'll look at our fantasy football rest-of-season rankings (ROS) to help you make roster decisions. Below you can find the complete fantasy football..."
+    },
+    {
+      "title": "Fantasy Football Waiver Wire Advice: Players to Add, Stash & Drop (Week 14)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T12:13:42+00:00",
+      "timestamp": 1796645622,
+      "summary": "We are down to brass tacks in the fantasy football world, my friends. (And when you buy tacks, be sure to spend more for the brass variety.) This is the final week of the regular season in most..."
+    },
+    {
+      "title": "Top 5 Fantasy Football Takeaways: Surprises & Disappointments",
+      "url": "https://www.fantasypros.com/2026/12/top-5-fantasy-football-takeaways-surprises-disappointments-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T12:04:02+00:00",
+      "timestamp": 1796645042,
+      "summary": "NFL Week 13 delivered a mix of highs and lows, with pleasant fantasy football surprises and disappointments. This week's article focuses on wide receivers. A rookie wideout had another..."
+    },
+    {
+      "title": "Fantasy Football Waiver Wire Rankings & Pickups: Week 14 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-rankings-pickups-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T10:26:41+00:00",
+      "timestamp": 1796639201,
+      "summary": "Our analysts combine to provide rankings for Week 14 fantasy football waiver wire targets. With the fantasy football playoffs right around the corner, we'll help you prioritize your bids for the..."
+    },
+    {
+      "title": "Emmanuel Clase: Found guilty in pitch-rigging case",
+      "url": "https://www.rotowire.com//baseball/player/emmanuel-clase-16015",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-12-07T09:54:00+00:00",
+      "timestamp": 1796637240,
+      "summary": "Clase (personal) has been found guilty on all four counts related to rigging bets on pitches thrown in major-league games, Sam Blum of The Athletic reports. Visit RotoWire.com for more analysis on..."
+    },
+    {
+      "title": "Tyrese Haliburton: Available to return Monday",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-haliburton-5114",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-07T05:14:00+00:00",
+      "timestamp": 1796620440,
+      "summary": "Haliburton has been diagnosed with right middle finger soreness and is available to return to Monday's game against Miami, Pat Boylan of FanDuel Sports Network Indiana reports. Visit RotoWire.com..."
+    },
+    {
+      "title": "Gui Santos: Entering starting lineup Monday",
+      "url": "https://www.rotowire.com//basketball/player/gui-santos-5738",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-07T04:40:00+00:00",
+      "timestamp": 1796618400,
+      "summary": "Santos is listed in the starting lineup for Monday's game against the Pelicans. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Coby White: Good to go Monday",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-07T03:41:00+00:00",
+      "timestamp": 1796614860,
+      "summary": "White (back) is available for Monday's game against the Raptors. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Stephen Curry: Will play Monday",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-07T03:37:00+00:00",
+      "timestamp": 1796614620,
+      "summary": "Curry (abdomen) will play Monday against New Orleans, Luca Evans of the San Francisco Chronicle reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jordan Addison: Listed as limited Monday",
+      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T03:22:00+00:00",
+      "timestamp": 1796613720,
+      "summary": "Addison (thumb) was listed as a limited participant on Monday's estimated injury report. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Deebo Samuel: Unclear timeline to return to practice",
+      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T03:14:00+00:00",
+      "timestamp": 1796613240,
+      "summary": "Head coach Kyle Shanahan said Monday that it's \"too early to tell\" if Samuel (shoulder) practices his week, Nick Wagoner of ESPN reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Malik Nabers: More targets in the coming weeks?",
+      "url": "https://www.rotowire.com//football/player/malik-nabers-17704",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T02:29:00+00:00",
+      "timestamp": 1796610540,
+      "summary": "In the wake of Sunday's 33-23 loss to the 49ers, a game in which the wide receiver caught just two of his six targets for 27 yards, head coach John Harbaugh acknowledged Monday that the Giants..."
+    },
+    {
+      "title": "Jalen Hurts: Progressing in recovery from blood clots",
+      "url": "https://www.rotowire.com//football/player/jalen-hurts-14416",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T02:12:00+00:00",
+      "timestamp": 1796609520,
+      "summary": "Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed \"positive progress in his recovery,\" including a..."
+    },
+    {
+      "title": "Jeremiyah Love: Expected back in Week 15",
+      "url": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-07T02:02:00+00:00",
+      "timestamp": 1796608920,
+      "summary": "Head coach Mike LaFleur said Monday that Love is \"looking good\" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports. Visit..."
+    },
     {
       "title": "Fantasy Football Waiver Wire Pickups: Early Week 14 Adds (2026)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-pickups-early-week-14-adds-2026/",
@@ -33,159 +186,6 @@
       "published": "2026-12-06T13:11:31+00:00",
       "timestamp": 1796562691,
       "summary": "The Primer is presented by Leaguebase. Leaguebase is the private clubhouse for the one league that actually matters: the one with a decade of rivalries and inside jokes behind it. Connect your..."
-    },
-    {
-      "title": "5 Fantasy Football Waiver Wire Stashes: Week 13 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T13:10:51+00:00",
-      "timestamp": 1796562651,
-      "summary": "As we head into Week 13, one smart strategy is to stash players before Sunday's games. That way, you can get ahead of next week's fantasy football waiver wire rush. That's where this article comes..."
-    },
-    {
-      "title": "Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 13)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T13:10:44+00:00",
-      "timestamp": 1796562644,
-      "summary": "Feel free to use these tiered half-point PPR fantasy football rankings as a tiebreaker for your difficult lineup decisions. Beneath the tiers, I'll offer brief thoughts on a few of the borderline..."
-    },
-    {
-      "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 13)",
-      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T13:10:41+00:00",
-      "timestamp": 1796562641,
-      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
-    },
-    {
-      "title": "3 Bold Predictions for Week 13 (2026 Fantasy Football)",
-      "url": "https://www.fantasypros.com/2026/12/3-bold-predictions-for-week-13-2026-fantasy-football/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T13:10:33+00:00",
-      "timestamp": 1796562633,
-      "summary": "The bold predictions were disastrous again last week. With three more incorrect bold predictions, my season record sits at a wholly unacceptable 8-27-1. I've got a lot of work to do, and it starts..."
-    },
-    {
-      "title": "Fantasy Football: Last-Minute Advice for Week 13 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-last-minute-advice-for-week-13-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T12:27:52+00:00",
-      "timestamp": 1796560072,
-      "summary": "We're here for three straight hours leading up to kickoff with live coverage to get you ready for NFL Sunday and help you dominate your fantasy football league. We'll be here for all your..."
-    },
-    {
-      "title": "Fantasy Football Week 13 Rankings From the Most Accurate Experts",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-13-rankings-from-the-most-accurate-experts-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T12:25:25+00:00",
-      "timestamp": 1796559925,
-      "summary": "Every fantasy football lineup decision carries extra weight in Week 13 of the 2026 NFL season. Whether you are fighting for a fantasy playoff spot, chasing a first-round bye or looking for a..."
-    },
-    {
-      "title": "Is Carnell Tate Playing Today? Fantasy Football Injury Update & Week 13 Outlook (2026)",
-      "url": "https://www.fantasypros.com/2026/12/is-carnell-tate-playing-today-fantasy-football-injury-update-week-13-outlook-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T09:59:56+00:00",
-      "timestamp": 1796551196,
-      "summary": "Another weekend of NFL football has arrived! Unfortunately, the injury watch for fantasy football managers is also here, and that's certainly the case for Carnell Tate. Players who appear on the..."
-    },
-    {
-      "title": "Mason Rudolph: Nearly 300 yards, one TD in Week 13",
-      "url": "https://www.rotowire.com//football/player/mason-rudolph-12629",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T08:57:00+00:00",
-      "timestamp": 1796547420,
-      "summary": "Rudolph was 20-for-29 passing for 286 yards, one touchdown and one interception and had five carries for two yards during Sunday's 13-10 victory against the Texans. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Woody Marks: Leads backfield in carries in loss",
-      "url": "https://www.rotowire.com//football/player/woody-marks-18449",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T08:52:00+00:00",
-      "timestamp": 1796547120,
-      "summary": "Marks rushed 10 times for 45 yards and caught two of three targets for 14 yards during Sunday night's 13-10 loss to Pittsburgh. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "DK Metcalf: Four more catches in Week 13",
-      "url": "https://www.rotowire.com//football/player/dk-metcalf-13424",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T08:50:00+00:00",
-      "timestamp": 1796547000,
-      "summary": "Metcalf posted four catches (on seven targets) for 59 yards during Sunday's 13-10 win versus the Texans. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Marvin Harrison: Four catches during SNF",
-      "url": "https://www.rotowire.com//football/player/marvin-harrison-17674",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T08:48:00+00:00",
-      "timestamp": 1796546880,
-      "summary": "Harrison caught four of six targets for 48 yards during Sunday night's 13-10 loss to the Steelers. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "C.J. Stroud: Tosses one TD on Sunday",
-      "url": "https://www.rotowire.com//football/player/cj-stroud-16886",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-06T08:43:00+00:00",
-      "timestamp": 1796546580,
-      "summary": "Stroud completed 25 of 39 passes for 238 yards, one touchdown and one interception while taking two carries for three yards during Sunday's 13-10 defeat at Pittsburgh. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "De'Andre Hunter: Bounces back with double-double in loss",
-      "url": "https://www.rotowire.com//basketball/player/deandre-hunter-4776",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-06T08:40:00+00:00",
-      "timestamp": 1796546400,
-      "summary": "Hunter ended Sunday's 115-102 loss to the Nuggets with 26 points (9-17 FG, 3-9 3Pt, 5-6 FT), 10 rebounds, four assists, one steal and one block in 37 minutes. Visit RotoWire.com for more analysis..."
-    },
-    {
-      "title": "Nikola Jokic: Notches second straight triple-double",
-      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-06T08:31:00+00:00",
-      "timestamp": 1796545860,
-      "summary": "Jokic dropped 30 points (12-23 FG, 2-7 3Pt, 4-4 FT), 13 rebounds, 10 assists, one steal and one block across 35 minutes during Sunday's 115-102 win over Sacramento. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Dillon Brooks: Pours in season-high 32 in loss",
-      "url": "https://www.rotowire.com//basketball/player/dillon-brooks-4125",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-06T07:44:00+00:00",
-      "timestamp": 1796543040,
-      "summary": "Brooks contributed a team-high 32 points (14-24 FG, 3-6 3Pt, 1-1 FT) and two rebounds in 36 minutes during Sunday's 121-110 loss to the Rockets. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Brandon Ingram: Leads all scorers in loss",
-      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-06T07:08:00+00:00",
-      "timestamp": 1796540880,
-      "summary": "Ingram finished with 35 points (12-21 FG, 2-4 3Pt, 9-10 FT), four rebounds, four assists and two blocks over 37 minutes in Sunday's 105-104 loss to Minnesota. Visit RotoWire.com for more analysis..."
-    },
-    {
-      "title": "Luka Doncic: Just shy of triple-double Sunday",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-06T07:00:00+00:00",
-      "timestamp": 1796540400,
-      "summary": "Doncic finished with 27 points (8-22 FG, 3-10 3Pt, 8-10 FT), 10 rebounds, eight assists and one steal across 37 minutes in Sunday's 117-113 win over the Thunder. Visit RotoWire.com for more..."
     }
   ]
 }
