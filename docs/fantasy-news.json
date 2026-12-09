@@ -1,12 +1,21 @@
 {
-  "updated_at": "2026-12-08T23:30:52.413580+00:00",
-  "count": 21,
+  "updated_at": "2026-12-09T11:13:51.330097+00:00",
+  "count": 20,
   "counts": {
     "Fantasy NFL": 15,
-    "Fantasy NBA": 5,
+    "Fantasy NBA": 4,
     "Fantasy MLB": 1
   },
   "articles": [
+    {
+      "title": "Beyond the Waiver Wire: Fantasy Football Moves to Make (Week 14)",
+      "url": "https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-14-advice/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T00:16:12+00:00",
+      "timestamp": 1796775372,
+      "summary": "Just 4 glorious weeks left of the fantasy football season. One week left in the regular season. Whether you are vying for that last playoff spot or locked into the No. 1 seed...it's time to lock..."
+    },
     {
       "title": "Let's Stream Defenses: Week 14 (2026 Fantasy Football)",
       "url": "https://www.fantasypros.com/2026/12/lets-stream-defenses-week-14-2026-fantasy-football/",
@@ -53,33 +62,6 @@
       "summary": "Week 13 is now in the books. There are numerous fantasy football storylines to track, but perhaps the most significant is the overlooked IDP players who showed out in Week 13. There were a lot of..."
     },
     {
-      "title": "Luka Doncic: Sits out practice Tuesday",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-08T12:48:00+00:00",
-      "timestamp": 1796734080,
-      "summary": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Austin Reaves: Misses Tuesday's practice",
-      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-08T12:43:00+00:00",
-      "timestamp": 1796733780,
-      "summary": "Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Kon Knueppel: Progressing in recovery",
-      "url": "https://www.rotowire.com//basketball/player/kon-knueppel-6540",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-08T12:35:00+00:00",
-      "timestamp": 1796733300,
-      "summary": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
       "title": "Fantasy Football Waiver Wire Advice: Players to Add, Stash & Drop (Week 14)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-14-2026/",
       "source": "FantasyPros",
@@ -116,13 +98,13 @@
       "summary": "Let's take a look at players our analysts consider on the fringe as you weigh your fantasy football waiver wire additions for the week. And also be sure to check out all of our fantasy football..."
     },
     {
-      "title": "OG Anunoby: Fully practicing",
-      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
+      "title": "Cedric Coward: Nears double-double in defeat",
+      "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-08T11:45:00+00:00",
-      "timestamp": 1796730300,
-      "summary": "Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-08T09:40:00+00:00",
+      "timestamp": 1796722800,
+      "summary": "Coward contributed 17 points (7-17 FG, 3-10 3Pt), eight rebounds, four assists, one steal and one block across 34 minutes in Tuesday's 109-91 loss to the Spurs. Visit RotoWire.com for more..."
     },
     {
       "title": "Omar Cooper: Returning to practice Tuesday",
@@ -134,13 +116,58 @@
       "summary": "Jets head coach Aaron Glenn said that Cooper (ankle/groin) will practice Tuesday, Zack Rosenblatt of The Athletic reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Isiah Pacheco: Could return in Week 14",
-      "url": "https://www.rotowire.com//football/player/isiah-pacheco-16104",
+      "title": "Victor Wembanyama: Drops 35 points in win",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-08T09:30:00+00:00",
+      "timestamp": 1796722200,
+      "summary": "Wembanyama finished Tuesday's 109-91 win over the Grizzlies with 35 points (11-24 FG, 4-9 3Pt, 9-11 FT), 14 rebounds, three blocks and one assist in 35 minutes. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Dylan Harper: Won't return Tuesday",
+      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-08T07:43:00+00:00",
+      "timestamp": 1796715780,
+      "summary": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in..."
+    },
+    {
+      "title": "Onyeka Okongwu: Sniffs triple-double in loss",
+      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-08T06:49:00+00:00",
+      "timestamp": 1796712540,
+      "summary": "Okongwu contributed 19 points (7-15 FG, 5-12 3Pt), 14 rebounds and eight assists across 37 minutes in Tuesday's 111-97 loss to the Celtics. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Javonte Williams: Managing ankle issue but should be fine",
+      "url": "https://www.rotowire.com//football/player/javonte-williams-15306",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-08T05:38:00+00:00",
-      "timestamp": 1796708280,
-      "summary": "Lions head coach Dan Campbell said Tuesday that Pacheco (back) is \"in line to be activated\" from injured reserve if Jahmyr Gibbs (ankle) can't play Sunday versus the Titans, Dave Birkett of the..."
+      "published": "2026-12-08T04:52:00+00:00",
+      "timestamp": 1796705520,
+      "summary": "Williams emerged from Monday's loss to the Seahawks with an ankle injury but is expected to suit up for the Cowboys' game against the Rams on Dec. 20, Todd Archer of ESPN.com reports. Visit..."
+    },
+    {
+      "title": "Jordan Addison: Full participant in Tuesday's walkthrough",
+      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-08T04:48:00+00:00",
+      "timestamp": 1796705280,
+      "summary": "Addison (thumb) was a full participant during Tuesday's walkthrough practice. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "CeeDee Lamb: Nursing ankle injury, should play Week 15",
+      "url": "https://www.rotowire.com//football/player/ceedee-lamb-14411",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-08T04:43:00+00:00",
+      "timestamp": 1796704980,
+      "summary": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, Todd Archer of ESPN.com reports...."
     },
     {
       "title": "Joe Mixon: Works out for Seattle again",
@@ -152,24 +179,6 @@
       "summary": "Mixon (foot) took part in a workout with the Seahawks on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Dejounte Murray: Trending toward playing Thursday",
-      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-08T01:00:00+00:00",
-      "timestamp": 1796691600,
-      "summary": "Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "Fantasy Football Running Back Handcuff Rankings: Week 14 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-running-back-handcuff-rankings-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T00:46:49+00:00",
-      "timestamp": 1796690809,
-      "summary": "This is the regular-season finale in most leagues, and things across the fantasy football landscape are wilder than ever. Week 13 was a wild ride, with breakout performances, disappointing outings..."
-    },
-    {
       "title": "Emmanuel Clase: Found guilty in pitch-rigging case",
       "url": "https://www.rotowire.com//baseball/player/emmanuel-clase-16015",
       "source": "RotoWire",
@@ -177,24 +186,6 @@
       "published": "2026-12-07T09:54:00+00:00",
       "timestamp": 1796637240,
       "summary": "Clase has been found guilty on all four counts related to rigging bets on pitches thrown in major-league games, Sam Blum of The Athletic reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Emanuel Wilson: Impresses in return to relevance",
-      "url": "https://www.rotowire.com//football/player/emanuel-wilson-17593",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-07T09:29:00+00:00",
-      "timestamp": 1796635740,
-      "summary": "Wilson rushed 14 times for 87 yards and brought in his only target for 15 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Sam Darnold: Efficient in low-volume night",
-      "url": "https://www.rotowire.com//football/player/sam-darnold-12490",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-07T09:23:00+00:00",
-      "timestamp": 1796635380,
-      "summary": "Darnold completed 10 of 14 passes for 137 yards with no touchdowns or interceptions and rushed once for eight yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com..."
     }
   ]
 }
