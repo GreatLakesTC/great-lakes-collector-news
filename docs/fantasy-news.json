@@ -1,12 +1,138 @@
 {
-  "updated_at": "2026-12-09T11:13:51.330097+00:00",
+  "updated_at": "2026-12-10T02:57:38.117326+00:00",
   "count": 20,
   "counts": {
     "Fantasy NFL": 15,
-    "Fantasy NBA": 4,
-    "Fantasy MLB": 1
+    "Fantasy NBA": 5,
+    "Fantasy MLB": 0
   },
   "articles": [
+    {
+      "title": "6 Fantasy Football Risers & Fallers: Week 14 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-risers-fallers-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T12:24:18+00:00",
+      "timestamp": 1796819058,
+      "summary": "The 2026 NFL season is rolling along, so it's time to look ahead to Week 14. In this article, we'll focus on the biggest fantasy football risers and fallers heading into Week 14. Waiver Wire..."
+    },
+    {
+      "title": "Fantasy Football Rankings: Most Accurate Experts (Week 14)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-most-accurate-experts-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T12:24:14+00:00",
+      "timestamp": 1796819054,
+      "summary": "The fantasy football playoffs are here for many leagues, making every Week 14 start/sit decision critical. Whether you are chasing a playoff berth or looking to advance to the next round, our..."
+    },
+    {
+      "title": "Fantasy Football Week 14 Start/Sit Advice: Waiver Wire Pickups & Streamers",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-14-start-sit-advice-waiver-wire-pickups-streamers-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T09:49:10+00:00",
+      "timestamp": 1796809750,
+      "summary": "Should you start Cam Ward, Fernando Mendoza, AJ Barner or Pat Bryant in Week 14? Making a successful fantasy football waiver wire pickup is only half the battle. With playoff spots on the line,..."
+    },
+    {
+      "title": "Fantasy Football Week 14 Injury Report: News & Updates",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-14-injury-report-news-updates-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T08:28:32+00:00",
+      "timestamp": 1796804912,
+      "summary": "The fantasy football playoffs are approaching, making the latest NFL injury updates particularly important ahead of Week 14. Jahmyr Gibbs, Tee Higgins, Kyren Williams and Cam Skattebo headline the..."
+    },
+    {
+      "title": "Lauri Markkanen: Upgraded to questionable for Thursday",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-09T05:57:00+00:00",
+      "timestamp": 1796795820,
+      "summary": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Terrence Shannon: Questionable for Thursday",
+      "url": "https://www.rotowire.com//basketball/player/terrence-shannon-6278",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-09T05:40:00+00:00",
+      "timestamp": 1796794800,
+      "summary": "Shannon (knee) is listed as questionable for Thursday's game against the Kings. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jaden McDaniels: Off injury report Thursday",
+      "url": "https://www.rotowire.com//basketball/player/jaden-mcdaniels-5221",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-09T05:33:00+00:00",
+      "timestamp": 1796794380,
+      "summary": "McDaniels (illness) is not listed on the injury report for Thursday's game against the Kings. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "LaMelo Ball: Out again Thursday",
+      "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-09T05:22:00+00:00",
+      "timestamp": 1796793720,
+      "summary": "Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Austin Reaves: Off injury report Thursday",
+      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-09T05:21:00+00:00",
+      "timestamp": 1796793660,
+      "summary": "Reaves (heel) is not listed on the injury report for Thursday's game against the Jazz. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Matthew Stafford: Full practice Wednesday",
+      "url": "https://www.rotowire.com//football/player/matthew-stafford-5971",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T04:18:00+00:00",
+      "timestamp": 1796789880,
+      "summary": "Stafford (right elbow) practiced fully Wednesday, Adam Caplan of SiriusXM NFL Radio reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Malik Willis: Limited at practice Wednesday",
+      "url": "https://www.rotowire.com//football/player/malik-willis-15872",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T03:08:00+00:00",
+      "timestamp": 1796785680,
+      "summary": "Willis (groin) returned to a limited practice Wednesday, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "D'Andre Swift: Tending to knee injury",
+      "url": "https://www.rotowire.com//football/player/dandre-swift-14394",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T02:39:00+00:00",
+      "timestamp": 1796783940,
+      "summary": "Swift was limited at Wednesday's walkthrough due to a knee injury. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Matthew Golden: Limited listing Wednesday",
+      "url": "https://www.rotowire.com//football/player/matthew-golden-18500",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T02:31:00+00:00",
+      "timestamp": 1796783460,
+      "summary": "Golden (ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Caleb Williams: Avoids Week 14 injury report",
+      "url": "https://www.rotowire.com//football/player/caleb-williams-17695",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-09T02:30:00+00:00",
+      "timestamp": 1796783400,
+      "summary": "Williams (finger) didn't appear on the Bears' initial Week 14 injury report posted Wednesday. Visit RotoWire.com for more analysis on this update."
+    },
     {
       "title": "Beyond the Waiver Wire: Fantasy Football Moves to Make (Week 14)",
       "url": "https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-14-advice/",
@@ -60,132 +186,6 @@
       "published": "2026-12-08T14:03:39+00:00",
       "timestamp": 1796738619,
       "summary": "Week 13 is now in the books. There are numerous fantasy football storylines to track, but perhaps the most significant is the overlooked IDP players who showed out in Week 13. There were a lot of..."
-    },
-    {
-      "title": "Fantasy Football Waiver Wire Advice: Players to Add, Stash & Drop (Week 14)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T12:18:42+00:00",
-      "timestamp": 1796732322,
-      "summary": "We are down to brass tacks in the fantasy football world, my friends. (And when you buy tacks, be sure to spend more for the brass variety.) This is the final week of the regular season in most..."
-    },
-    {
-      "title": "Fantasy Football Rankings: Week 14 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T12:17:31+00:00",
-      "timestamp": 1796732251,
-      "summary": "Week 14 of the 2026 fantasy football season is here, and playoff spots are on the line. Whether you're fighting for a postseason berth, competing for a first-round bye or preparing for the fantasy..."
-    },
-    {
-      "title": "Top 5 Fantasy Football Waiver Wire Priority Pickups: Week 14 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/top-5-fantasy-football-waiver-wire-priority-pickups-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T12:17:04+00:00",
-      "timestamp": 1796732224,
-      "summary": "The fantasy football playoffs are rapidly approaching, and making the right waiver wire pickups could be the difference between an early exit and a championship run. Our Week 14 fantasy football..."
-    },
-    {
-      "title": "Fantasy Football Waiver Wire Advice: 7 Players to Drop or Hold (Week 14)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-7-players-to-drop-or-hold-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T12:08:02+00:00",
-      "timestamp": 1796731682,
-      "summary": "Let's take a look at players our analysts consider on the fringe as you weigh your fantasy football waiver wire additions for the week. And also be sure to check out all of our fantasy football..."
-    },
-    {
-      "title": "Cedric Coward: Nears double-double in defeat",
-      "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-08T09:40:00+00:00",
-      "timestamp": 1796722800,
-      "summary": "Coward contributed 17 points (7-17 FG, 3-10 3Pt), eight rebounds, four assists, one steal and one block across 34 minutes in Tuesday's 109-91 loss to the Spurs. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Omar Cooper: Returning to practice Tuesday",
-      "url": "https://www.rotowire.com//football/player/omar-cooper-19314",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T09:33:00+00:00",
-      "timestamp": 1796722380,
-      "summary": "Jets head coach Aaron Glenn said that Cooper (ankle/groin) will practice Tuesday, Zack Rosenblatt of The Athletic reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Victor Wembanyama: Drops 35 points in win",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-08T09:30:00+00:00",
-      "timestamp": 1796722200,
-      "summary": "Wembanyama finished Tuesday's 109-91 win over the Grizzlies with 35 points (11-24 FG, 4-9 3Pt, 9-11 FT), 14 rebounds, three blocks and one assist in 35 minutes. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Dylan Harper: Won't return Tuesday",
-      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-08T07:43:00+00:00",
-      "timestamp": 1796715780,
-      "summary": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in..."
-    },
-    {
-      "title": "Onyeka Okongwu: Sniffs triple-double in loss",
-      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-08T06:49:00+00:00",
-      "timestamp": 1796712540,
-      "summary": "Okongwu contributed 19 points (7-15 FG, 5-12 3Pt), 14 rebounds and eight assists across 37 minutes in Tuesday's 111-97 loss to the Celtics. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Javonte Williams: Managing ankle issue but should be fine",
-      "url": "https://www.rotowire.com//football/player/javonte-williams-15306",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T04:52:00+00:00",
-      "timestamp": 1796705520,
-      "summary": "Williams emerged from Monday's loss to the Seahawks with an ankle injury but is expected to suit up for the Cowboys' game against the Rams on Dec. 20, Todd Archer of ESPN.com reports. Visit..."
-    },
-    {
-      "title": "Jordan Addison: Full participant in Tuesday's walkthrough",
-      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T04:48:00+00:00",
-      "timestamp": 1796705280,
-      "summary": "Addison (thumb) was a full participant during Tuesday's walkthrough practice. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "CeeDee Lamb: Nursing ankle injury, should play Week 15",
-      "url": "https://www.rotowire.com//football/player/ceedee-lamb-14411",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T04:43:00+00:00",
-      "timestamp": 1796704980,
-      "summary": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, Todd Archer of ESPN.com reports...."
-    },
-    {
-      "title": "Joe Mixon: Works out for Seattle again",
-      "url": "https://www.rotowire.com//football/player/joe-mixon-11707",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-08T01:37:00+00:00",
-      "timestamp": 1796693820,
-      "summary": "Mixon (foot) took part in a workout with the Seahawks on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Emmanuel Clase: Found guilty in pitch-rigging case",
-      "url": "https://www.rotowire.com//baseball/player/emmanuel-clase-16015",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-07T09:54:00+00:00",
-      "timestamp": 1796637240,
-      "summary": "Clase has been found guilty on all four counts related to rigging bets on pitches thrown in major-league games, Sam Blum of The Athletic reports. Visit RotoWire.com for more analysis on this update."
     }
   ]
 }
