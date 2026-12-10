@@ -1,13 +1,104 @@
 {
-  "updated_at": "2026-12-10T03:05:00.243629+00:00",
-  "count": 29,
+  "updated_at": "2026-12-10T22:48:59.275665+00:00",
+  "count": 30,
   "articles": [
     {
-      "title": "Here's the youngest ranked hitting prospect in each farm system",
+      "title": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
+      "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+      "source": "CBS MLB",
+      "published": "Thu, 10 Dec 2026 21:43:28 +0000",
+      "timestamp": 1796939008.0
+    },
+    {
+      "title": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
+      "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
+      "source": "CBS MLB",
+      "published": "Thu, 10 Dec 2026 18:40:26 +0000",
+      "timestamp": 1796928026.0
+    },
+    {
+      "title": "NBA trade rumors: Could Pacers take calls for Pascal Siakam? Plus more Anthony Davis, Domantas Sabonis chatter",
+      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-pacers-pascal-siakam-plus-anthony-davis-domantas-sabonis/",
+      "source": "CBS NBA",
+      "published": "Thu, 10 Dec 2026 17:06:49 +0000",
+      "timestamp": 1796922409.0
+    },
+    {
+      "title": "Best debut season in each team's history",
+      "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
+      "source": "MLB",
+      "published": "Thu, 10 Dec 2026 15:31:00 GMT",
+      "timestamp": 1796916660.0
+    },
+    {
+      "title": "The youngest ranked hitting prospect in each farm system",
       "url": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
       "source": "MLB",
-      "published": "Thu, 10 Dec 2026 02:00:00 GMT",
-      "timestamp": 1796868000.0
+      "published": "Thu, 10 Dec 2026 15:15:00 GMT",
+      "timestamp": 1796915700.0
+    },
+    {
+      "title": "Naz Reid seemingly denies report that he requested trade just months into Charlotte Hornets tenure",
+      "url": "https://www.cbssports.com/nba/news/naz-reid-trade-rumors-charlotte-hornets-denies-request/",
+      "source": "CBS NBA",
+      "published": "Thu, 10 Dec 2026 15:13:05 +0000",
+      "timestamp": 1796915585.0
+    },
+    {
+      "title": "Predicting landing spots for the remaining top MLB free agents: Randy Arozarena, Brandon Lowe, more",
+      "url": "https://www.cbssports.com/mlb/news/mlb-free-agency-landing-spots-arozarena-lowe-happ-iglesias-ray/",
+      "source": "CBS MLB",
+      "published": "Thu, 10 Dec 2026 14:15:31 +0000",
+      "timestamp": 1796912131.0
+    },
+    {
+      "title": "NBA Power Rankings: Stephen Curry's red-hot return gets Warriors back on track; Knicks can't buy a win",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/",
+      "source": "CBS NBA",
+      "published": "Thu, 10 Dec 2026 14:00:06 +0000",
+      "timestamp": 1796911206.0
+    },
+    {
+      "title": "Biggest winners of the 2026 NFL trade deadline: Ranking best additions one month later",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-trade-deadline-winners-best-additions-jeffery-simmons-kirk-cousins/",
+      "source": "CBS NFL",
+      "published": "Thu, 10 Dec 2026 13:38:51 +0000",
+      "timestamp": 1796909931.0
+    },
+    {
+      "title": "Week 14 Super Bowl stock report: Chiefs legitimize championship resume, Texans teeter on playoff elimination",
+      "url": "https://www.cbssports.com/nfl/news/week-14-super-bowl-stock-report-chiefs-texans/",
+      "source": "CBS NFL",
+      "published": "Thu, 10 Dec 2026 13:12:18 +0000",
+      "timestamp": 1796908338.0
+    },
+    {
+      "title": "Which 2026-27 Topps Hoops Basketball Box is Best for You?",
+      "url": "https://insider.cards/story/which-2026-27-topps-hoops-basketball-box-is-best-for-you-766689/",
+      "source": "Hobby",
+      "published": "Thu, 10 Dec 2026 04:15:38 +0000",
+      "timestamp": 1796876138.0
+    },
+    {
+      "title": "1st off the Line 2026 Panini Flawless FIFA World Cup 2026™",
+      "url": "https://insider.cards/story/1st-off-the-line-2026-panini-flawless-fifa-world-cup-2026tm-d294f7/",
+      "source": "Hobby",
+      "published": "Thu, 10 Dec 2026 03:23:49 +0000",
+      "timestamp": 1796873029.0
+    },
+    {
+      "title": "Turbo Richard - 2026 Panini Instant NIL College Football",
+      "url": "https://insider.cards/story/turbo-richard-2026-panini-instant-nil-college-football-3b16e6/",
+      "source": "Hobby",
+      "published": "Thu, 10 Dec 2026 03:23:49 +0000",
+      "timestamp": 1796873029.0
+    },
+    {
+      "title": "1957 Topps Football Set With 150 PSA 8s Highlights Mile High Auction",
+      "url": "https://insider.cards/story/1957-topps-football-set-with-150-psa-8s-highlights-mile-high-auction-cfb667/",
+      "source": "Hobby",
+      "published": "Thu, 10 Dec 2026 01:44:05 +0000",
+      "timestamp": 1796867045.0
     },
     {
       "title": "Red Sox pitcher who nearly no-hit Yankees in MLB debut dies at 81",
@@ -15,6 +106,13 @@
       "source": "MLB",
       "published": "Thu, 10 Dec 2026 01:19:00 GMT",
       "timestamp": 1796865540.0
+    },
+    {
+      "title": "2026 Panini Kid's Crate Series 20",
+      "url": "https://insider.cards/story/2026-panini-kids-crate-series-20-b771cf/",
+      "source": "Hobby",
+      "published": "Thu, 10 Dec 2026 00:35:34 +0000",
+      "timestamp": 1796862934.0
     },
     {
       "title": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
@@ -31,6 +129,13 @@
       "timestamp": 1796858852.0
     },
     {
+      "title": "Looking back on Reds' trade that landed Tom Seaver from Mets",
+      "url": "https://www.mlb.com/news/reds-trade-for-tom-seaver-from-mets-in-1977",
+      "source": "MLB",
+      "published": "Wed, 09 Dec 2026 20:26:21 GMT",
+      "timestamp": 1796847981.0
+    },
+    {
       "title": "2026 minor-league Rule 5 Draft: Five picks to know, including a former top Yankees prospect",
       "url": "https://www.cbssports.com/mlb/news/2026-minor-league-rule-5-draft/",
       "source": "CBS MLB",
@@ -43,13 +148,6 @@
       "source": "CBS NFL",
       "published": "Wed, 09 Dec 2026 19:56:00 +0000",
       "timestamp": 1796846160.0
-    },
-    {
-      "title": "Josh Hoover - 2026 Panini Instant NIL College Football",
-      "url": "https://insider.cards/story/josh-hoover-2026-panini-instant-nil-college-football-a11df4/",
-      "source": "Hobby",
-      "published": "Wed, 09 Dec 2026 19:39:10 +0000",
-      "timestamp": 1796845150.0
     },
     {
       "title": "Michael Penix Jr. injury could push Falcons toward QB in 2027 NFL Draft",
@@ -80,18 +178,18 @@
       "timestamp": 1796833680.0
     },
     {
-      "title": "Chrome Update, Topps Hoops & Merlin Lead Huge Week in The Hobby",
-      "url": "https://insider.cards/story/chrome-update-topps-hoops-and-merlin-lead-huge-week-in-the-hobby-239398/",
-      "source": "Hobby",
-      "published": "Wed, 09 Dec 2026 16:20:21 +0000",
-      "timestamp": 1796833221.0
-    },
-    {
       "title": "PANINI AMERICA SIGNS HIGH SCHOOL PHENOM JJ CRAWFORD TO LANDMARK NIL DEAL",
       "url": "https://insider.cards/story/panini-america-signs-high-school-phenom-jj-crawford-to-landmark-nil-deal-74e00f/",
       "source": "Hobby",
       "published": "Wed, 09 Dec 2026 16:10:33 +0000",
       "timestamp": 1796832633.0
+    },
+    {
+      "title": "Gooden flourishes in All-Star Game -- at 19 years old",
+      "url": "https://www.mlb.com/news/dwight-gooden-strikes-out-the-side-at-1984-all-star-game",
+      "source": "MLB",
+      "published": "Wed, 09 Dec 2026 16:02:59 GMT",
+      "timestamp": 1796832179.0
     },
     {
       "title": "NFL Week 14 QB Power Rankings: Brock Purdy is No. 1, but how far should Josh Allen fall?",
@@ -108,102 +206,11 @@
       "timestamp": 1796828186.0
     },
     {
-      "title": "The Search for the RDPA: Collecting The Hobby’s Biggest Rookie Cards in 2026 Chrome Update",
-      "url": "https://insider.cards/story/the-search-for-the-rdpa-collecting-the-hobbys-biggest-rookie-cards-in-c6ac28/",
-      "source": "Hobby",
-      "published": "Wed, 09 Dec 2026 14:31:38 +0000",
-      "timestamp": 1796826698.0
-    },
-    {
       "title": "Crime Dog part of multiple history-making trades",
       "url": "https://www.mlb.com/news/fred-mcgriff-trade-history",
       "source": "MLB",
       "published": "Wed, 09 Dec 2026 05:00:00 GMT",
       "timestamp": 1796792400.0
-    },
-    {
-      "title": "Which 2026 Topps Chrome® Update Series Baseball Box is Best for You?",
-      "url": "https://insider.cards/story/which-2026-topps-chrome-update-series-baseball-box-is-best-for-you-c18f47/",
-      "source": "Hobby",
-      "published": "Tue, 08 Dec 2026 19:32:17 +0000",
-      "timestamp": 1796758337.0
-    },
-    {
-      "title": "Historic OPOY race: Jahmyr Gibbs, Jaxon Smith-Njigba battle for award as both look to rewrite record books",
-      "url": "https://www.cbssports.com/nfl/news/historic-opoy-race-jahmyr-gibbs-jaxon-smith-njigba-award-rewrite-record-books/",
-      "source": "CBS NFL",
-      "published": "Tue, 08 Dec 2026 16:13:45 +0000",
-      "timestamp": 1796746425.0
-    },
-    {
-      "title": "Seahawks improve NFL playoffs outlook with rout of Cowboys; Michigan must pivot after DeBoer rejection",
-      "url": "https://www.cbssports.com/nfl/news/seahawks-improve-nfl-playoffs-outlook-with-rout-of-cowboys-michigan-must-pivot-after-deboer-rejection/",
-      "source": "CBS NBA",
-      "published": "Tue, 08 Dec 2026 13:56:20 +0000",
-      "timestamp": 1796738180.0
-    },
-    {
-      "title": "Legendary track record has Bochy set for just due in Cooperstown",
-      "url": "https://www.mlb.com/news/bruce-bochy-earns-hall-of-fame-spot-with-elite-managing-career",
-      "source": "MLB",
-      "published": "Mon, 07 Dec 2026 15:05:16 GMT",
-      "timestamp": 1796655916.0
-    },
-    {
-      "title": "MLB rumors: Orioles infielder drew trade interest, Ketel Marte suitors and Yankees trade talks pre-lockout",
-      "url": "https://www.cbssports.com/mlb/news/mlb-rumors-orioles-jordan-westburg-yankees-casey-schmitt-ketel-marte-trade/",
-      "source": "CBS MLB",
-      "published": "Sun, 06 Dec 2026 15:23:27 +0000",
-      "timestamp": 1796570607.0
-    },
-    {
-      "title": "Chiefs' defense shuts down Rams; college football championship picks; MLB offseason grades",
-      "url": "https://www.cbssports.com/nfl/news/chiefs-defense-rams-nfl-tnf-college-football-championship-picks-mlb-offseason-grades/",
-      "source": "CBS NBA",
-      "published": "Fri, 04 Dec 2026 13:31:34 +0000",
-      "timestamp": 1796391094.0
-    },
-    {
-      "title": "2026-27 MLB free agent tracker: Who's left on the market as lockout shuts down offseason",
-      "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/",
-      "source": "CBS MLB",
-      "published": "Wed, 02 Dec 2026 20:07:28 +0000",
-      "timestamp": 1796242048.0
-    },
-    {
-      "title": "Jarren Duran trade grades: Padres make buy-low addition that could reap benefits; Red Sox finally move on",
-      "url": "https://www.cbssports.com/mlb/news/jarren-duran-trade-grades-padres-red-sox/",
-      "source": "CBS MLB",
-      "published": "Wed, 02 Dec 2026 01:47:44 +0000",
-      "timestamp": 1796176064.0
-    },
-    {
-      "title": "Dodgers add Clay Holmes on two-year, $34 million contract after sitting out race for top pitchers",
-      "url": "https://www.cbssports.com/mlb/news/dodgers-clay-holmes-free-agency-contract/",
-      "source": "CBS MLB",
-      "published": "Wed, 02 Dec 2026 00:02:12 +0000",
-      "timestamp": 1796169732.0
-    },
-    {
-      "title": "Phillies add Gleyber Torres on $12 million contract: What that could mean for Aidan Miller, Trea Turner, more",
-      "url": "https://www.cbssports.com/mlb/news/phillies-gleyber-torres-free-agency-contract-infield-aidan-miller-trea-turner/",
-      "source": "CBS MLB",
-      "published": "Tue, 01 Dec 2026 22:16:12 +0000",
-      "timestamp": 1796163372.0
-    },
-    {
-      "title": "Padres lock up elite closer Mason Miller on record-setting six-year, $83 million extension, per report",
-      "url": "https://www.cbssports.com/mlb/news/padres-mason-miller-extension-contract/",
-      "source": "CBS MLB",
-      "published": "Tue, 01 Dec 2026 20:16:14 +0000",
-      "timestamp": 1796156174.0
-    },
-    {
-      "title": "Jazz Chisholm Jr. signing with Blue Jays: Two-time All-Star staying in AL East on one-year deal",
-      "url": "https://www.cbssports.com/mlb/news/blue-jays-jazz-chisholm-free-agency-contract/",
-      "source": "CBS MLB",
-      "published": "Sun, 29 Nov 2026 22:08:37 +0000",
-      "timestamp": 1795990117.0
     }
   ]
 }
