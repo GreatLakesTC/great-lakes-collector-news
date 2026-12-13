@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T05:51:34.450183+00:00",
-  "count": 21,
+  "updated_at": "2026-12-13T04:21:20.127736+00:00",
+  "count": 20,
   "counts": {
     "Fantasy NFL": 15,
     "Fantasy NBA": 5,
-    "Fantasy MLB": 1
+    "Fantasy MLB": 0
   },
   "articles": [
     {
@@ -12,8 +12,8 @@
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-14-player-grades-start-sit-advice-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-11T18:44:54+00:00",
-      "timestamp": 1797014694,
+      "published": "2026-12-12T13:04:54+00:00",
+      "timestamp": 1797080694,
       "summary": "Josh Allen (A+) is the top-graded quarterback in our Week 14 fantasy football Quick Grades against Green Bay, while James Cook III, Chuba Hubbard, and Kenneth Walker III all earn A+ grades at..."
     },
     {
@@ -21,18 +21,153 @@
       "url": "https://www.fantasypros.com/2026/12/the-10-most-intriguing-fantasy-players-of-week-14/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-11T12:10:48+00:00",
-      "timestamp": 1796991048,
+      "published": "2026-12-12T13:04:48+00:00",
+      "timestamp": 1797080688,
       "summary": "There arose a great debate on Fantasy Football Twitter this week about the merits of median scoring. For the uninitiated, median scoring awards an extra win each week to the teams that finish in..."
+    },
+    {
+      "title": "The Primer: Week 14 Edition (2026 Fantasy Football)",
+      "url": "https://www.fantasypros.com/2026/12/the-primer-week-14-edition-2026-fantasy-football/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T13:04:45+00:00",
+      "timestamp": 1797080685,
+      "summary": "The Primer is presented by Leaguebase. Leaguebase is the private clubhouse for the one league that actually matters: the one with a decade of rivalries and inside jokes behind it. Connect your..."
     },
     {
       "title": "Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 14)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-14-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-11T12:09:27+00:00",
-      "timestamp": 1796990967,
+      "published": "2026-12-12T13:04:27+00:00",
+      "timestamp": 1797080667,
       "summary": "Feel free to use these tiered fantasy football half-point PPR rankings as a tiebreaker for your difficult lineup decisions. Beneath the tiers, I'll offer brief thoughts on a few of the borderline..."
+    },
+    {
+      "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 14)",
+      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-14-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T13:03:58+00:00",
+      "timestamp": 1797080638,
+      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
+    },
+    {
+      "title": "Is Brock Bowers Playing Week 14? (Fantasy Football Injury Update)",
+      "url": "https://www.fantasypros.com/2026/12/is-brock-bowers-playing-week-14-fantasy-football-injury-update-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T09:43:10+00:00",
+      "timestamp": 1797068590,
+      "summary": "Brock Bowers is questionable for Sunday's Week 14 game against the Los Angeles Chargers, but the Raiders expect him to return from his ankle injury. Bowers missed two games before Las Vegas' Week..."
+    },
+    {
+      "title": "Is Parker Washington Playing This Week? (Week 14 Fantasy Football Injury Update)",
+      "url": "https://www.fantasypros.com/2026/12/is-parker-washington-playing-this-week-week-14-fantasy-football-injury-update-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T09:09:09+00:00",
+      "timestamp": 1797066549,
+      "summary": "Is Parker Washington playing in Week 14? The Jacksonville Jaguars wide receiver is working through a shoulder injury ahead of a Monday night matchup against the Pittsburgh Steelers. Here's what..."
+    },
+    {
+      "title": "Is Jahmyr Gibbs Playing This Week? (Week 14 Fantasy Football Injury Update)",
+      "url": "https://www.fantasypros.com/2026/12/is-jahmyr-gibbs-playing-this-week-week-14-fantasy-football-injury-update-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T09:07:04+00:00",
+      "timestamp": 1797066424,
+      "summary": "Is Jahmyr Gibbs playing in Week 14? The Detroit Lions running back is working through an ankle injury ahead of a Sunday matchup against the Tennessee Titans. Here's what his practice participation..."
+    },
+    {
+      "title": "Jalen Johnson: Exits with ankle injury Saturday",
+      "url": "https://www.rotowire.com//basketball/player/jalen-johnson-5329",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-12T08:08:00+00:00",
+      "timestamp": 1797062880,
+      "summary": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Naz Reid: Grabs 14 boards in win",
+      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-12T08:08:00+00:00",
+      "timestamp": 1797062880,
+      "summary": "Reid provided eight points (2-10 FG, 2-7 3Pt, 2-2 FT), 14 rebounds, one assist and two steals across 32 minutes during Saturday's 96-90 victory over Washington. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Coby White: Struggles with shot during win",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-12T08:03:00+00:00",
+      "timestamp": 1797062580,
+      "summary": "White supplied 16 points (6-20 FG, 2-9 3Pt, 2-2 FT), two rebounds, eight assists, one block and two steals across 33 minutes during Saturday's 96-90 win over the Wizards. Visit RotoWire.com for..."
+    },
+    {
+      "title": "Donovan Mitchell: Scores 38 points in loss",
+      "url": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-12T07:58:00+00:00",
+      "timestamp": 1797062280,
+      "summary": "Mitchell tallied 38 points (15-25 FG, 6-10 3Pt, 2-3 FT), four rebounds, four assists and one steal over 37 minutes in Saturday's 116-106 loss to the Warriors. Visit RotoWire.com for more analysis..."
+    },
+    {
+      "title": "Yaxel Lendeborg: Posts full line in victory",
+      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-12T07:50:00+00:00",
+      "timestamp": 1797061800,
+      "summary": "Lendeborg finished Saturday's 116-106 win over Cleveland with 27 points (12-20 FG, 3-7 3Pt), seven rebounds, nine assists, two steals and two blocks across 36 minutes. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Malik Willis: Not activated from IR",
+      "url": "https://www.rotowire.com//football/player/malik-willis-15872",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T02:01:00+00:00",
+      "timestamp": 1797040860,
+      "summary": "The Dolphins didn't activate Willis (groin) from injured reserve Saturday. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tyrone Tracy: Activated from injured reserve",
+      "url": "https://www.rotowire.com//football/player/tyrone-tracy-17967",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T01:55:00+00:00",
+      "timestamp": 1797040500,
+      "summary": "Tracy (hamstring) was activated from injured reserve Saturday, but he remains questionable for Sunday's game at Seattle, Dan Salomone of the Giants' official site reports. Visit RotoWire.com for..."
+    },
+    {
+      "title": "Jakobi Meyers: Ready for Week 14",
+      "url": "https://www.rotowire.com//football/player/jakobi-meyers-13517",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T01:38:00+00:00",
+      "timestamp": 1797039480,
+      "summary": "Meyers (ankle) doesn't have a designation for Monday's contest against the Bears, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Deebo Samuel: Likely to return Sunday",
+      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T01:33:00+00:00",
+      "timestamp": 1797039180,
+      "summary": "Samuel (shoulder) is likely to play Sunday versus the Rams, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Mike Evans: Likely to play in Week 14",
+      "url": "https://www.rotowire.com//football/player/mike-evans-9253",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-12T01:29:00+00:00",
+      "timestamp": 1797038940,
+      "summary": "Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "3 Bold Predictions for Week 14 (2026 Fantasy Football)",
@@ -44,15 +179,6 @@
       "summary": "My fantasy football bold predictions entered Week 13 with an 8-27-1 record, and they exited the week with another winner, pushing my record to 9-29-1. Getting one bold prediction right last week..."
     },
     {
-      "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 14)",
-      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-11T12:08:58+00:00",
-      "timestamp": 1796990938,
-      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver wire move because someone in..."
-    },
-    {
       "title": "17 Injuries to Know for Week 14 (2026 Fantasy Football)",
       "url": "https://www.fantasypros.com/2026/12/17-injuries-to-know-for-week-14-2026-fantasy-football/",
       "source": "FantasyPros",
@@ -60,141 +186,6 @@
       "published": "2026-12-11T12:08:38+00:00",
       "timestamp": 1796990918,
       "summary": "Every week, fantasy football matchups are won and lost based on who's available. Below are some of the bigger names on this week's injury report, along with what to expect. Waiver Wire Advice..."
-    },
-    {
-      "title": "Fantasy Football IDP Start/Sit Lineup Advice: Week 14 (2026)Â",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-idp-start-sit-lineup-advice-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-11T12:08:33+00:00",
-      "timestamp": 1796990913,
-      "summary": "Thursday Night Football is complete, and fantasy football managers now turn their attention to the weekend's contests as we try to decide which players to start and which players to sit. For IDP..."
-    },
-    {
-      "title": "Fantasy Football Rankings & Start/Sit Advice: Week 14 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-start-sit-advice-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-11T12:08:28+00:00",
-      "timestamp": 1796990908,
-      "summary": "Week 14 of the 2026 fantasy football season is here, and playoff spots are on the line. Whether you're fighting for a postseason berth, competing for a first-round bye or preparing for the fantasy..."
-    },
-    {
-      "title": "Paul George: Leads Celtics to NBA Cup title",
-      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-11T07:55:00+00:00",
-      "timestamp": 1796975700,
-      "summary": "George put up 22 points (8-17 FG, 4-9 3Pt, 2-2 FT), six rebounds, five assists and a steal in 36 minutes during Friday's 94-84 NBA Cup win over the Spurs. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "Victor Wembanyama: Scores 30 points with 14 boards",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-11T07:47:00+00:00",
-      "timestamp": 1796975220,
-      "summary": "Wembanyama put up 30 points (12-22 FG, 2-9 3Pt, 4-6 FT), 14 rebounds and one assist across 39 minutes in Friday's 94-84 NBA Cup loss to the Celtics. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "De'Aaron Fox: Headed to locker room",
-      "url": "https://www.rotowire.com//basketball/player/deaaron-fox-4116",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-11T06:49:00+00:00",
-      "timestamp": 1796971740,
-      "summary": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Damian Lillard: Doubtful for Saturday",
-      "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-11T05:17:00+00:00",
-      "timestamp": 1796966220,
-      "summary": "Lillard (calf) is doubtful for Saturday's game against the Hawks. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Dylan Harper: Good to go Friday",
-      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-11T04:34:00+00:00",
-      "timestamp": 1796963640,
-      "summary": "Harper (ankle) is available for Friday's NBA Cup Final against the Celtics, Brett Siegel of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Sione Vaki: Could be No. 1 RB in Week 14",
-      "url": "https://www.rotowire.com//football/player/sione-vaki-17760",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-11T03:15:00+00:00",
-      "timestamp": 1796958900,
-      "summary": "Vaki has a chance to be the Lions' lead running back Sunday against the Titans with position mates Jahmyr Gibbs (ankle) and Isiah Pacheco (back, IR) listed as questionable for that contest, Tim..."
-    },
-    {
-      "title": "Kyren Williams: Practices fully Friday",
-      "url": "https://www.rotowire.com//football/player/kyren-williams-15807",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-11T02:26:00+00:00",
-      "timestamp": 1796955960,
-      "summary": "Williams (toe) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the 49ers, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Deebo Samuel: Questionable for Week 14",
-      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-11T02:07:00+00:00",
-      "timestamp": 1796954820,
-      "summary": "Samuel (shoulder) is listed as questionable for Sunday's contest against the Rams, Nick Wagoner of ESPN reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Mike Evans: Listed as questionable",
-      "url": "https://www.rotowire.com//football/player/mike-evans-9253",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-11T02:03:00+00:00",
-      "timestamp": 1796954580,
-      "summary": "Evans (Achilles) is listed as questionable for Sunday's game versus the Rams, Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jaxson Dart: Unlikely to return for playoffs",
-      "url": "https://www.rotowire.com//football/player/jaxson-dart-18574",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-11T02:03:00+00:00",
-      "timestamp": 1796954580,
-      "summary": "Giants coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "10 Fantasy Football Stats You Need to Know (Week 14)",
-      "url": "https://www.fantasypros.com/2026/12/10-fantasy-football-stats-you-need-to-know-week-14-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-10T18:45:33+00:00",
-      "timestamp": 1796928333,
-      "summary": "FantasyPros publishes approximately 7.7 million pieces of weekly fantasy football content to help you win your league and eventually take home fantasy gold. It can be difficult to read such a vast..."
-    },
-    {
-      "title": "Fantasy Football Week 14 Start/Sit Advice: 9 Sleepers & Busts (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-14-start-sit-advice-9-sleepers-busts-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-10T17:22:03+00:00",
-      "timestamp": 1796923323,
-      "summary": "Xavier Restrepo is the top Week 14 fantasy football sleeper, named by three of the eight experts we surveyed as a start from outside the top 100 in the FantasyPros Flex rankings. Restrepo caught..."
-    },
-    {
-      "title": "Samy Natera: Undergoes elbow surgery",
-      "url": "https://www.rotowire.com//baseball/player/samy-natera-19895",
-      "source": "RotoWire",
-      "sport": "Fantasy MLB",
-      "published": "2026-12-10T10:36:00+00:00",
-      "timestamp": 1796898960,
-      "summary": "Natera underwent a UCL reconstruction with an internal brace on his left elbow Thursday, Jeff Fletcher of the Orange County Register reports. Visit RotoWire.com for more analysis on this update."
     }
   ]
 }
