@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-16T08:36:05.730596+00:00",
+  "updated_at": "2026-12-16T21:05:29.378588+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Agent's Take: NFL players making good use of a contract year with rising performances",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/",
+      "source": "CBS NFL",
+      "published": "Wed, 16 Dec 2026 20:59:40 +0000",
+      "timestamp": 1797454780.0
+    },
+    {
+      "title": "Why Paul Skenes doesn't seem interested in discussing a contract extension with the Pirates",
+      "url": "https://www.cbssports.com/mlb/news/paul-skenes-pirates-contract-extension-negotiations-free-agency/",
+      "source": "CBS MLB",
+      "published": "Wed, 16 Dec 2026 16:23:02 +0000",
+      "timestamp": 1797438182.0
+    },
+    {
+      "title": "Ranking the best MLB trade deadline moves of the century: Yoenis Cespedes, CC Sabathia and an August surprise",
+      "url": "https://www.cbssports.com/mlb/news/best-mlb-trade-deadline-moves-of-the-century/",
+      "source": "CBS MLB",
+      "published": "Wed, 16 Dec 2026 15:05:56 +0000",
+      "timestamp": 1797433556.0
+    },
+    {
+      "title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
+      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/",
+      "source": "CBS NBA",
+      "published": "Wed, 16 Dec 2026 14:40:39 +0000",
+      "timestamp": 1797432039.0
+    },
+    {
+      "title": "NBA Power Rankings: 76ers crashing back to net-rating reality; Heat take over top spot",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-crashing-reality/",
+      "source": "CBS NBA",
+      "published": "Wed, 16 Dec 2026 14:30:26 +0000",
+      "timestamp": 1797431426.0
+    },
+    {
+      "title": "NFL QB Power Rankings Week 15: Brock Purdy's historic surge continues as Patrick Mahomes struggles",
+      "url": "https://www.cbssports.com/nfl/news/nfl-qb-power-rankings-week-15-brock-purdy-patrick-mahomes-shedeur-sanders/",
+      "source": "CBS NFL",
+      "published": "Wed, 16 Dec 2026 12:16:57 +0000",
+      "timestamp": 1797423417.0
+    },
     {
       "title": "Familiar face returns as Mariners set '27 coaching staff",
       "url": "https://www.mlb.com/news/mariners-2027-coaching-staff",
@@ -115,13 +157,6 @@
       "timestamp": 1797290863.0
     },
     {
-      "title": "Colts' Sauce Gardner out for rest of 2026 season with neck injury, per report",
-      "url": "https://www.cbssports.com/nfl/news/colts-sauce-gardner-rest-of-2026-season-neck-injury/",
-      "source": "CBS NFL",
-      "published": "Mon, 14 Dec 2026 22:36:45 +0000",
-      "timestamp": 1797287805.0
-    },
-    {
       "title": "NBA rumors: Celtics, Warriors among five Anthony Davis suitors; could Knicks trade Karl-Anthony Towns?",
       "url": "https://www.cbssports.com/nba/news/nba-rumors-celtics-warriors-anthony-davis-knicks-trade-karl-anthony-towns/",
       "source": "CBS NBA",
@@ -176,41 +211,6 @@
       "source": "CBS NBA",
       "published": "Fri, 11 Dec 2026 16:39:25 +0000",
       "timestamp": 1797007165.0
-    },
-    {
-      "title": "MLB CBA negotiations timeline: MLBPA rejects league's proposal to shorten regular season, expand playoffs",
-      "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
-      "source": "CBS MLB",
-      "published": "Fri, 11 Dec 2026 15:26:21 +0000",
-      "timestamp": 1797002781.0
-    },
-    {
-      "title": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
-      "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
-      "source": "CBS MLB",
-      "published": "Fri, 11 Dec 2026 15:18:13 +0000",
-      "timestamp": 1797002293.0
-    },
-    {
-      "title": "Trey Murphy III-for-Michael Porter Jr. trade grades: Why Nets won the exchange of sweet shooting wings",
-      "url": "https://www.cbssports.com/nba/news/trey-murphy-iii-michael-porter-jr-trade-grades-nets-pelicans/",
-      "source": "CBS NBA",
-      "published": "Fri, 11 Dec 2026 15:16:37 +0000",
-      "timestamp": 1797002197.0
-    },
-    {
-      "title": "Jon Lester's Hall of Fame case: Three-time World Series champion broke curses, but rarely records",
-      "url": "https://www.cbssports.com/mlb/news/jon-lester-hall-of-fame-case/",
-      "source": "CBS MLB",
-      "published": "Fri, 11 Dec 2026 14:15:19 +0000",
-      "timestamp": 1796998519.0
-    },
-    {
-      "title": "Vikings edge Patriots on TNF; Michigan hires Jake Dickert; MLB free agent landing spots after lockout",
-      "url": "https://www.cbssports.com/nfl/news/vikings-patriots-tnf-nfl-michigan-coach-dickert-mlb-free-agent-lockout/",
-      "source": "CBS NBA",
-      "published": "Fri, 11 Dec 2026 13:29:21 +0000",
-      "timestamp": 1796995761.0
     }
   ]
 }
