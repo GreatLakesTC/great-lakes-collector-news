@@ -1,12 +1,138 @@
 {
-  "updated_at": "2026-12-16T05:55:16.823929+00:00",
-  "count": 20,
+  "updated_at": "2026-12-16T21:00:22.530920+00:00",
+  "count": 19,
   "counts": {
-    "Fantasy NFL": 15,
+    "Fantasy NFL": 14,
     "Fantasy NBA": 5,
     "Fantasy MLB": 0
   },
   "articles": [
+    {
+      "title": "10 Fantasy Football Players With the Highest Playoff Rates in 2026",
+      "url": "https://www.fantasypros.com/2026/12/10-fantasy-football-players-with-the-highest-playoff-rates-in-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T14:55:17+00:00",
+      "timestamp": 1797432917,
+      "summary": "Now that we've reached the fantasy football playoffs, we thought it would be interesting to look at the players who were rostered on the highest percentage of playoff teams. This is specific to..."
+    },
+    {
+      "title": "Fantasy Football Busts: 6 Players on the Fewest Playoff Teams in 2026",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-busts-6-players-on-the-fewest-playoff-teams-in-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T14:55:15+00:00",
+      "timestamp": 1797432915,
+      "summary": "Now that we've reached the fantasy football playoffs, we thought it would be interesting to look at the players who were rostered on the lowest percentage of playoff teams. This is specific to..."
+    },
+    {
+      "title": "Trevor Lawrence: Not spotted at practice Wednesday",
+      "url": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T12:48:00+00:00",
+      "timestamp": 1797425280,
+      "summary": "Lawrence (concussion) wasn't seen during the media-access portion of Wednesday's practice, Demetrius Harvey of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "6 Fantasy Football Risers & Fallers: Week 15 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-risers-fallers-week-15-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T12:27:10+00:00",
+      "timestamp": 1797424030,
+      "summary": "The fantasy football playoffs are here, and Week 14 gave us a few reasons to rethink our lineups. Three Chargers are trending up after their win over the Raiders, while a quiet passing day for..."
+    },
+    {
+      "title": "Fantasy Football Rankings: Most Accurate Experts (Week 15)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-most-accurate-experts-week-15-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T12:27:06+00:00",
+      "timestamp": 1797424026,
+      "summary": "The fantasy football playoffs begin in many leagues in Week 15. If you're weighing a FLEX decision or need an injury replacement, start with our half-PPR Expert Consensus Rankings. Josh Allen..."
+    },
+    {
+      "title": "Week 15 Fantasy Football Start/Sit: Anthony Richardson Sr., Pat Bryant, Cade Otton",
+      "url": "https://www.fantasypros.com/2026/12/week-15-fantasy-football-start-sit-anthony-richardson-sr-pat-bryant-cade-otton/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T12:27:04+00:00",
+      "timestamp": 1797424024,
+      "summary": "Anthony Richardson Sr., Pat Bryant and Cade Otton are Week 15 waiver options you can put straight into a fantasy playoff lineup. Start Richardson if you need a quarterback, use Bryant as a WR3 or..."
+    },
+    {
+      "title": "Jeremiyah Love: Status for Week 15 uncertain",
+      "url": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T11:26:00+00:00",
+      "timestamp": 1797420360,
+      "summary": "Head coach Mike LaFleur said Wednesday that the Cardinals will be \"smart about it\" with regard to Love's (ankle) practice reps during Week 15 prep, Josh Weinfuss of ESPN.com reports. Visit..."
+    },
+    {
+      "title": "Kedon Slovis: Will start in Week 15",
+      "url": "https://www.rotowire.com//football/player/kedon-slovis-17979",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T11:17:00+00:00",
+      "timestamp": 1797419820,
+      "summary": "Head coach Mike LaFleur said Wednesday that Slovis will start Sunday's game against the Jets. Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Parker Washington: Expected to practice fully",
+      "url": "https://www.rotowire.com//football/player/parker-washington-16690",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-16T11:16:00+00:00",
+      "timestamp": 1797419760,
+      "summary": "Washington (shoulder) is expected to practice fully this week, per Jaguars coach Liam Coen, Mia O'Brien of ESPN Radio reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Caleb Wilson: Ramping up in G League",
+      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-16T10:57:00+00:00",
+      "timestamp": 1797418620,
+      "summary": "Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Victor Wembanyama: Questionable Wednesday",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-16T10:32:00+00:00",
+      "timestamp": 1797417120,
+      "summary": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Day'Ron Sharpe: Available Wednesday",
+      "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-16T10:24:00+00:00",
+      "timestamp": 1797416640,
+      "summary": "Sharpe (left knee soreness) is available for Wednesday's game against the Mavericks. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jaylen Brown: Practices fully Wednesday",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-16T10:00:00+00:00",
+      "timestamp": 1797415200,
+      "summary": "Brown (hamstring) was a full participant in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Derrick White: Out Wednesday",
+      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-16T09:53:00+00:00",
+      "timestamp": 1797414780,
+      "summary": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports. Visit RotoWire.com for more analysis on this update."
+    },
     {
       "title": "Beyond the Waiver Wire: Fantasy Football Moves to Make (Week 15)",
       "url": "https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-15-2/",
@@ -51,141 +177,6 @@
       "published": "2026-12-15T17:01:18+00:00",
       "timestamp": 1797354078,
       "summary": "The fantasy football playoffs are here, and the list of reliable tight ends keeps getting shorter. Injuries have piled up, but they've also opened opportunities for players who barely registered..."
-    },
-    {
-      "title": "Fantasy Football IDP Waiver Wire Pickups: Week 15 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-idp-waiver-wire-pickups-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T13:27:26+00:00",
-      "timestamp": 1797341246,
-      "summary": "Week 14 is now in the books. There are numerous fantasy football storylines to track, but perhaps the most significant is the overlooked IDP players who showed out in Week 14. There were a lot of..."
-    },
-    {
-      "title": "Fantasy Football Waiver Wire Advice: Players to Add, Stash & Drop (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T12:16:28+00:00",
-      "timestamp": 1797336988,
-      "summary": "\"Process over results\" is a mantra a lot of fantasy analysts use. It pays homage to the work that goes into making informed decisions and maximizing the chances for fantasy football success. I..."
-    },
-    {
-      "title": "Fantasy Football Running Back Handcuff Rankings: Week 15 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-running-back-handcuff-rankings-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T12:15:58+00:00",
-      "timestamp": 1797336958,
-      "summary": "Welcome to the fantasy playoffs. If you're reading this, hopefully your team is still alive and you're getting ready for Week 15. To borrow from Scott Hanson's description of the witching hour on..."
-    },
-    {
-      "title": "Fantasy Football QB Streamers & Waiver Wire Targets (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-qb-streamers-waiver-wire-targets-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T12:15:18+00:00",
-      "timestamp": 1797336918,
-      "summary": "Week 14 of the 2026 NFL season is in the books. Hopefully, your fantasy team earned a victory. However, the only easy win came last week. So, let's look at the top streaming quarterback options..."
-    },
-    {
-      "title": "Fantasy Football Rest of Season Rankings: Week 15 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rest-of-season-rankings-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T12:15:14+00:00",
-      "timestamp": 1797336914,
-      "summary": "Week 15 marks the start of the fantasy football playoffs in many leagues. If you play through Week 17, you have three weeks to plan for and a win-or-go-home matchup to handle first. Our fantasy..."
-    },
-    {
-      "title": "Victor Wembanyama: Offensive explosion continues Tuesday",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-15T08:11:00+00:00",
-      "timestamp": 1797322260,
-      "summary": "Wembanyama finished Tuesday's 117-113 win over Cleveland with 39 points (14-27 FG, 2-5 3Pt, 9-10 FT), 12 rebounds, one assist and two steals in 31 minutes. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "James Harden: Just misses double-double vs. Spurs",
-      "url": "https://www.rotowire.com//basketball/player/james-harden-3018",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-15T08:04:00+00:00",
-      "timestamp": 1797321840,
-      "summary": "Harden tallied 24 points (5-12 FG, 3-8 3Pt, 11-12 FT), five rebounds and nine assists across 36 minutes during Tuesday's 117-113 loss to San Antonio. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "Toumani Camara: Good to go Tuesday",
-      "url": "https://www.rotowire.com//basketball/player/toumani-camara-5987",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-15T07:36:00+00:00",
-      "timestamp": 1797320160,
-      "summary": "Camara (illness) is available for Tuesday's game against the Nuggets. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Bucky Irving: May not be available Sunday vs. Saints",
-      "url": "https://www.rotowire.com//football/player/bucky-irving-17784",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T07:14:00+00:00",
-      "timestamp": 1797318840,
-      "summary": "Irving posted a series of cryptic messages on social media Tuesday, and the Buccaneers \"started to move forward in their preparation to play without (him)\" in Sunday's Week 15 matchup against New..."
-    },
-    {
-      "title": "Lamar Jackson: Still could return despite long playoff odds",
-      "url": "https://www.rotowire.com//football/player/lamar-jackson-12561",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T05:44:00+00:00",
-      "timestamp": 1797313440,
-      "summary": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports. Visit..."
-    },
-    {
-      "title": "Dallas Goedert: Listed as limited in Tuesday's walkthrough",
-      "url": "https://www.rotowire.com//football/player/dallas-goedert-12860",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T05:10:00+00:00",
-      "timestamp": 1797311400,
-      "summary": "Goedert (shoulder) was deemed a limited participant in Tuesday's practice walkthrough. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "D'Andre Swift: Deemed full participant in walkthrough Tuesday",
-      "url": "https://www.rotowire.com//football/player/dandre-swift-14394",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T05:01:00+00:00",
-      "timestamp": 1797310860,
-      "summary": "Swift (knee) was labeled a full participant in Tuesday's practice walkthrough. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Sam Merrill: Starting Tuesday",
-      "url": "https://www.rotowire.com//basketball/player/sam-merrill-5254",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-15T04:48:00+00:00",
-      "timestamp": 1797310080,
-      "summary": "Merrill will start Tuesday against the Spurs. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Evan Mobley: Available to play",
-      "url": "https://www.rotowire.com//basketball/player/evan-mobley-5355",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-15T04:43:00+00:00",
-      "timestamp": 1797309780,
-      "summary": "Mobley (illness) is available for Tuesday's tilt with the Spurs, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "De'Zhaun Stribling: Still poised to resume practicing Week 16",
-      "url": "https://www.rotowire.com//football/player/dezhaun-stribling-19330",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-15T02:08:00+00:00",
-      "timestamp": 1797300480,
-      "summary": "San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay..."
     }
   ]
 }
