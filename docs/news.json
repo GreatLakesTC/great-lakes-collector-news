@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-16T21:05:29.378588+00:00",
+  "updated_at": "2026-12-17T05:54:42.993079+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "The youngest ranked pitching prospect in each farm system",
+      "url": "https://www.mlb.com/news/youngest-ranked-pitching-prospect-on-each-team-2026",
+      "source": "MLB",
+      "published": "Thu, 17 Dec 2026 00:23:15 GMT",
+      "timestamp": 1797466995.0
+    },
+    {
+      "title": "NBA rumors: The Mavericks are reportedly unlikely to trade Kyrie Irving ... but should they?",
+      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-kyrie-irving-cooper-flagg-two-timelines/",
+      "source": "CBS NBA",
+      "published": "Wed, 16 Dec 2026 21:47:10 +0000",
+      "timestamp": 1797457630.0
+    },
     {
       "title": "Agent's Take: NFL players making good use of a contract year with rising performances",
       "url": "https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/",
@@ -10,11 +24,25 @@
       "timestamp": 1797454780.0
     },
     {
+      "title": "The José Bautista trade: How a minor deal created a major star",
+      "url": "https://www.mlb.com/news/impact-of-jose-bautista-trade-to-blue-jays",
+      "source": "MLB",
+      "published": "Wed, 16 Dec 2026 17:21:23 GMT",
+      "timestamp": 1797441683.0
+    },
+    {
       "title": "Why Paul Skenes doesn't seem interested in discussing a contract extension with the Pirates",
       "url": "https://www.cbssports.com/mlb/news/paul-skenes-pirates-contract-extension-negotiations-free-agency/",
       "source": "CBS MLB",
       "published": "Wed, 16 Dec 2026 16:23:02 +0000",
       "timestamp": 1797438182.0
+    },
+    {
+      "title": "Lou Brock's record-breaking '74 season was aided by ... an injury?",
+      "url": "https://www.mlb.com/news/lou-brock-set-stolen-base-record-1974",
+      "source": "MLB",
+      "published": "Wed, 16 Dec 2026 16:09:58 GMT",
+      "timestamp": 1797437398.0
     },
     {
       "title": "Ranking the best MLB trade deadline moves of the century: Yoenis Cespedes, CC Sabathia and an August surprise",
@@ -150,25 +178,11 @@
       "timestamp": 1797325252.0
     },
     {
-      "title": "Trophy from inaugural WPBL championship makes its way to Cooperstown",
-      "url": "https://www.mlb.com/news/women-s-pro-baseball-league-trophy-in-hall-of-fame",
-      "source": "MLB",
-      "published": "Mon, 14 Dec 2026 23:27:43 GMT",
-      "timestamp": 1797290863.0
-    },
-    {
       "title": "NBA rumors: Celtics, Warriors among five Anthony Davis suitors; could Knicks trade Karl-Anthony Towns?",
       "url": "https://www.cbssports.com/nba/news/nba-rumors-celtics-warriors-anthony-davis-knicks-trade-karl-anthony-towns/",
       "source": "CBS NBA",
       "published": "Mon, 14 Dec 2026 19:40:10 +0000",
       "timestamp": 1797277210.0
-    },
-    {
-      "title": "Hot salsa! Let's revisit Carpenter's epic performance at Wrigley",
-      "url": "https://www.mlb.com/news/matt-carpenter-salsa-hot-streak-cardinals",
-      "source": "MLB",
-      "published": "Mon, 14 Dec 2026 19:35:28 GMT",
-      "timestamp": 1797276928.0
     },
     {
       "title": "The Top 1st Bowman Cards To Chase In 2026 Bowman Draft Baseball",
@@ -197,20 +211,6 @@
       "source": "CBS NBA",
       "published": "Sun, 13 Dec 2026 14:37:02 +0000",
       "timestamp": 1797172622.0
-    },
-    {
-      "title": "MLB rumors: Twins plan to be 'aggressive' after lockout, Rockies mulling trades, Angels GM search progressing",
-      "url": "https://www.cbssports.com/mlb/news/mlb-rumors-lockout-twins-rockies-marlins-angels-cubs-pirates/",
-      "source": "CBS MLB",
-      "published": "Sat, 12 Dec 2026 15:23:08 +0000",
-      "timestamp": 1797088988.0
-    },
-    {
-      "title": "NBA rumors: Latest on Anthony Davis, Zion Williamson, Evan Mobley, more as trade talks heat up",
-      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-zion-williamson-evan-mobley-julius-randle/",
-      "source": "CBS NBA",
-      "published": "Fri, 11 Dec 2026 16:39:25 +0000",
-      "timestamp": 1797007165.0
     }
   ]
 }
