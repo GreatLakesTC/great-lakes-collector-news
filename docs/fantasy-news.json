@@ -1,12 +1,21 @@
 {
-  "updated_at": "2026-12-17T17:54:17.179899+00:00",
-  "count": 20,
+  "updated_at": "2026-12-17T22:01:35.515835+00:00",
+  "count": 19,
   "counts": {
     "Fantasy NFL": 14,
-    "Fantasy NBA": 5,
+    "Fantasy NBA": 4,
     "Fantasy MLB": 1
   },
   "articles": [
+    {
+      "title": "Fantasy Football Week 15 Start/Sit Advice: 12 Sleepers & Duds (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-15-start-sit-advice-12-sleepers-duds-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T17:44:57+00:00",
+      "timestamp": 1797529497,
+      "summary": "Tommy Tremble is the top Week 15 fantasy football sleeper, named by three of the 10 experts we surveyed as a start from outside the top 100 in the FantasyPros Flex rankings. Tremble finished as..."
+    },
     {
       "title": "10 Fantasy Football Stats You Need to Know (Week 15)",
       "url": "https://www.fantasypros.com/2026/12/10-fantasy-football-stats-you-need-to-know-week-15-2026/",
@@ -80,112 +89,94 @@
       "summary": "Who should you start in Week 15 of the fantasy football playoffs? Pat Bryant and Mike Evans each show up in three featured comparisons. Both are worth considering, but the consensus puts Evans in..."
     },
     {
-      "title": "Fantasy Football Start/Sit Lineup Advice: Tight Ends (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-tight-ends-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T14:50:08+00:00",
-      "timestamp": 1797519008,
-      "summary": "Who should you start in Week 15 of the fantasy football playoffs? Cade Otton and Tyler Higbee are among the most frequently featured tight ends. Tyler Warren offers a stronger starting option,..."
-    },
-    {
-      "title": "Walker Kessler: Dominates glass, swats four shots",
-      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
+      "title": "Giannis Antetokounmpo: Dominates glass with 20 rebounds",
+      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-17T09:44:00+00:00",
-      "timestamp": 1797500640,
-      "summary": "Kessler totaled seven points (3-7 FG, 1-1 FT), 12 rebounds, four assists and four blocks in 34 minutes during Wednesday's 121-118 victory over the Timberwolves. Visit RotoWire.com for more..."
+      "published": "2026-12-17T11:56:00+00:00",
+      "timestamp": 1797508560,
+      "summary": "Antetokounmpo recorded 12 points (6-11 FG, 0-4 FT), 20 rebounds, three assists, two blocks and one steal over 34 minutes during Wednesday's 113-106 loss to the Grizzlies. Visit RotoWire.com for..."
     },
     {
-      "title": "Bhayshul Tuten: Works indoors at start of Thursday's session",
-      "url": "https://www.rotowire.com//football/player/bhayshul-tuten-18524",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T09:33:00+00:00",
-      "timestamp": 1797499980,
-      "summary": "Tuten (ankle/foot) was spotted working in the Jaguars' indoor facility Thursday, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Kevin Durant: Leads Houston with 21 points",
-      "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811",
+      "title": "Kawhi Leonard: To miss at least two more months",
+      "url": "https://www.rotowire.com//basketball/player/kawhi-leonard-3195",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-17T09:28:00+00:00",
-      "timestamp": 1797499680,
-      "summary": "Durant ended with 21 points (7-14 FG, 0-1 3Pt, 7-8 FT), one rebound, three assists and one steal in 30 minutes during Wednesday's 122-111 victory over Milwaukee. Visit RotoWire.com for more..."
+      "published": "2026-12-17T11:27:00+00:00",
+      "timestamp": 1797506820,
+      "summary": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports. Visit RotoWire.com for more analysis..."
     },
     {
-      "title": "Tyler Herro: Shooting struggles persist in loss",
-      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T09:25:00+00:00",
-      "timestamp": 1797499500,
-      "summary": "Herro contributed 15 points (5-18 FG, 3-10 3Pt, 2-3 FT), two rebounds, one assist and one block in 28 minutes during Wednesday's 122-111 loss to Houston. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "Trevor Lawrence: Absent from Thursday's practice",
-      "url": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T09:21:00+00:00",
-      "timestamp": 1797499260,
-      "summary": "Lawrence (concussion) wasn't seen during the media-access portion of Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Tucker Kraft: Expected back by training camp",
-      "url": "https://www.rotowire.com//football/player/tucker-kraft-16649",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T08:59:00+00:00",
-      "timestamp": 1797497940,
-      "summary": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp,..."
-    },
-    {
-      "title": "Bucky Irving: Remains absent Thursday",
-      "url": "https://www.rotowire.com//football/player/bucky-irving-17784",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T08:53:00+00:00",
-      "timestamp": 1797497580,
-      "summary": "Irving (ankle) wasn't spotted during the portion of Thursday's practice open to the media, Greg Auman of Fox Sports reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Ajay Mitchell: Remains steady despite foul trouble",
-      "url": "https://www.rotowire.com//basketball/player/ajay-mitchell-6289",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T08:35:00+00:00",
-      "timestamp": 1797496500,
-      "summary": "Mitchell registered 16 points (7-13 FG, 1-3 3Pt, 1-2 FT), three rebounds and five assists across 26 minutes during Wednesday's 113-102 victory over the Kings. Visit RotoWire.com for more analysis..."
-    },
-    {
-      "title": "Zach LaVine: Drains four triples in loss",
-      "url": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T08:31:00+00:00",
-      "timestamp": 1797496260,
-      "summary": "LaVine closed Wednesday's 113-102 loss to the Thunder with 14 points (5-10 FG, 4-7 3Pt), three rebounds, two assists and two steals in 29 minutes. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Luis Garcia: Suffers hand injury in winter ball",
+      "title": "Luis Garcia: Hand injury deemed minor",
       "url": "https://www.rotowire.com//baseball/player/luis-garcia-14429",
       "source": "RotoWire",
       "sport": "Fantasy MLB",
-      "published": "2026-12-17T06:20:00+00:00",
-      "timestamp": 1797488400,
-      "summary": "Garcia was removed from Wednesday's game with Gigantes del Cibao in the Dominican Winter League with a right hand injury, Fireside Yankees of Empire Sports Media reports. Visit RotoWire.com for..."
+      "published": "2026-12-17T10:18:00+00:00",
+      "timestamp": 1797502680,
+      "summary": "Garcia is expected to be fine after being removed from Wednesday's game with Gigantes del Cibao in the Dominican Winter League with a right hand injury, Gary Phillips of the New York Daily News..."
     },
     {
-      "title": "Parker Washington: Slated to play Sunday",
+      "title": "Parker Washington: Upgraded to full Thursday",
       "url": "https://www.rotowire.com//football/player/parker-washington-16690",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-17T05:31:00+00:00",
-      "timestamp": 1797485460,
-      "summary": "Washington (shoulder) is on track to play Sunday against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-17T01:49:00+00:00",
+      "timestamp": 1797472140,
+      "summary": "Washington (shoulder) was a full participant in Thursday's practice. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jake Ferguson: Remains limited Thursday",
+      "url": "https://www.rotowire.com//football/player/jake-ferguson-15947",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T01:48:00+00:00",
+      "timestamp": 1797472080,
+      "summary": "Ferguson (knee/ankle) was a limited practice participant Thursday, Tommy Yarrish of the Cowboys' official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Trevor Lawrence: Remains sidelined for practice",
+      "url": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T01:48:00+00:00",
+      "timestamp": 1797472080,
+      "summary": "The Jaguars listed Lawrence (concussion) as a non-participant in Thursday's practice. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Zach Charbonnet: Expected to play Saturday, despite knee injury",
+      "url": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T01:43:00+00:00",
+      "timestamp": 1797471780,
+      "summary": "Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out of Week 14 action with a..."
+    },
+    {
+      "title": "Rhamondre Stevenson: Kicks off Week 15 with limited practice",
+      "url": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T01:41:00+00:00",
+      "timestamp": 1797471660,
+      "summary": "The Patriots listed Stevenson as a limited participant in Thursday's practice due to a knee injury. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Stephen Curry: Questionable for Friday",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-17T01:36:00+00:00",
+      "timestamp": 1797471360,
+      "summary": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Scottie Barnes: Ruled out for Friday",
+      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-17T01:19:00+00:00",
+      "timestamp": 1797470340,
+      "summary": "Barnes (knee) is out for Friday's game against the Warriors. Visit RotoWire.com for more analysis on this update."
     }
   ]
 }
