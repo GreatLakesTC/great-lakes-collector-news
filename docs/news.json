@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-17T05:54:42.993079+00:00",
+  "updated_at": "2026-12-17T13:09:12.796139+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Aaron Gordon trade grades: Nuggets go all-in on this season with no exit strategy; Clippers add valuable asset",
+      "url": "https://www.cbssports.com/nba/news/aaron-gordon-trade-grades-nuggets-clippers-rui-hachimura-derrick-jones-kris-dunn/",
+      "source": "CBS NBA",
+      "published": "Thu, 17 Dec 2026 05:25:31 +0000",
+      "timestamp": 1797485131.0
+    },
     {
       "title": "The youngest ranked pitching prospect in each farm system",
       "url": "https://www.mlb.com/news/youngest-ranked-pitching-prospect-on-each-team-2026",
@@ -204,13 +211,6 @@
       "source": "Hobby",
       "published": "Mon, 14 Dec 2026 06:30:43 +0000",
       "timestamp": 1797229843.0
-    },
-    {
-      "title": "NBA rumors: What's next for Pelicans after Trey Murphy III-Michael Porter Jr. trade, plus Nets eyeing a star?",
-      "url": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-zion-williamson-nets-cavaliers/",
-      "source": "CBS NBA",
-      "published": "Sun, 13 Dec 2026 14:37:02 +0000",
-      "timestamp": 1797172622.0
     }
   ]
 }
