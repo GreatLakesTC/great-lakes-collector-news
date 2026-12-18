@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17T22:01:35.515835+00:00",
-  "count": 19,
+  "updated_at": "2026-12-18T05:16:02.293443+00:00",
+  "count": 20,
   "counts": {
     "Fantasy NFL": 14,
-    "Fantasy NBA": 4,
+    "Fantasy NBA": 5,
     "Fantasy MLB": 1
   },
   "articles": [
@@ -89,24 +89,6 @@
       "summary": "Who should you start in Week 15 of the fantasy football playoffs? Pat Bryant and Mike Evans each show up in three featured comparisons. Both are worth considering, but the consensus puts Evans in..."
     },
     {
-      "title": "Giannis Antetokounmpo: Dominates glass with 20 rebounds",
-      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T11:56:00+00:00",
-      "timestamp": 1797508560,
-      "summary": "Antetokounmpo recorded 12 points (6-11 FG, 0-4 FT), 20 rebounds, three assists, two blocks and one steal over 34 minutes during Wednesday's 113-106 loss to the Grizzlies. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Kawhi Leonard: To miss at least two more months",
-      "url": "https://www.rotowire.com//basketball/player/kawhi-leonard-3195",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T11:27:00+00:00",
-      "timestamp": 1797506820,
-      "summary": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports. Visit RotoWire.com for more analysis..."
-    },
-    {
       "title": "Luis Garcia: Hand injury deemed minor",
       "url": "https://www.rotowire.com//baseball/player/luis-garcia-14429",
       "source": "RotoWire",
@@ -116,67 +98,94 @@
       "summary": "Garcia is expected to be fine after being removed from Wednesday's game with Gigantes del Cibao in the Dominican Winter League with a right hand injury, Gary Phillips of the New York Daily News..."
     },
     {
-      "title": "Parker Washington: Upgraded to full Thursday",
-      "url": "https://www.rotowire.com//football/player/parker-washington-16690",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T01:49:00+00:00",
-      "timestamp": 1797472140,
-      "summary": "Washington (shoulder) was a full participant in Thursday's practice. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jake Ferguson: Remains limited Thursday",
-      "url": "https://www.rotowire.com//football/player/jake-ferguson-15947",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T01:48:00+00:00",
-      "timestamp": 1797472080,
-      "summary": "Ferguson (knee/ankle) was a limited practice participant Thursday, Tommy Yarrish of the Cowboys' official site reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Trevor Lawrence: Remains sidelined for practice",
-      "url": "https://www.rotowire.com//football/player/trevor-lawrence-15357",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T01:48:00+00:00",
-      "timestamp": 1797472080,
-      "summary": "The Jaguars listed Lawrence (concussion) as a non-participant in Thursday's practice. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Zach Charbonnet: Expected to play Saturday, despite knee injury",
-      "url": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T01:43:00+00:00",
-      "timestamp": 1797471780,
-      "summary": "Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out of Week 14 action with a..."
-    },
-    {
-      "title": "Rhamondre Stevenson: Kicks off Week 15 with limited practice",
-      "url": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T01:41:00+00:00",
-      "timestamp": 1797471660,
-      "summary": "The Patriots listed Stevenson as a limited participant in Thursday's practice due to a knee injury. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Stephen Curry: Questionable for Friday",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "title": "Nikola Jokic: Ties career high in turnovers",
+      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-17T01:36:00+00:00",
-      "timestamp": 1797471360,
-      "summary": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-17T09:09:00+00:00",
+      "timestamp": 1797498540,
+      "summary": "Jokic ended with 29 points (12-20 FG, 2-5 3Pt, 3-5 FT), 11 rebounds, nine assists, two steals and one block over 39 minutes in Thursday's 122-115 loss to Atlanta. Visit RotoWire.com for more..."
     },
     {
-      "title": "Scottie Barnes: Ruled out for Friday",
-      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
+      "title": "Deebo Samuel: Aggravates shoulder injury",
+      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T09:03:00+00:00",
+      "timestamp": 1797498180,
+      "summary": "Samuel aggravated his right shoulder injury during Thursday's win at the Chargers, but head coach Kyle Shanahan wasn't concerned about it afterward, Vic Tafur of The Athletic reports. Visit..."
+    },
+    {
+      "title": "George Kittle: Back in end zone in Week 15 win",
+      "url": "https://www.rotowire.com//football/player/george-kittle-11892",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T09:00:00+00:00",
+      "timestamp": 1797498000,
+      "summary": "Kittle brought in four of six targets for 38 yards and a touchdown in the 49ers' 31-21 win over the Chargers on Thursday. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Nickeil Alexander-Walker: Leads Hawks in scoring Thursday",
+      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-17T01:19:00+00:00",
-      "timestamp": 1797470340,
-      "summary": "Barnes (knee) is out for Friday's game against the Warriors. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-17T08:58:00+00:00",
+      "timestamp": 1797497880,
+      "summary": "Alexander-Walker finished with 32 points (10-23 FG, 5-12 3Pt, 7-7 FT), four rebounds, four assists and one block across 33 minutes in Thursday's 122-115 win over the Nuggets. Visit RotoWire.com..."
+    },
+    {
+      "title": "Omarion Hampton: Totals 66 scrimmage yards in loss",
+      "url": "https://www.rotowire.com//football/player/omarion-hampton-18445",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T08:56:00+00:00",
+      "timestamp": 1797497760,
+      "summary": "Hampton rushed 12 times for 44 yards and brought in four of five targets for 22 yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also lost a fumble. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Justin Herbert: Improved numbers continue in loss",
+      "url": "https://www.rotowire.com//football/player/justin-herbert-14446",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T08:50:00+00:00",
+      "timestamp": 1797497400,
+      "summary": "Herbert completed 29 of 45 passes for 291 yards with two touchdowns and no interceptions and rushed three times for eight yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also threw..."
+    },
+    {
+      "title": "Mike Evans: Dealing with left Achilles injury",
+      "url": "https://www.rotowire.com//football/player/mike-evans-9253",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-17T08:48:00+00:00",
+      "timestamp": 1797497280,
+      "summary": "Head coach Kyle Shanahan said after Thursday's win at the Chargers that Evans injured his left Achilles, and his status is \"wait and see,\" Cam Inman of The San Jose Mercury News reports. Visit..."
+    },
+    {
+      "title": "Deni Avdija: Picks up another double-double",
+      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-17T08:07:00+00:00",
+      "timestamp": 1797494820,
+      "summary": "Avdija finished with 22 points (8-20 FG, 1-8 3Pt, 5-9 FT), 10 rebounds and seven assists across 36 minutes in Thursday's 108-100 win over Indiana. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tyrese Maxey: Drains five triples in win",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-17T07:02:00+00:00",
+      "timestamp": 1797490920,
+      "summary": "Maxey ended with 31 points (9-16 FG, 5-8 3Pt, 8-8 FT), two rebounds and four assists across 33 minutes in Thursday's 111-108 win over the Mavericks. Visit RotoWire.com for more analysis on this..."
+    },
+    {
+      "title": "Cooper Flagg: Records first career triple-double",
+      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-17T06:49:00+00:00",
+      "timestamp": 1797490140,
+      "summary": "Flagg finished with 19 points (7-20 FG, 1-4 3Pt, 4-4 FT), 13 rebounds, 13 assists, one steal and two blocks over 39 minutes in Thursday's 111-108 loss to Philadelphia. Visit RotoWire.com for more..."
     }
   ]
 }
