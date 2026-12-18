@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-17T22:07:16.697376+00:00",
+  "updated_at": "2026-12-18T05:26:33.311786+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
+      "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
+      "source": "CBS NFL",
+      "published": "Fri, 18 Dec 2026 04:53:33 +0000",
+      "timestamp": 1797569613.0
+    },
     {
       "title": "Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear",
       "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/",
@@ -43,13 +50,6 @@
       "source": "CBS MLB",
       "published": "Thu, 17 Dec 2026 15:29:46 +0000",
       "timestamp": 1797521386.0
-    },
-    {
-      "title": "Chargers vs. 49ers prediction: Can Justin Herbert, offense build off best performance of the season?",
-      "url": "https://www.cbssports.com/nfl/news/chargers-49ers-prediction-justin-herbert-offense-best-performance-season/",
-      "source": "CBS NFL",
-      "published": "Thu, 17 Dec 2026 14:46:35 +0000",
-      "timestamp": 1797518795.0
     },
     {
       "title": "Ranking the best MLB trade deadline moves of the century: Yoenis Cespedes, CC Sabathia and an August surprise",
@@ -136,20 +136,6 @@
       "timestamp": 1797431426.0
     },
     {
-      "title": "NFL QB Power Rankings Week 15: Brock Purdy's historic surge continues as Patrick Mahomes struggles",
-      "url": "https://www.cbssports.com/nfl/news/nfl-qb-power-rankings-week-15-brock-purdy-patrick-mahomes-shedeur-sanders/",
-      "source": "CBS NFL",
-      "published": "Wed, 16 Dec 2026 12:16:57 +0000",
-      "timestamp": 1797423417.0
-    },
-    {
-      "title": "Familiar face returns as Mariners set '27 coaching staff",
-      "url": "https://www.mlb.com/news/mariners-2027-coaching-staff",
-      "source": "MLB",
-      "published": "Wed, 16 Dec 2026 02:11:53 GMT",
-      "timestamp": 1797387113.0
-    },
-    {
       "title": "Who will be the No. 1 prospect in each system one year from now?",
       "url": "https://www.mlb.com/news/predicting-each-team-s-top-prospect-at-end-of-2027",
       "source": "MLB",
@@ -211,6 +197,20 @@
       "source": "CBS NBA",
       "published": "Tue, 15 Dec 2026 14:50:45 +0000",
       "timestamp": 1797346245.0
+    },
+    {
+      "title": "NBA rumors: Celtics, Warriors among five Anthony Davis suitors; could Knicks trade Karl-Anthony Towns?",
+      "url": "https://www.cbssports.com/nba/news/nba-rumors-celtics-warriors-anthony-davis-knicks-trade-karl-anthony-towns/",
+      "source": "CBS NBA",
+      "published": "Mon, 14 Dec 2026 19:40:10 +0000",
+      "timestamp": 1797277210.0
+    },
+    {
+      "title": "The Top 1st Bowman Cards To Chase In 2026 Bowman Draft Baseball",
+      "url": "https://insider.cards/story/2026-bowman-draft-baseball-preview-77c684/",
+      "source": "Hobby",
+      "published": "Mon, 14 Dec 2026 15:47:00 +0000",
+      "timestamp": 1797263220.0
     }
   ]
 }
