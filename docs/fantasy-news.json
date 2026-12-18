@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:16:02.293443+00:00",
+  "updated_at": "2026-12-18T17:41:38.987467+00:00",
   "count": 20,
   "counts": {
     "Fantasy NFL": 14,
@@ -7,6 +7,150 @@
     "Fantasy MLB": 1
   },
   "articles": [
+    {
+      "title": "Fantasy Football Week 15 Player Grades & Start/Sit Advice (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-15-player-grades-start-sit-advice-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T17:34:49+00:00",
+      "timestamp": 1797615289,
+      "summary": "Welcome to Week 15, friends. As always, we're here to provide you with some fantasy football Quick Grades (or Start/Sit Grades, if you prefer) for the week. We tappedÂ our consensus projections..."
+    },
+    {
+      "title": "The 10 Most Intriguing Fantasy Players of Week 15 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/the-10-most-intriguing-fantasy-players-of-week-15-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T15:14:27+00:00",
+      "timestamp": 1797606867,
+      "summary": "No matter how kind we are in our everyday lives, no matter how compassionate we are, the simple fact is that we think of NFL players as commodities. We view players as contributors to our favorite..."
+    },
+    {
+      "title": "Fantasy Football IDP Start/Sit Lineup Advice: Week 15 (2026)Â",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-idp-start-sit-lineup-advice-week-15-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T14:31:44+00:00",
+      "timestamp": 1797604304,
+      "summary": "Thursday Night Football is complete, and fantasy football managers now turn their attention to the weekend's contests as we try to decide which players to start and which players to sit. For IDP..."
+    },
+    {
+      "title": "Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 15)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-15-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T12:11:51+00:00",
+      "timestamp": 1797595911,
+      "summary": "Feel free to use these tiered fantasy football half-point PPR rankings as a tiebreaker for your difficult lineup decisions. Beneath the tiers, I'll offer brief thoughts on a few of the borderline..."
+    },
+    {
+      "title": "3 Bold Predictions for Week 15 (2026 Fantasy Football)",
+      "url": "https://www.fantasypros.com/2026/12/3-bold-predictions-for-week-15-2026-fantasy-football/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T12:11:30+00:00",
+      "timestamp": 1797595890,
+      "summary": "Last week was another OK showing for my bold predictions, as I got one of three correct. Sadly, my season record sits at 10-31-1. The fantasy football playoffs began in most leagues last night..."
+    },
+    {
+      "title": "16 Injuries to Know for Week 15 (2026 Fantasy Football)",
+      "url": "https://www.fantasypros.com/2026/12/16-injuries-to-know-for-week-15-2026-fantasy-football/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T12:10:57+00:00",
+      "timestamp": 1797595857,
+      "summary": "Every week, fantasy football matchups are won and lost based on who's available. Here are 16 players on the Week 15 injury report and what to expect as you set your playoff lineup. Waiver Wire..."
+    },
+    {
+      "title": "Week 15 Fantasy Football Rankings & Start/Sit Advice (2026)",
+      "url": "https://www.fantasypros.com/2026/12/week-15-fantasy-football-rankings-start-sit-advice-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T12:10:53+00:00",
+      "timestamp": 1797595853,
+      "summary": "Week 15 is the first round of the fantasy football playoffs in many leagues. Use the rankings below to break close start/sit ties, fill your flex spot, and find a replacement if a starter is ruled..."
+    },
+    {
+      "title": "Joe Burrow: Slated to play Sunday",
+      "url": "https://www.rotowire.com//football/player/joe-burrow-14442",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T09:31:00+00:00",
+      "timestamp": 1797586260,
+      "summary": "Bengals coach Zac Taylor noted Friday that Burrow (ribs) is good to go for Sunday's game against the Panthers, Jay Morrison of Sports Illustrated reports. Visit RotoWire.com for more analysis on..."
+    },
+    {
+      "title": "Jaylen Brown: Struggles in return",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-18T09:26:00+00:00",
+      "timestamp": 1797585960,
+      "summary": "Brown (hamstring) ended with six points (3-11 FG, 0-4 3Pt), three rebounds and two assists over 25 minutes during Thursday's 111-108 victory over the Mavericks. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Denzel Boston: Returns to practice Friday",
+      "url": "https://www.rotowire.com//football/player/denzel-boston-19298",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T09:20:00+00:00",
+      "timestamp": 1797585600,
+      "summary": "Boston (concussion/quad) returned to practice Friday, Scott Petrak of the Elyria Chronicle-Telegram reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Quinshon Judkins: Still not practicing",
+      "url": "https://www.rotowire.com//football/player/quinshon-judkins-18516",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T09:15:00+00:00",
+      "timestamp": 1797585300,
+      "summary": "Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Zay Flowers: Practicing again Friday",
+      "url": "https://www.rotowire.com//football/player/zay-flowers-16919",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T08:58:00+00:00",
+      "timestamp": 1797584280,
+      "summary": "Flowers (foot) is participating in practice Friday, Jamison Hensley of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "VJ Edgecombe: Racks up four steals in victory",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-18T08:48:00+00:00",
+      "timestamp": 1797583680,
+      "summary": "Edgecombe finished with 16 points (6-13 FG, 3-6 3Pt, 1-2 FT), five rebounds, four assists and four steals in 40 minutes during Thursday's 111-108 victory over Dallas. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "LeBron James: Strong all-around effort in win",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-18T08:45:00+00:00",
+      "timestamp": 1797583500,
+      "summary": "James totaled 21 points (7-11 FG, 3-4 3Pt, 4-5 FT), seven rebounds, six assists, one block and one steal in 38 minutes during Thursday's 111-108 win over Dallas. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Pascal Siakam: Modern production in defeat",
+      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-18T08:13:00+00:00",
+      "timestamp": 1797581580,
+      "summary": "Siakam supplied 18 points (7-16 FG, 1-6 3Pt, 3-4 FT), one rebound, three assists and one block in 36 minutes during Thursday's 108-100 loss to the Trail Blazers. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Donovan Clingan: Swats five shots in victory",
+      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-18T07:48:00+00:00",
+      "timestamp": 1797580080,
+      "summary": "Clingan logged nine points (3-7 FG, 0-1 3Pt, 3-4 FT), nine rebounds, three assists, five blocks and one steal across 30 minutes during Thursday's 108-100 victory over the Pacers. Visit..."
+    },
     {
       "title": "Fantasy Football Week 15 Start/Sit Advice: 12 Sleepers & Duds (2026)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-15-start-sit-advice-12-sleepers-duds-2026/",
@@ -35,60 +179,6 @@
       "summary": "The Primer is presented by Leaguebase. Leaguebase is the private clubhouse for the one league that actually matters: the one with a decade of rivalries and inside jokes behind it. Connect your..."
     },
     {
-      "title": "NFL DFS Lineup Advice: Picks & Predictions (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/nfl-dfs-lineup-advice-picks-predictions-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T14:54:55+00:00",
-      "timestamp": 1797519295,
-      "summary": "The two most appealing games to stack on the NFL DFS Week 15 main slate have robust totals, with one sitting at 55.5 points and the other at 48.0 points. The spreads are also small enough to..."
-    },
-    {
-      "title": "6 Fantasy Football Smash Starts: Week 15 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-smash-starts-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T14:54:46+00:00",
-      "timestamp": 1797519286,
-      "summary": "Welcome to Week 15. With the fantasy football playoffs underway, here are six smash starts I want in my lineup. A must-start is a star you play every week. A smash start is someone I'm especially..."
-    },
-    {
-      "title": "6 Fantasy Football Lineup Landmines: Start/Sit Advice (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-lineup-landmines-start-sit-advice-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T14:54:25+00:00",
-      "timestamp": 1797519265,
-      "summary": "The fantasy football playoffs are here, and one shaky start can end your season. These six Week 15 lineup landmines are players you might normally start whose recent production, changing workloads..."
-    },
-    {
-      "title": "Fantasy Football Start/Sit Lineup Advice: Quarterbacks (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-quarterbacks-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T14:52:03+00:00",
-      "timestamp": 1797519123,
-      "summary": "Who should you start in Week 15 of the fantasy football playoffs? Anthony Richardson Sr. appears in six of the 12 featured quarterback comparisons. His rushing floor is a big part of the decision..."
-    },
-    {
-      "title": "Fantasy Football Start/Sit Lineup Advice: Running Backs (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-running-backs-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T14:50:52+00:00",
-      "timestamp": 1797519052,
-      "summary": "Who should you start in Week 15 of the fantasy football playoffs? Zach Charbonnet and D'Andre Swift keep coming up in playoff lineup decisions. Sean Tucker also draws plenty of interest as..."
-    },
-    {
-      "title": "Fantasy Football Start/Sit Lineup Advice: Wide Receivers (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-lineup-advice-wide-receivers-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T14:50:11+00:00",
-      "timestamp": 1797519011,
-      "summary": "Who should you start in Week 15 of the fantasy football playoffs? Pat Bryant and Mike Evans each show up in three featured comparisons. Both are worth considering, but the consensus puts Evans in..."
-    },
-    {
       "title": "Luis Garcia: Hand injury deemed minor",
       "url": "https://www.rotowire.com//baseball/player/luis-garcia-14429",
       "source": "RotoWire",
@@ -96,96 +186,6 @@
       "published": "2026-12-17T10:18:00+00:00",
       "timestamp": 1797502680,
       "summary": "Garcia is expected to be fine after being removed from Wednesday's game with Gigantes del Cibao in the Dominican Winter League with a right hand injury, Gary Phillips of the New York Daily News..."
-    },
-    {
-      "title": "Nikola Jokic: Ties career high in turnovers",
-      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T09:09:00+00:00",
-      "timestamp": 1797498540,
-      "summary": "Jokic ended with 29 points (12-20 FG, 2-5 3Pt, 3-5 FT), 11 rebounds, nine assists, two steals and one block over 39 minutes in Thursday's 122-115 loss to Atlanta. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Deebo Samuel: Aggravates shoulder injury",
-      "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T09:03:00+00:00",
-      "timestamp": 1797498180,
-      "summary": "Samuel aggravated his right shoulder injury during Thursday's win at the Chargers, but head coach Kyle Shanahan wasn't concerned about it afterward, Vic Tafur of The Athletic reports. Visit..."
-    },
-    {
-      "title": "George Kittle: Back in end zone in Week 15 win",
-      "url": "https://www.rotowire.com//football/player/george-kittle-11892",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T09:00:00+00:00",
-      "timestamp": 1797498000,
-      "summary": "Kittle brought in four of six targets for 38 yards and a touchdown in the 49ers' 31-21 win over the Chargers on Thursday. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Nickeil Alexander-Walker: Leads Hawks in scoring Thursday",
-      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T08:58:00+00:00",
-      "timestamp": 1797497880,
-      "summary": "Alexander-Walker finished with 32 points (10-23 FG, 5-12 3Pt, 7-7 FT), four rebounds, four assists and one block across 33 minutes in Thursday's 122-115 win over the Nuggets. Visit RotoWire.com..."
-    },
-    {
-      "title": "Omarion Hampton: Totals 66 scrimmage yards in loss",
-      "url": "https://www.rotowire.com//football/player/omarion-hampton-18445",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T08:56:00+00:00",
-      "timestamp": 1797497760,
-      "summary": "Hampton rushed 12 times for 44 yards and brought in four of five targets for 22 yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also lost a fumble. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Justin Herbert: Improved numbers continue in loss",
-      "url": "https://www.rotowire.com//football/player/justin-herbert-14446",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T08:50:00+00:00",
-      "timestamp": 1797497400,
-      "summary": "Herbert completed 29 of 45 passes for 291 yards with two touchdowns and no interceptions and rushed three times for eight yards in the Chargers' 31-21 loss to the 49ers on Thursday. He also threw..."
-    },
-    {
-      "title": "Mike Evans: Dealing with left Achilles injury",
-      "url": "https://www.rotowire.com//football/player/mike-evans-9253",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-17T08:48:00+00:00",
-      "timestamp": 1797497280,
-      "summary": "Head coach Kyle Shanahan said after Thursday's win at the Chargers that Evans injured his left Achilles, and his status is \"wait and see,\" Cam Inman of The San Jose Mercury News reports. Visit..."
-    },
-    {
-      "title": "Deni Avdija: Picks up another double-double",
-      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T08:07:00+00:00",
-      "timestamp": 1797494820,
-      "summary": "Avdija finished with 22 points (8-20 FG, 1-8 3Pt, 5-9 FT), 10 rebounds and seven assists across 36 minutes in Thursday's 108-100 win over Indiana. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Tyrese Maxey: Drains five triples in win",
-      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T07:02:00+00:00",
-      "timestamp": 1797490920,
-      "summary": "Maxey ended with 31 points (9-16 FG, 5-8 3Pt, 8-8 FT), two rebounds and four assists across 33 minutes in Thursday's 111-108 win over the Mavericks. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "Cooper Flagg: Records first career triple-double",
-      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-17T06:49:00+00:00",
-      "timestamp": 1797490140,
-      "summary": "Flagg finished with 19 points (7-20 FG, 1-4 3Pt, 4-4 FT), 13 rebounds, 13 assists, one steal and two blocks over 39 minutes in Thursday's 111-108 loss to Philadelphia. Visit RotoWire.com for more..."
     }
   ]
 }
