@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T17:41:38.987467+00:00",
-  "count": 20,
+  "updated_at": "2026-12-18T21:56:13.068030+00:00",
+  "count": 21,
   "counts": {
-    "Fantasy NFL": 14,
+    "Fantasy NFL": 15,
     "Fantasy NBA": 5,
     "Fantasy MLB": 1
   },
@@ -71,13 +71,31 @@
       "summary": "Week 15 is the first round of the fantasy football playoffs in many leagues. Use the rankings below to break close start/sit ties, fill your flex spot, and find a replacement if a starter is ruled..."
     },
     {
-      "title": "Joe Burrow: Slated to play Sunday",
-      "url": "https://www.rotowire.com//football/player/joe-burrow-14442",
+      "title": "Tyrese Haliburton: Facing another extended absence",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-haliburton-5114",
       "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-18T09:31:00+00:00",
-      "timestamp": 1797586260,
-      "summary": "Bengals coach Zac Taylor noted Friday that Burrow (ribs) is good to go for Sunday's game against the Panthers, Jay Morrison of Sports Illustrated reports. Visit RotoWire.com for more analysis on..."
+      "sport": "Fantasy NBA",
+      "published": "2026-12-18T12:04:00+00:00",
+      "timestamp": 1797595440,
+      "summary": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Davion Mitchell: Not expected to play Friday",
+      "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-18T10:05:00+00:00",
+      "timestamp": 1797588300,
+      "summary": "Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Alex Sarr: Late addition to injury report",
+      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-18T09:55:00+00:00",
+      "timestamp": 1797587700,
+      "summary": "Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Jaylen Brown: Struggles in return",
@@ -89,33 +107,6 @@
       "summary": "Brown (hamstring) ended with six points (3-11 FG, 0-4 3Pt), three rebounds and two assists over 25 minutes during Thursday's 111-108 victory over the Mavericks. Visit RotoWire.com for more..."
     },
     {
-      "title": "Denzel Boston: Returns to practice Friday",
-      "url": "https://www.rotowire.com//football/player/denzel-boston-19298",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-18T09:20:00+00:00",
-      "timestamp": 1797585600,
-      "summary": "Boston (concussion/quad) returned to practice Friday, Scott Petrak of the Elyria Chronicle-Telegram reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Quinshon Judkins: Still not practicing",
-      "url": "https://www.rotowire.com//football/player/quinshon-judkins-18516",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-18T09:15:00+00:00",
-      "timestamp": 1797585300,
-      "summary": "Judkins (concussion) wasn't spotted at Friday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Zay Flowers: Practicing again Friday",
-      "url": "https://www.rotowire.com//football/player/zay-flowers-16919",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-18T08:58:00+00:00",
-      "timestamp": 1797584280,
-      "summary": "Flowers (foot) is participating in practice Friday, Jamison Hensley of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
       "title": "VJ Edgecombe: Racks up four steals in victory",
       "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
       "source": "RotoWire",
@@ -125,31 +116,49 @@
       "summary": "Edgecombe finished with 16 points (6-13 FG, 3-6 3Pt, 1-2 FT), five rebounds, four assists and four steals in 40 minutes during Thursday's 111-108 victory over Dallas. Visit RotoWire.com for more..."
     },
     {
-      "title": "LeBron James: Strong all-around effort in win",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "title": "Harold Fannin: Cleared to play Sunday",
+      "url": "https://www.rotowire.com//football/player/harold-fannin-18472",
       "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-18T08:45:00+00:00",
-      "timestamp": 1797583500,
-      "summary": "James totaled 21 points (7-11 FG, 3-4 3Pt, 4-5 FT), seven rebounds, six assists, one block and one steal in 38 minutes during Thursday's 111-108 win over Dallas. Visit RotoWire.com for more..."
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T01:37:00+00:00",
+      "timestamp": 1797557820,
+      "summary": "Fannin (groin) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports. Visit..."
     },
     {
-      "title": "Pascal Siakam: Modern production in defeat",
-      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
+      "title": "Tommy DeVito: Limited at practice again",
+      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
       "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-18T08:13:00+00:00",
-      "timestamp": 1797581580,
-      "summary": "Siakam supplied 18 points (7-16 FG, 1-6 3Pt, 3-4 FT), one rebound, three assists and one block in 36 minutes during Thursday's 108-100 loss to the Trail Blazers. Visit RotoWire.com for more..."
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T01:35:00+00:00",
+      "timestamp": 1797557700,
+      "summary": "DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Donovan Clingan: Swats five shots in victory",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
+      "title": "Jake Ferguson: Status in question for Week 15",
+      "url": "https://www.rotowire.com//football/player/jake-ferguson-15947",
       "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-18T07:48:00+00:00",
-      "timestamp": 1797580080,
-      "summary": "Clingan logged nine points (3-7 FG, 0-1 3Pt, 3-4 FT), nine rebounds, three assists, five blocks and one steal across 30 minutes during Thursday's 108-100 victory over the Pacers. Visit..."
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T01:33:00+00:00",
+      "timestamp": 1797557580,
+      "summary": "Ferguson (knee/ankle) is listed as questionable for Sunday's game at the Rams, Patrik Walker of the Cowboys' official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Rhamondre Stevenson: Remains limited Friday",
+      "url": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T01:33:00+00:00",
+      "timestamp": 1797557580,
+      "summary": "Stevenson (knee) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jeremiyah Love: Questionable for Sunday's game",
+      "url": "https://www.rotowire.com//football/player/jeremiyah-love-19235",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-18T01:31:00+00:00",
+      "timestamp": 1797557460,
+      "summary": "Love (ankle) is listed as questionable for Sunday's game against the Jets, according to Darren Urban of the Cardinals' official site. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Fantasy Football Week 15 Start/Sit Advice: 12 Sleepers & Duds (2026)",
