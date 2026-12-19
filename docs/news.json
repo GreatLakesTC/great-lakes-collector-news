@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-19T17:08:15.016758+00:00",
+  "updated_at": "2026-12-19T21:21:01.982159+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
+      "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
+      "source": "CBS NBA",
+      "published": "Sat, 19 Dec 2026 20:27:08 +0000",
+      "timestamp": 1797712028.0
+    },
+    {
+      "title": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
+      "url": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
+      "source": "CBS NFL",
+      "published": "Sat, 19 Dec 2026 19:49:23 +0000",
+      "timestamp": 1797709763.0
+    },
+    {
+      "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
+      "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
+      "source": "CBS NBA",
+      "published": "Sat, 19 Dec 2026 19:10:09 +0000",
+      "timestamp": 1797707409.0
+    },
+    {
+      "title": "Japanese pitching sensation Shoki Oda signs with NPB's Yomiuri Giants despite strong interest from MLB teams",
+      "url": "https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/",
+      "source": "CBS MLB",
+      "published": "Sat, 19 Dec 2026 16:38:11 +0000",
+      "timestamp": 1797698291.0
+    },
     {
       "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
@@ -71,13 +99,6 @@
       "source": "CBS NBA",
       "published": "Fri, 18 Dec 2026 13:46:43 +0000",
       "timestamp": 1797601603.0
-    },
-    {
-      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
-      "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
-      "source": "CBS NFL",
-      "published": "Fri, 18 Dec 2026 04:53:33 +0000",
-      "timestamp": 1797569613.0
     },
     {
       "title": "Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear",
@@ -157,13 +178,6 @@
       "timestamp": 1797457630.0
     },
     {
-      "title": "The José Bautista trade: How a minor deal created a major star",
-      "url": "https://www.mlb.com/news/impact-of-jose-bautista-trade-to-blue-jays",
-      "source": "MLB",
-      "published": "Wed, 16 Dec 2026 17:21:23 GMT",
-      "timestamp": 1797441683.0
-    },
-    {
       "title": "Why Paul Skenes doesn't seem interested in discussing a contract extension with the Pirates",
       "url": "https://www.cbssports.com/mlb/news/paul-skenes-pirates-contract-extension-negotiations-free-agency/",
       "source": "CBS MLB",
@@ -197,20 +211,6 @@
       "source": "Hobby",
       "published": "Tue, 15 Dec 2026 20:07:29 +0000",
       "timestamp": 1797365249.0
-    },
-    {
-      "title": "Building a dream Rookies vs. Sophomores game for NBA All-Star Weekend: Cooper Flagg, Dylan Harper, more",
-      "url": "https://www.cbssports.com/nba/news/nba-all-star-weekend-rising-stars-rookies-vs-sophomores-game-cooper-flagg-dylan-harper/",
-      "source": "CBS NBA",
-      "published": "Tue, 15 Dec 2026 18:49:03 +0000",
-      "timestamp": 1797360543.0
-    },
-    {
-      "title": "Cooper Flagg getting comfortable with the uncomfortable has him playing like an All-Star in second season",
-      "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-sophomore-season-comfortability/",
-      "source": "CBS NBA",
-      "published": "Tue, 15 Dec 2026 18:44:59 +0000",
-      "timestamp": 1797360299.0
     }
   ]
 }
