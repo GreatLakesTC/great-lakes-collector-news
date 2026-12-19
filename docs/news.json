@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-18T22:00:30.556034+00:00",
+  "updated_at": "2026-12-19T05:15:33.197543+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+      "source": "CBS NFL",
+      "published": "Sat, 19 Dec 2026 02:00:56 +0000",
+      "timestamp": 1797645656.0
+    },
+    {
+      "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
+      "url": "https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/",
+      "source": "CBS NFL",
+      "published": "Fri, 18 Dec 2026 22:22:49 +0000",
+      "timestamp": 1797632569.0
+    },
     {
       "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
       "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
@@ -15,6 +29,13 @@
       "source": "CBS NFL",
       "published": "Fri, 18 Dec 2026 20:19:34 +0000",
       "timestamp": 1797625174.0
+    },
+    {
+      "title": "Inbox: How valuable is Bucs top prospect Hernandez?",
+      "url": "https://www.mlb.com/news/pipeline-inbox-pirates-seth-hernandez-twins-breakouts-and-more",
+      "source": "MLB",
+      "published": "Fri, 18 Dec 2026 19:19:00 GMT",
+      "timestamp": 1797621540.0
     },
     {
       "title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
@@ -50,13 +71,6 @@
       "source": "CBS NBA",
       "published": "Fri, 18 Dec 2026 13:46:43 +0000",
       "timestamp": 1797601603.0
-    },
-    {
-      "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
-      "url": "https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/",
-      "source": "CBS NFL",
-      "published": "Fri, 18 Dec 2026 13:11:22 +0000",
-      "timestamp": 1797599482.0
     },
     {
       "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
@@ -192,25 +206,11 @@
       "timestamp": 1797365249.0
     },
     {
-      "title": "Topps to produce fewer 2027 baseball card sets if lockout drags on, Fanatics says",
-      "url": "https://insider.cards/story/topps-to-produce-fewer-2027-baseball-card-sets-if-lockout-drags-on-fd531a/",
-      "source": "Hobby",
-      "published": "Tue, 15 Dec 2026 16:54:05 +0000",
-      "timestamp": 1797353645.0
-    },
-    {
-      "title": "The Top 1st Bowman Cards To Chase In 2026 Bowman Draft Baseball",
-      "url": "https://insider.cards/story/2026-bowman-draft-baseball-preview-77c684/",
-      "source": "Hobby",
-      "published": "Mon, 14 Dec 2026 15:47:00 +0000",
-      "timestamp": 1797263220.0
-    },
-    {
-      "title": "2026 Topps Stadium Club Baseball Review: Is It Worth Buying?",
-      "url": "https://insider.cards/story/2026-topps-stadium-club-baseball-preview-and-review-is-it-worth-buying-351089/",
-      "source": "Hobby",
-      "published": "Mon, 14 Dec 2026 06:30:43 +0000",
-      "timestamp": 1797229843.0
+      "title": "Building a dream Rookies vs. Sophomores game for NBA All-Star Weekend: Cooper Flagg, Dylan Harper, more",
+      "url": "https://www.cbssports.com/nba/news/nba-all-star-weekend-rising-stars-rookies-vs-sophomores-game-cooper-flagg-dylan-harper/",
+      "source": "CBS NBA",
+      "published": "Tue, 15 Dec 2026 18:49:03 +0000",
+      "timestamp": 1797360543.0
     }
   ]
 }
