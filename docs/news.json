@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:04:34.838078+00:00",
+  "updated_at": "2026-12-20T12:21:04.398028+00:00",
   "count": 30,
   "articles": [
     {
@@ -66,13 +66,6 @@
       "timestamp": 1797658167.0
     },
     {
-      "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
-      "url": "https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/",
-      "source": "CBS NFL",
-      "published": "Fri, 18 Dec 2026 22:22:49 +0000",
-      "timestamp": 1797632569.0
-    },
-    {
       "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
       "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
       "source": "CBS NBA",
@@ -127,13 +120,6 @@
       "source": "CBS NBA",
       "published": "Fri, 18 Dec 2026 13:46:43 +0000",
       "timestamp": 1797601603.0
-    },
-    {
-      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
-      "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
-      "source": "CBS NFL",
-      "published": "Fri, 18 Dec 2026 04:53:33 +0000",
-      "timestamp": 1797569613.0
     },
     {
       "title": "Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear",
@@ -211,6 +197,20 @@
       "source": "CBS MLB",
       "published": "Wed, 16 Dec 2026 16:23:02 +0000",
       "timestamp": 1797438182.0
+    },
+    {
+      "title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
+      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/",
+      "source": "CBS NBA",
+      "published": "Wed, 16 Dec 2026 14:40:39 +0000",
+      "timestamp": 1797432039.0
+    },
+    {
+      "title": "NBA Power Rankings: 76ers crashing back to net-rating reality; Heat take over top spot",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-crashing-reality/",
+      "source": "CBS NBA",
+      "published": "Wed, 16 Dec 2026 14:30:26 +0000",
+      "timestamp": 1797431426.0
     }
   ]
 }
