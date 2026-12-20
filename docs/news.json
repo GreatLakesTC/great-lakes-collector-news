@@ -1,20 +1,48 @@
 {
-  "updated_at": "2026-12-19T21:21:01.982159+00:00",
+  "updated_at": "2026-12-20T05:04:34.838078+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "The Top 10 records that define baseball",
+      "url": "https://www.mlb.com/news/top-records-that-define-baseball",
+      "source": "MLB",
+      "published": "Sun, 20 Dec 2026 04:15:00 GMT",
+      "timestamp": 1797740100.0
+    },
+    {
+      "title": "This trade for a Double-A righty changed the Braves' organization forever",
+      "url": "https://www.mlb.com/news/john-smoltz-trade-to-braves-from-tigers",
+      "source": "MLB",
+      "published": "Sun, 20 Dec 2026 03:56:41 GMT",
+      "timestamp": 1797739001.0
+    },
+    {
+      "title": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
+      "url": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
+      "source": "CBS NFL",
+      "published": "Sun, 20 Dec 2026 01:16:31 +0000",
+      "timestamp": 1797729391.0
+    },
+    {
+      "title": "Saquon Barkley injury: Eagles running exits Seahawks game with stinger",
+      "url": "https://www.cbssports.com/nfl/news/another-saquon-barkley-injury-eagles-running-exits-seahawks-game-stinger/",
+      "source": "CBS NFL",
+      "published": "Sun, 20 Dec 2026 00:50:08 +0000",
+      "timestamp": 1797727808.0
+    },
+    {
+      "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
+      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
+      "source": "CBS NBA",
+      "published": "Sat, 19 Dec 2026 21:25:17 +0000",
+      "timestamp": 1797715517.0
+    },
     {
       "title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
       "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
       "source": "CBS NBA",
       "published": "Sat, 19 Dec 2026 20:27:08 +0000",
       "timestamp": 1797712028.0
-    },
-    {
-      "title": "Dolphins elevate QB Malik Willis against his former team: How his performance could impact draft",
-      "url": "https://www.cbssports.com/nfl/news/dolphins-elevate-qb-malik-willis-against-hformer-team-performance-impact-draft/",
-      "source": "CBS NFL",
-      "published": "Sat, 19 Dec 2026 19:49:23 +0000",
-      "timestamp": 1797709763.0
     },
     {
       "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
@@ -101,6 +129,13 @@
       "timestamp": 1797601603.0
     },
     {
+      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
+      "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
+      "source": "CBS NFL",
+      "published": "Fri, 18 Dec 2026 04:53:33 +0000",
+      "timestamp": 1797569613.0
+    },
+    {
       "title": "Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear",
       "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/",
       "source": "CBS NBA",
@@ -164,13 +199,6 @@
       "timestamp": 1797485131.0
     },
     {
-      "title": "The youngest ranked pitching prospect in each farm system",
-      "url": "https://www.mlb.com/news/youngest-ranked-pitching-prospect-on-each-team-2026",
-      "source": "MLB",
-      "published": "Thu, 17 Dec 2026 00:23:15 GMT",
-      "timestamp": 1797466995.0
-    },
-    {
       "title": "NBA rumors: The Mavericks are reportedly unlikely to trade Kyrie Irving ... but should they?",
       "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-kyrie-irving-cooper-flagg-two-timelines/",
       "source": "CBS NBA",
@@ -183,34 +211,6 @@
       "source": "CBS MLB",
       "published": "Wed, 16 Dec 2026 16:23:02 +0000",
       "timestamp": 1797438182.0
-    },
-    {
-      "title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
-      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/",
-      "source": "CBS NBA",
-      "published": "Wed, 16 Dec 2026 14:40:39 +0000",
-      "timestamp": 1797432039.0
-    },
-    {
-      "title": "NBA Power Rankings: 76ers crashing back to net-rating reality; Heat take over top spot",
-      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-crashing-reality/",
-      "source": "CBS NBA",
-      "published": "Wed, 16 Dec 2026 14:30:26 +0000",
-      "timestamp": 1797431426.0
-    },
-    {
-      "title": "Why I Walked Away From $20,000 in Sports Cards",
-      "url": "https://insider.cards/story/why-i-walked-away-from-usd-20-000-in-sports-cards-1e27d8/",
-      "source": "Hobby",
-      "published": "Tue, 15 Dec 2026 22:30:01 +0000",
-      "timestamp": 1797373801.0
-    },
-    {
-      "title": "1st off the Line 2026 Panini Flawless FIFA World Cup 2026™",
-      "url": "https://insider.cards/story/1st-off-the-line-2026-panini-flawless-fifa-world-cup-2026tm-d294f7/",
-      "source": "Hobby",
-      "published": "Tue, 15 Dec 2026 20:07:29 +0000",
-      "timestamp": 1797365249.0
     }
   ]
 }
