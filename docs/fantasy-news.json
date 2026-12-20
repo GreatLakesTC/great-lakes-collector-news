@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-12-20T17:17:43.704941+00:00",
-  "count": 21,
+  "updated_at": "2026-12-20T21:33:00.788991+00:00",
+  "count": 20,
   "counts": {
     "Fantasy NFL": 15,
-    "Fantasy NBA": 5,
+    "Fantasy NBA": 4,
     "Fantasy MLB": 1
   },
   "articles": [
+    {
+      "title": "Bijan Robinson: Exits game with knee injury",
+      "url": "https://www.rotowire.com//football/player/bijan-robinson-16739",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T12:57:00+00:00",
+      "timestamp": 1797771420,
+      "summary": "Robinson (knee) is questionable to return to Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tyler Warren: Back in game after concussion check",
+      "url": "https://www.rotowire.com//football/player/tyler-warren-18534",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T12:50:00+00:00",
+      "timestamp": 1797771000,
+      "summary": "Warren has returned to Sunday's game against the Titans after being checked for a possible concussion, Stephen Holder of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+    },
     {
       "title": "Fantasy Football Rankings From the Most Accurate Experts (Week 15)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-from-the-most-accurate-experts-week-15-2026/",
@@ -26,6 +44,15 @@
       "summary": "We're here for three straight hours leading up to kickoff with live coverage to get you ready for NFL Sunday and help you dominate your fantasy football league. We'll be here for all your..."
     },
     {
+      "title": "Brandon Ingram: Now probable for Sunday",
+      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-20T12:27:00+00:00",
+      "timestamp": 1797769620,
+      "summary": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
       "title": "Fantasy Football Week 15 Player Grades & Start/Sit Advice (2026)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-15-player-grades-start-sit-advice-2026/",
       "source": "FantasyPros",
@@ -35,94 +62,58 @@
       "summary": "Welcome to Week 15, friends. As always, we're here to provide you with some fantasy football Quick Grades (or Start/Sit Grades, if you prefer) for the week. We tappedÂ our consensus projections..."
     },
     {
-      "title": "Malik Willis: Officially active Sunday",
-      "url": "https://www.rotowire.com//football/player/malik-willis-15872",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T08:47:00+00:00",
-      "timestamp": 1797756420,
-      "summary": "Willis (groin) is officially listed as active for Sunday's game against the Packers. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Ollie Gordon: Inactive for Sunday's game",
-      "url": "https://www.rotowire.com//football/player/ollie-gordon-18450",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T08:39:00+00:00",
-      "timestamp": 1797755940,
-      "summary": "Gordon (ankle) is inactive for Sunday's game against the Packers. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Antonio Williams: Active for Sunday's game",
-      "url": "https://www.rotowire.com//football/player/antonio-williams-19237",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T08:38:00+00:00",
-      "timestamp": 1797755880,
-      "summary": "Williams (knee) is active for Sunday's game against the Falcons, Zach Selby of the Commanders' official site reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Denzel Boston: Cleared to play in Week 15",
-      "url": "https://www.rotowire.com//football/player/denzel-boston-19298",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T08:35:00+00:00",
-      "timestamp": 1797755700,
-      "summary": "Boston (quadriceps) is active for Sunday's game against the Giants, Kelsey Russo of the Browns' official site reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Cameron Boozer: Ruled out Sunday",
-      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
+      "title": "Collin Murray-Boyles: Starting versus Houston",
+      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-20T08:04:00+00:00",
-      "timestamp": 1797753840,
-      "summary": "Boozer (ankle) has been ruled out for Sunday's game against the Suns. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-20T12:08:00+00:00",
+      "timestamp": 1797768480,
+      "summary": "Murray-Boyles is listed in the starting lineup for Sunday's game against the Rockets, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Bucky Irving: Without timeline to return to action",
-      "url": "https://www.rotowire.com//football/player/bucky-irving-17784",
+      "title": "Anthony Davis: Gets green light Sunday",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-20T11:14:00+00:00",
+      "timestamp": 1797765240,
+      "summary": "Davis (back) is available for Sunday's game against the Nets. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Christian Watson: Scores 11th TD in Week 15 win",
+      "url": "https://www.rotowire.com//football/player/christian-watson-15946",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-20T06:17:00+00:00",
-      "timestamp": 1797747420,
-      "summary": "The Buccaneers are leaving the door open for Irving (ankle/personal) to return before the end of the season, but the organization's main focus at this point is providing support for him rather..."
+      "published": "2026-12-20T01:29:00+00:00",
+      "timestamp": 1797730140,
+      "summary": "Watson caught six of 11 targets for 56 yards and a touchdown in Sunday's 28-7 win over the Dolphins. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Onyeka Okongwu: Muted production in victory",
-      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
+      "title": "Justice Hill: Under evaluation for concussion",
+      "url": "https://www.rotowire.com//football/player/justice-hill-13427",
       "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T03:04:00+00:00",
-      "timestamp": 1797735840,
-      "summary": "Okongwu finished Saturday's 99-91 win over Orlando with nine points (4-11 FG, 1-5 3Pt), eight rebounds and three assists over 26 minutes. Visit RotoWire.com for more analysis on this update."
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T01:15:00+00:00",
+      "timestamp": 1797729300,
+      "summary": "Hill is being evaluated for a possible concussion during Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Dyson Daniels: Diverse line in victory",
-      "url": "https://www.rotowire.com//basketball/player/dyson-daniels-5385",
+      "title": "Day'Ron Sharpe: Returns Sunday",
+      "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-20T02:52:00+00:00",
-      "timestamp": 1797735120,
-      "summary": "Daniels provided eight points (4-9 FG, 0-3 3Pt, 0-2 FT), nine rebounds, seven assists, one block and four steals across 33 minutes during Saturday's 99-91 win over the Magic. Visit RotoWire.com..."
+      "published": "2026-12-20T01:07:00+00:00",
+      "timestamp": 1797728820,
+      "summary": "Sharpe (undisclosed) returned to Sunday's game against the Wizards with 4:00 minutes remaining in the second quarter, per the broadcast. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Nickeil Alexander-Walker: Hits for 24 points in win",
-      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
+      "title": "Chase Brown: Hurts ankle Sunday",
+      "url": "https://www.rotowire.com//football/player/chase-brown-16934",
       "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T02:49:00+00:00",
-      "timestamp": 1797734940,
-      "summary": "Alexander-Walker contributed 24 points (7-21 FG, 3-10 3Pt, 7-9 FT), seven rebounds, six assists, one block and one steal across 32 minutes during Saturday's 99-91 victory over Orlando. Visit..."
-    },
-    {
-      "title": "Jalen Suggs: Solid effort falls short",
-      "url": "https://www.rotowire.com//basketball/player/jalen-suggs-5379",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T02:40:00+00:00",
-      "timestamp": 1797734400,
-      "summary": "Suggs amassed 21 points (8-17 FG, 2-7 3Pt, 3-4 FT), nine rebounds and three assists in 32 minutes during Saturday's 99-91 loss to the Hawks. Visit RotoWire.com for more analysis on this update."
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T01:05:00+00:00",
+      "timestamp": 1797728700,
+      "summary": "Brown is questionable to return to Sunday's game against the Panthers after sustaining a left ankle injury. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 15)",
