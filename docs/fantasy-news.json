@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:32:46.814499+00:00",
+  "updated_at": "2026-12-21T21:02:21.240157+00:00",
   "count": 21,
   "counts": {
     "Fantasy NFL": 15,
@@ -7,6 +7,141 @@
     "Fantasy MLB": 1
   },
   "articles": [
+    {
+      "title": "Fantasy Football Waiver Wire Advice: Players to Add, Stash & Drop (Week 16)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T18:10:45+00:00",
+      "timestamp": 1797876645,
+      "summary": "The finish line is in sight, friends. Those of you who have reached the fantasy football semifinals are two wins away from trophies, title belts, prize money and eternal fulfillment. The residue..."
+    },
+    {
+      "title": "Fantasy Football Panic Meter: Week 16 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-panic-meter-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T17:57:55+00:00",
+      "timestamp": 1797875875,
+      "summary": "We've reached the fantasy semifinals, where every lineup decision feels like a life-or-death situation and one bad call can erase an entire season's worth of work. At this point, panic doesn't..."
+    },
+    {
+      "title": "Aaron Gordon: Slated to make Clippers debut",
+      "url": "https://www.rotowire.com//basketball/player/aaron-gordon-3577",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-21T12:35:00+00:00",
+      "timestamp": 1797856500,
+      "summary": "Gordon (reconditioning) isn't listed on the injury report for Monday's game against the Nuggets. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Darius Garland: Resting Monday",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-21T12:33:00+00:00",
+      "timestamp": 1797856380,
+      "summary": "Garland (rest) has been ruled out for Monday's game against the Nuggets. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Will Howard: Set to move into starting role",
+      "url": "https://www.rotowire.com//football/player/will-howard-18512",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T12:18:00+00:00",
+      "timestamp": 1797855480,
+      "summary": "Howard is slated to start this coming Sunday's game against the Panthers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Mason Rudolph: Out multiple weeks with hamstring injury",
+      "url": "https://www.rotowire.com//football/player/mason-rudolph-12629",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T12:14:00+00:00",
+      "timestamp": 1797855240,
+      "summary": "Steelers head coach Mike McCarthy said Monday that Rudolph will miss multiple weeks after sustaining a right hamstring injury in Sunday's 13-13 tie with the Ravens, Brian Batko of the team's..."
+    },
+    {
+      "title": "Top 5 Fantasy Football Takeaways: Surprises & Disappointments",
+      "url": "https://www.fantasypros.com/2026/12/top-5-fantasy-football-takeaways-surprises-disappointments-week-15-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T12:07:42+00:00",
+      "timestamp": 1797854862,
+      "summary": "Only Monday Night Football remains in the opening week of the fantasy football playoffs in most leagues. Among the pleasant surprises in Week 15 were a high-octane offense delighting its home..."
+    },
+    {
+      "title": "Tyler Shough: Remaining out for Week 16",
+      "url": "https://www.rotowire.com//football/player/tyler-shough-17037",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T11:53:00+00:00",
+      "timestamp": 1797853980,
+      "summary": "Head coach Kellen Moore said Monday that Shough (shoulder) has been ruled out for the Saints' Week 16 game against the Cardinals, Katherine Terrell of ESPN.com reports. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Dillon Brooks: Ruled out Monday",
+      "url": "https://www.rotowire.com//basketball/player/dillon-brooks-4125",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-21T11:23:00+00:00",
+      "timestamp": 1797852180,
+      "summary": "Brooks (knee) has been ruled out for Monday's game at Minnesota. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tyler Herro: Won't play Monday",
+      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-21T11:19:00+00:00",
+      "timestamp": 1797851940,
+      "summary": "Herro (back) has been ruled out for Monday's game against the Spurs. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Cameron Boozer: Upgraded to questionable Monday",
+      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-21T11:19:00+00:00",
+      "timestamp": 1797851940,
+      "summary": "Boozer (ankle) is listed as questionable for Monday's game against New Orleans. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Quinshon Judkins: Expected to return to practice this week",
+      "url": "https://www.rotowire.com//football/player/quinshon-judkins-18516",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T10:55:00+00:00",
+      "timestamp": 1797850500,
+      "summary": "Browns coach Todd Monken said Monday that he expects Judkins (concussion) to practice this week, Scott Petrak of the Elyria Chronicle-Telegram reports. Visit RotoWire.com for more analysis on this..."
+    },
+    {
+      "title": "Drake London: In concussion protocol",
+      "url": "https://www.rotowire.com//football/player/drake-london-15868",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T10:30:00+00:00",
+      "timestamp": 1797849000,
+      "summary": "Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more analysis..."
+    },
+    {
+      "title": "Week 16 Fantasy Football Waiver Wire Rankings & Top Pickups (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-rankings-pickups-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T10:07:49+00:00",
+      "timestamp": 1797847669,
+      "summary": "Injuries opened up several backfields ahead of the Week 16 fantasy football semifinals. Sean Tucker leads this week's waiver wire rankings after scoring twice in Week 15, and Emanuel Wilson could..."
+    },
+    {
+      "title": "3 Fantasy Football Waiver Wire Pickups to Avoid Week 16 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/3-fantasy-football-waiver-wire-pickups-to-avoid-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-21T09:41:36+00:00",
+      "timestamp": 1797846096,
+      "summary": "Tank Dell, Marvin Harrison Jr., and Mike Washington Jr. are three fantasy football waiver wire pickups to avoid in Week 16. All three had productive games on Sunday, but none showed the kind of..."
+    },
     {
       "title": "Week 16 Early Waiver Wire Pickups (2026 Fantasy Football)",
       "url": "https://www.fantasypros.com/2026/12/week-16-early-waiver-wire-pickups-2026-fantasy-football/",
@@ -44,96 +179,6 @@
       "summary": "Welcome to Week 15, friends. As always, we're here to provide you with some fantasy football Quick Grades (or Start/Sit Grades, if you prefer) for the week. We tappedÂ our consensus projections..."
     },
     {
-      "title": "Jordan Addison: Rounds into form with 91 rec yards, TD",
-      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T09:16:00+00:00",
-      "timestamp": 1797758160,
-      "summary": "Addison caught seven of nine targets for 91 yards and a touchdown in Sunday's 27-24 loss to the Lions. He also rushed once for 15 yards. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Kirk Cousins: Litters stat sheet in Week 15 loss",
-      "url": "https://www.rotowire.com//football/player/kirk-cousins-8057",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T09:14:00+00:00",
-      "timestamp": 1797758040,
-      "summary": "Cousins completed 35 of 44 passes for 262 yards, three touchdowns and two interceptions in Sunday's 27-24 loss to the Lions. He also rushed once for three yards. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Amon-Ra St. Brown: Not expected to face long-term absence",
-      "url": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T09:04:00+00:00",
-      "timestamp": 1797757440,
-      "summary": "Head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) does not appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports. Visit..."
-    },
-    {
-      "title": "Jared Goff: No TDs in Week 15 win",
-      "url": "https://www.rotowire.com//football/player/jared-goff-10729",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T08:45:00+00:00",
-      "timestamp": 1797756300,
-      "summary": "Goff completed 19 of 26 passes for 167 yards, no touchdowns and no interceptions in Sunday's 27-24 win over the Vikings. He also rushed once for minus-1 yard. Visit RotoWire.com for more analysis..."
-    },
-    {
-      "title": "Jameson Williams: Six catches as St. Brown exits early",
-      "url": "https://www.rotowire.com//football/player/jameson-williams-15849",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T08:44:00+00:00",
-      "timestamp": 1797756240,
-      "summary": "Williams caught six of eight targets for 78 yards in Sunday's 27-24 win over the Vikings. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Shai Gilgeous-Alexander: Scores 34 in win",
-      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T08:06:00+00:00",
-      "timestamp": 1797753960,
-      "summary": "Gilgeous-Alexander recorded 34 points (12-25 FG, 0-2 3Pt, 10-10 FT), six rebounds, six assists, two steals and one block in 37 minutes during Sunday's 120-110 win over the Hawks. Visit..."
-    },
-    {
-      "title": "Jayson Tatum: Continues hot streak",
-      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T08:02:00+00:00",
-      "timestamp": 1797753720,
-      "summary": "Tatum recorded 35 points (11-26 FG, 4-10 3Pt, 9-11 FT), nine rebounds, four assists, one steal and a block in 35 minutes during Sunday's 118-115 win over the Pistons. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Darius Acuff: Another double-double",
-      "url": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T07:57:00+00:00",
-      "timestamp": 1797753420,
-      "summary": "Acuff recorded 25 points (10-22 FG, 2-7 3Pt, 3-4 FT), 13 assists, three rebounds and one steal in 33 minutes during Sunday's 119-107 loss to the Heat. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "Giannis Antetokounmpo: Blocks six shots Sunday",
-      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T06:22:00+00:00",
-      "timestamp": 1797747720,
-      "summary": "Antetokounmpo finished with 33 points (10-18 FG, 1-4 3Pt, 12-14 FT), 10 rebounds, six assists, three steals and six blocks across 33 minutes in Sunday's 119-107 win over Sacramento. Visit..."
-    },
-    {
-      "title": "Collin Murray-Boyles: Records career high in blocks",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T06:11:00+00:00",
-      "timestamp": 1797747060,
-      "summary": "Murray-Boyles finished with 20 points (7-15 FG, 0-2 3Pt, 6-7 FT), eight rebounds, six assists, three steals and five blocks across 31 minutes in Sunday's 108-106 win over Houston. Visit..."
-    },
-    {
       "title": "Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 15)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-tiers-start-sit-advice-week-15-2026/",
       "source": "FantasyPros",
@@ -141,51 +186,6 @@
       "published": "2026-12-19T13:57:51+00:00",
       "timestamp": 1797688671,
       "summary": "Feel free to use these tiered fantasy football half-point PPR rankings as a tiebreaker for your difficult lineup decisions. Beneath the tiers, I'll offer brief thoughts on a few of the borderline..."
-    },
-    {
-      "title": "The Primer: Week 15 Edition (2026 Fantasy Football)",
-      "url": "https://www.fantasypros.com/2026/12/the-primer-week-15-edition-2026-fantasy-football/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-19T13:57:11+00:00",
-      "timestamp": 1797688631,
-      "summary": "The Primer is presented by Leaguebase. Leaguebase is the private clubhouse for the one league that actually matters: the one with a decade of rivalries and inside jokes behind it. Connect your..."
-    },
-    {
-      "title": "10 Fantasy Football Stats You Need to Know (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/10-fantasy-football-stats-you-need-to-know-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-19T13:56:48+00:00",
-      "timestamp": 1797688608,
-      "summary": "FantasyPros publishes approximately 7.7 million pieces of weekly fantasy football content to help you win your league and eventually take home fantasy gold. It can be difficult to read such a vast..."
-    },
-    {
-      "title": "The 10 Most Intriguing Fantasy Football Players of Week 15 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/the-10-most-intriguing-fantasy-players-of-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-19T13:50:27+00:00",
-      "timestamp": 1797688227,
-      "summary": "No matter how kind we are in our everyday lives, no matter how compassionate we are, the simple fact is that we think of NFL players as commodities. We view players as contributors to our favorite..."
-    },
-    {
-      "title": "5 Fantasy Football Waiver Wire Stashes: Week 15 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-19T12:31:48+00:00",
-      "timestamp": 1797683508,
-      "summary": "Before Sunday's Week 15 games, consider using an open bench spot to get ahead of next week's fantasy football waiver wire rush. Here are five players to stash, all rostered in fewer than 40% of..."
-    },
-    {
-      "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-19T12:31:46+00:00",
-      "timestamp": 1797683506,
-      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
     },
     {
       "title": "Carlos Correa: Fully recovered from surgery",
