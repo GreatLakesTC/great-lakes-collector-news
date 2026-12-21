@@ -1,29 +1,20 @@
 {
-  "updated_at": "2026-12-20T21:33:00.788991+00:00",
-  "count": 20,
+  "updated_at": "2026-12-21T05:32:46.814499+00:00",
+  "count": 21,
   "counts": {
     "Fantasy NFL": 15,
-    "Fantasy NBA": 4,
+    "Fantasy NBA": 5,
     "Fantasy MLB": 1
   },
   "articles": [
     {
-      "title": "Bijan Robinson: Exits game with knee injury",
-      "url": "https://www.rotowire.com//football/player/bijan-robinson-16739",
-      "source": "RotoWire",
+      "title": "Week 16 Early Waiver Wire Pickups (2026 Fantasy Football)",
+      "url": "https://www.fantasypros.com/2026/12/week-16-early-waiver-wire-pickups-2026-fantasy-football/",
+      "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-20T12:57:00+00:00",
-      "timestamp": 1797771420,
-      "summary": "Robinson (knee) is questionable to return to Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Tyler Warren: Back in game after concussion check",
-      "url": "https://www.rotowire.com//football/player/tyler-warren-18534",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T12:50:00+00:00",
-      "timestamp": 1797771000,
-      "summary": "Warren has returned to Sunday's game against the Titans after being checked for a possible concussion, Stephen Holder of ESPN.com reports. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-21T00:45:17+00:00",
+      "timestamp": 1797813917,
+      "summary": "We're back with our second-to-last Early Waivers piece of the year! Whether you're rolling through the playoffs or trying to avoid a last-place punishment, congratulations on making it this far...."
     },
     {
       "title": "Fantasy Football Rankings From the Most Accurate Experts (Week 15)",
@@ -44,15 +35,6 @@
       "summary": "We're here for three straight hours leading up to kickoff with live coverage to get you ready for NFL Sunday and help you dominate your fantasy football league. We'll be here for all your..."
     },
     {
-      "title": "Brandon Ingram: Now probable for Sunday",
-      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T12:27:00+00:00",
-      "timestamp": 1797769620,
-      "summary": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
       "title": "Fantasy Football Week 15 Player Grades & Start/Sit Advice (2026)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-15-player-grades-start-sit-advice-2026/",
       "source": "FantasyPros",
@@ -62,58 +44,94 @@
       "summary": "Welcome to Week 15, friends. As always, we're here to provide you with some fantasy football Quick Grades (or Start/Sit Grades, if you prefer) for the week. We tappedÂ our consensus projections..."
     },
     {
-      "title": "Collin Murray-Boyles: Starting versus Houston",
+      "title": "Jordan Addison: Rounds into form with 91 rec yards, TD",
+      "url": "https://www.rotowire.com//football/player/jordan-addison-16895",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T09:16:00+00:00",
+      "timestamp": 1797758160,
+      "summary": "Addison caught seven of nine targets for 91 yards and a touchdown in Sunday's 27-24 loss to the Lions. He also rushed once for 15 yards. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Kirk Cousins: Litters stat sheet in Week 15 loss",
+      "url": "https://www.rotowire.com//football/player/kirk-cousins-8057",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T09:14:00+00:00",
+      "timestamp": 1797758040,
+      "summary": "Cousins completed 35 of 44 passes for 262 yards, three touchdowns and two interceptions in Sunday's 27-24 loss to the Lions. He also rushed once for three yards. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Amon-Ra St. Brown: Not expected to face long-term absence",
+      "url": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T09:04:00+00:00",
+      "timestamp": 1797757440,
+      "summary": "Head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) does not appear to be dealing with a long-term injury, Eric Woodyard of ESPN.com reports. Visit..."
+    },
+    {
+      "title": "Jared Goff: No TDs in Week 15 win",
+      "url": "https://www.rotowire.com//football/player/jared-goff-10729",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T08:45:00+00:00",
+      "timestamp": 1797756300,
+      "summary": "Goff completed 19 of 26 passes for 167 yards, no touchdowns and no interceptions in Sunday's 27-24 win over the Vikings. He also rushed once for minus-1 yard. Visit RotoWire.com for more analysis..."
+    },
+    {
+      "title": "Jameson Williams: Six catches as St. Brown exits early",
+      "url": "https://www.rotowire.com//football/player/jameson-williams-15849",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-20T08:44:00+00:00",
+      "timestamp": 1797756240,
+      "summary": "Williams caught six of eight targets for 78 yards in Sunday's 27-24 win over the Vikings. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Shai Gilgeous-Alexander: Scores 34 in win",
+      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-20T08:06:00+00:00",
+      "timestamp": 1797753960,
+      "summary": "Gilgeous-Alexander recorded 34 points (12-25 FG, 0-2 3Pt, 10-10 FT), six rebounds, six assists, two steals and one block in 37 minutes during Sunday's 120-110 win over the Hawks. Visit..."
+    },
+    {
+      "title": "Jayson Tatum: Continues hot streak",
+      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-20T08:02:00+00:00",
+      "timestamp": 1797753720,
+      "summary": "Tatum recorded 35 points (11-26 FG, 4-10 3Pt, 9-11 FT), nine rebounds, four assists, one steal and a block in 35 minutes during Sunday's 118-115 win over the Pistons. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Darius Acuff: Another double-double",
+      "url": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-20T07:57:00+00:00",
+      "timestamp": 1797753420,
+      "summary": "Acuff recorded 25 points (10-22 FG, 2-7 3Pt, 3-4 FT), 13 assists, three rebounds and one steal in 33 minutes during Sunday's 119-107 loss to the Heat. Visit RotoWire.com for more analysis on this..."
+    },
+    {
+      "title": "Giannis Antetokounmpo: Blocks six shots Sunday",
+      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-20T06:22:00+00:00",
+      "timestamp": 1797747720,
+      "summary": "Antetokounmpo finished with 33 points (10-18 FG, 1-4 3Pt, 12-14 FT), 10 rebounds, six assists, three steals and six blocks across 33 minutes in Sunday's 119-107 win over Sacramento. Visit..."
+    },
+    {
+      "title": "Collin Murray-Boyles: Records career high in blocks",
       "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-20T12:08:00+00:00",
-      "timestamp": 1797768480,
-      "summary": "Murray-Boyles is listed in the starting lineup for Sunday's game against the Rockets, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Anthony Davis: Gets green light Sunday",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T11:14:00+00:00",
-      "timestamp": 1797765240,
-      "summary": "Davis (back) is available for Sunday's game against the Nets. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Christian Watson: Scores 11th TD in Week 15 win",
-      "url": "https://www.rotowire.com//football/player/christian-watson-15946",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T01:29:00+00:00",
-      "timestamp": 1797730140,
-      "summary": "Watson caught six of 11 targets for 56 yards and a touchdown in Sunday's 28-7 win over the Dolphins. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Justice Hill: Under evaluation for concussion",
-      "url": "https://www.rotowire.com//football/player/justice-hill-13427",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T01:15:00+00:00",
-      "timestamp": 1797729300,
-      "summary": "Hill is being evaluated for a possible concussion during Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Day'Ron Sharpe: Returns Sunday",
-      "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-20T01:07:00+00:00",
-      "timestamp": 1797728820,
-      "summary": "Sharpe (undisclosed) returned to Sunday's game against the Wizards with 4:00 minutes remaining in the second quarter, per the broadcast. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Chase Brown: Hurts ankle Sunday",
-      "url": "https://www.rotowire.com//football/player/chase-brown-16934",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T01:05:00+00:00",
-      "timestamp": 1797728700,
-      "summary": "Brown is questionable to return to Sunday's game against the Panthers after sustaining a left ankle injury. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-20T06:11:00+00:00",
+      "timestamp": 1797747060,
+      "summary": "Murray-Boyles finished with 20 points (7-15 FG, 0-2 3Pt, 6-7 FT), eight rebounds, six assists, three steals and five blocks across 31 minutes in Sunday's 108-106 win over Houston. Visit..."
     },
     {
       "title": "Fantasy Football Rankings, Tiers & Start/Sit Advice (Week 15)",
@@ -168,15 +186,6 @@
       "published": "2026-12-19T12:31:46+00:00",
       "timestamp": 1797683506,
       "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
-    },
-    {
-      "title": "Fantasy Football Start/Sit: Saquon Barkley, Khalil Shakir, Dalton Kincaid",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-saquon-barkley-khalil-shakir-dalton-kincaid-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-19T12:31:41+00:00",
-      "timestamp": 1797683501,
-      "summary": "Saquon Barkley draws a tough Seattle run defense on Saturday. In the night game, Khalil Shakir has flex appeal against Chicago, while Dalton Kincaid faces a tougher matchup at tight end. Compare..."
     },
     {
       "title": "Carlos Correa: Fully recovered from surgery",
