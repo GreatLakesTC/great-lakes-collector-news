@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-21T05:43:08.800347+00:00",
+  "updated_at": "2026-12-21T15:27:23.009923+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Baseball Hall of Fame: The holdover starting pitchers, from Félix Hernández to Mark Buehrle",
+      "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-starting-pitchers-felix-hernandez-mark-buehrle-cole-hamels-andy-pettitte/",
+      "source": "CBS MLB",
+      "published": "Mon, 21 Dec 2026 14:00:38 +0000",
+      "timestamp": 1797861638.0
+    },
+    {
+      "title": "Chiefs-Patriots: Can Mahomes, Walker III bounce back against frisky, injured Patriots team?",
+      "url": "https://www.cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds/",
+      "source": "CBS NFL",
+      "published": "Mon, 21 Dec 2026 13:11:52 +0000",
+      "timestamp": 1797858712.0
+    },
     {
       "title": "Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings",
       "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
@@ -38,7 +52,7 @@
       "timestamp": 1797795795.0
     },
     {
-      "title": "The Top 10 records that define baseball",
+      "title": "250 for 250: Top 10 records that define baseball",
       "url": "https://www.mlb.com/news/top-records-that-define-baseball",
       "source": "MLB",
       "published": "Sun, 20 Dec 2026 04:15:00 GMT",
@@ -197,20 +211,6 @@
       "source": "CBS NBA",
       "published": "Wed, 16 Dec 2026 14:40:39 +0000",
       "timestamp": 1797432039.0
-    },
-    {
-      "title": "NBA Power Rankings: 76ers crashing back to net-rating reality; Heat take over top spot",
-      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-crashing-reality/",
-      "source": "CBS NBA",
-      "published": "Wed, 16 Dec 2026 14:30:26 +0000",
-      "timestamp": 1797431426.0
-    },
-    {
-      "title": "Why I Walked Away From $20,000 in Sports Cards",
-      "url": "https://insider.cards/story/why-i-walked-away-from-usd-20-000-in-sports-cards-1e27d8/",
-      "source": "Hobby",
-      "published": "Tue, 15 Dec 2026 22:30:01 +0000",
-      "timestamp": 1797373801.0
     }
   ]
 }
