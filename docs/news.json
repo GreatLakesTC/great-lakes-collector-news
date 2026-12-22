@@ -1,13 +1,111 @@
 {
-  "updated_at": "2026-12-22T14:04:44.455435+00:00",
+  "updated_at": "2026-12-22T23:09:45.333877+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
+      "source": "CBS NBA",
+      "published": "Tue, 22 Dec 2026 18:14:38 +0000",
+      "timestamp": 1797963278.0
+    },
+    {
+      "title": "PSA service raises questions after LeBron James rookie card grade changed following sale",
+      "url": "https://insider.cards/story/psa-service-raises-questions-after-lebron-james-rookie-card-grade-d03d01/",
+      "source": "Hobby",
+      "published": "Tue, 22 Dec 2026 16:48:44 +0000",
+      "timestamp": 1797958124.0
+    },
+    {
+      "title": "Topps Makes Major AJ Dybantsa Announcement Ahead of Chrome Release",
+      "url": "https://insider.cards/story/topps-makes-major-aj-dybantsa-announcement-ahead-of-chrome-release-9896fe/",
+      "source": "Hobby",
+      "published": "Tue, 22 Dec 2026 16:25:06 +0000",
+      "timestamp": 1797956706.0
+    },
+    {
+      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
+      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
+      "source": "CBS NBA",
+      "published": "Tue, 22 Dec 2026 15:45:27 +0000",
+      "timestamp": 1797954327.0
+    },
+    {
+      "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
+      "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
+      "source": "CBS NBA",
+      "published": "Tue, 22 Dec 2026 15:33:51 +0000",
+      "timestamp": 1797953631.0
+    },
+    {
+      "title": "2026 Topps Heritage Football Review: Checklist & Odds",
+      "url": "https://insider.cards/story/2026-topps-heritage-football-review-checklist-and-odds-7e51f4/",
+      "source": "Hobby",
+      "published": "Tue, 22 Dec 2026 15:20:07 +0000",
+      "timestamp": 1797952807.0
+    },
     {
       "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
       "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
       "source": "CBS NFL",
-      "published": "Tue, 22 Dec 2026 09:00:20 +0000",
-      "timestamp": 1797930020.0
+      "published": "Tue, 22 Dec 2026 15:13:06 +0000",
+      "timestamp": 1797952386.0
+    },
+    {
+      "title": "Pujols & Molina Lead Latin Hall Class, Topps Cuts Cards, Shoki Oda Stays Home | Back to the Bullpen",
+      "url": "https://insider.cards/story/pujols-and-molina-lead-latin-hall-class-topps-cuts-cards-shoki-oda-a16ec6/",
+      "source": "Hobby",
+      "published": "Tue, 22 Dec 2026 15:11:00 +0000",
+      "timestamp": 1797952260.0
+    },
+    {
+      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+      "source": "CBS NFL",
+      "published": "Tue, 22 Dec 2026 15:00:06 +0000",
+      "timestamp": 1797951606.0
+    },
+    {
+      "title": "2026 Panini Prizm WNBA: Fudd, Miles and Release Details",
+      "url": "https://insider.cards/story/2026-panini-prizm-wnba-fudd-miles-and-release-details-452596/",
+      "source": "Hobby",
+      "published": "Tue, 22 Dec 2026 14:57:13 +0000",
+      "timestamp": 1797951433.0
+    },
+    {
+      "title": "Topps Premier League Official Sticker Collection 2026/27 Product History",
+      "url": "https://insider.cards/story/topps-premier-league-official-sticker-collection-2026-27-product-history-5c59f5/",
+      "source": "Hobby",
+      "published": "Tue, 22 Dec 2026 14:49:34 +0000",
+      "timestamp": 1797950974.0
+    },
+    {
+      "title": "Topps Premier League Official Sticker Collection 2026/27 Vintage Vault | Behind the Design",
+      "url": "https://insider.cards/story/topps-premier-league-official-sticker-collection-2026-27-vintage-vault-1bc063/",
+      "source": "Hobby",
+      "published": "Tue, 22 Dec 2026 14:49:34 +0000",
+      "timestamp": 1797950974.0
+    },
+    {
+      "title": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
+      "url": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+      "source": "CBS NFL",
+      "published": "Tue, 22 Dec 2026 14:42:16 +0000",
+      "timestamp": 1797950536.0
+    },
+    {
+      "title": "Ranking the most successful MLB free-agent contracts of the century: Adrián Beltré, Jon Lester, a clear No. 1",
+      "url": "https://www.cbssports.com/mlb/news/most-successful-mlb-free-agent-contracts-of-the-century/",
+      "source": "CBS MLB",
+      "published": "Tue, 22 Dec 2026 14:00:54 +0000",
+      "timestamp": 1797948054.0
+    },
+    {
+      "title": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start",
+      "url": "https://www.cbssports.com/nfl/news/steelers-starting-qb-will-howard-what-to-know-first-nfl-start/",
+      "source": "CBS NFL",
+      "published": "Tue, 22 Dec 2026 13:54:13 +0000",
+      "timestamp": 1797947653.0
     },
     {
       "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
@@ -17,11 +115,18 @@
       "timestamp": 1797915587.0
     },
     {
-      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
-      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-      "source": "CBS NFL",
-      "published": "Mon, 21 Dec 2026 23:21:23 +0000",
-      "timestamp": 1797895283.0
+      "title": "The 3 Must-See Refractors from 1998 Topps Finest Basketball",
+      "url": "https://insider.cards/story/the-3-must-see-refractors-from-1998-topps-finest-basketball-f9c01e/",
+      "source": "Hobby",
+      "published": "Tue, 22 Dec 2026 01:50:00 +0000",
+      "timestamp": 1797904200.0
+    },
+    {
+      "title": "The Story of 2026 Topps Stadium Club Football",
+      "url": "https://insider.cards/story/2026-topps-stadium-club-baseball-preview-and-review-is-it-worth-buying-351089/",
+      "source": "Hobby",
+      "published": "Mon, 21 Dec 2026 23:24:55 +0000",
+      "timestamp": 1797895495.0
     },
     {
       "title": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
@@ -31,6 +136,13 @@
       "timestamp": 1797887355.0
     },
     {
+      "title": "2026 Topps Black and White Baseball: Stunning Photography and Big Chase Cards",
+      "url": "https://insider.cards/story/2026-topps-black-and-white-baseball-stunning-photography-and-big-chase-cb5ce5/",
+      "source": "Hobby",
+      "published": "Mon, 21 Dec 2026 18:41:00 +0000",
+      "timestamp": 1797878460.0
+    },
+    {
       "title": "Davante Adams injury update: Rams open up WR's practice window, have anticipated return date amid playoff push",
       "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window/",
       "source": "CBS NFL",
@@ -38,11 +150,25 @@
       "timestamp": 1797874964.0
     },
     {
+      "title": "Victor Wembanyama rookie card sells for $317,200 at auction",
+      "url": "https://insider.cards/story/victor-wembanyama-rookie-card-sells-for-usd-317-200-at-auction-5c7f82/",
+      "source": "Hobby",
+      "published": "Mon, 21 Dec 2026 17:11:03 +0000",
+      "timestamp": 1797873063.0
+    },
+    {
       "title": "Lions' Jack Campbell out of hospital, continues to progress in recovery from neck injury",
       "url": "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/",
       "source": "CBS NFL",
       "published": "Mon, 21 Dec 2026 16:11:50 +0000",
       "timestamp": 1797869510.0
+    },
+    {
+      "title": "2026-27 Topps Chrome Basketball Archives",
+      "url": "https://insider.cards/story/2026-27-topps-chrome-basketball-archives-c05035/",
+      "source": "Hobby",
+      "published": "Mon, 21 Dec 2026 16:09:00 +0000",
+      "timestamp": 1797869340.0
     },
     {
       "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
@@ -57,13 +183,6 @@
       "source": "CBS NFL",
       "published": "Mon, 21 Dec 2026 15:49:02 +0000",
       "timestamp": 1797868142.0
-    },
-    {
-      "title": "Titans' Carnell Tate considered week-to-week after injury vs. Indianapolis, per report",
-      "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
-      "source": "CBS NFL",
-      "published": "Mon, 21 Dec 2026 15:38:46 +0000",
-      "timestamp": 1797867526.0
     },
     {
       "title": "Baseball Hall of Fame: The holdover starting pitchers, from Félix Hernández to Mark Buehrle",
@@ -92,125 +211,6 @@
       "source": "MLB",
       "published": "Sun, 20 Dec 2026 03:56:41 GMT",
       "timestamp": 1797739001.0
-    },
-    {
-      "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
-      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
-      "source": "CBS NBA",
-      "published": "Sat, 19 Dec 2026 21:25:17 +0000",
-      "timestamp": 1797715517.0
-    },
-    {
-      "title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
-      "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
-      "source": "CBS NBA",
-      "published": "Sat, 19 Dec 2026 20:27:08 +0000",
-      "timestamp": 1797712028.0
-    },
-    {
-      "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
-      "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
-      "source": "CBS NBA",
-      "published": "Sat, 19 Dec 2026 19:10:09 +0000",
-      "timestamp": 1797707409.0
-    },
-    {
-      "title": "Japanese pitching sensation Shoki Oda signs with NPB's Yomiuri Giants despite strong interest from MLB teams",
-      "url": "https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/",
-      "source": "CBS MLB",
-      "published": "Sat, 19 Dec 2026 16:38:11 +0000",
-      "timestamp": 1797698291.0
-    },
-    {
-      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
-      "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
-      "source": "CBS NBA",
-      "published": "Fri, 18 Dec 2026 21:13:00 +0000",
-      "timestamp": 1797628380.0
-    },
-    {
-      "title": "Inbox: How valuable is Bucs top prospect Hernandez?",
-      "url": "https://www.mlb.com/news/pipeline-inbox-pirates-seth-hernandez-twins-breakouts-and-more",
-      "source": "MLB",
-      "published": "Fri, 18 Dec 2026 19:19:00 GMT",
-      "timestamp": 1797621540.0
-    },
-    {
-      "title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
-      "url": "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/",
-      "source": "CBS NBA",
-      "published": "Fri, 18 Dec 2026 16:05:33 +0000",
-      "timestamp": 1797609933.0
-    },
-    {
-      "title": "What's next for Nuggets, Clippers after Aaron Gordon trade? Why several more deals could be on the horizon",
-      "url": "https://www.cbssports.com/nba/news/nuggets-clippers-aaron-gordon-trade-whats-next/",
-      "source": "CBS NBA",
-      "published": "Fri, 18 Dec 2026 15:28:59 +0000",
-      "timestamp": 1797607739.0
-    },
-    {
-      "title": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
-      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/",
-      "source": "CBS NBA",
-      "published": "Fri, 18 Dec 2026 13:46:43 +0000",
-      "timestamp": 1797601603.0
-    },
-    {
-      "title": "Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear",
-      "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/",
-      "source": "CBS NBA",
-      "published": "Thu, 17 Dec 2026 21:18:34 +0000",
-      "timestamp": 1797542314.0
-    },
-    {
-      "title": "Luka Dončić's 'absurd' first quarter breaks Kobe Bryant's Lakers record, makes point guard history",
-      "url": "https://www.cbssports.com/nba/news/luka-doncic-first-quarter-lakers-record-kobe-bryant-timberwolves/",
-      "source": "CBS NBA",
-      "published": "Thu, 17 Dec 2026 18:34:23 +0000",
-      "timestamp": 1797532463.0
-    },
-    {
-      "title": "NBA rumors: Latest on Anthony Davis trade speculation, plus what could be next for Aaron Gordon",
-      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-anthony-davis-wizards-sixers-celtics-aaron-gordon-clippers-kawhi-leonard/",
-      "source": "CBS NBA",
-      "published": "Thu, 17 Dec 2026 15:59:41 +0000",
-      "timestamp": 1797523181.0
-    },
-    {
-      "title": "Brad Stevens signs contract extension to remain Boston Celtics president of basketball operations",
-      "url": "https://www.cbssports.com/nba/news/brad-stevens-signs-contract-extension-celtics-president-basketball-operations/",
-      "source": "CBS NBA",
-      "published": "Thu, 17 Dec 2026 15:33:21 +0000",
-      "timestamp": 1797521601.0
-    },
-    {
-      "title": "Paul Skenes walks back comments about free agency, says long-term Pirates extension is not 'off the table'",
-      "url": "https://www.cbssports.com/mlb/news/paul-skenes-free-agency-pirates-extension-off-the-table/",
-      "source": "CBS MLB",
-      "published": "Thu, 17 Dec 2026 15:29:46 +0000",
-      "timestamp": 1797521386.0
-    },
-    {
-      "title": "Ranking the best MLB trade deadline moves of the century: Yoenis Cespedes, CC Sabathia and an August surprise",
-      "url": "https://www.cbssports.com/mlb/news/best-mlb-trade-deadline-moves-of-the-century/",
-      "source": "CBS MLB",
-      "published": "Thu, 17 Dec 2026 14:04:34 +0000",
-      "timestamp": 1797516274.0
-    },
-    {
-      "title": "Ranking the worst MLB trade deadline moves of the century: Javier Báez, Chris Archer, James Shields and more",
-      "url": "https://www.cbssports.com/mlb/news/worst-mlb-trade-deadline-moves-of-the-century/",
-      "source": "CBS MLB",
-      "published": "Thu, 17 Dec 2026 14:00:41 +0000",
-      "timestamp": 1797516041.0
-    },
-    {
-      "title": "NBA rumors: Nikola Jokić was frustrated by Nuggets' slow start before Aaron Gordon trade",
-      "url": "https://www.cbssports.com/nba/news/nba-rumors-nikola-jokic-nuggets-free-agency-slow-start/",
-      "source": "CBS NBA",
-      "published": "Thu, 17 Dec 2026 13:51:00 +0000",
-      "timestamp": 1797515460.0
     }
   ]
 }
