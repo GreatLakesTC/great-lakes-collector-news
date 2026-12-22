@@ -1,191 +1,200 @@
 {
-  "updated_at": "2026-12-22T06:40:20.975114+00:00",
-  "count": 20,
+  "updated_at": "2026-12-22T19:16:29.390266+00:00",
+  "count": 21,
   "counts": {
     "Fantasy NFL": 15,
     "Fantasy NBA": 5,
-    "Fantasy MLB": 0
+    "Fantasy MLB": 1
   },
   "articles": [
     {
-      "title": "Fantasy Football Running Back Handcuff Rankings: Week 16 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-running-back-handcuff-rankings-week-16-2026/",
+      "title": "Week 16 Waiver Wire Streamers and Playoff Advice (2026)",
+      "url": "https://www.fantasypros.com/2026/12/week-16-waiver-wire-streamers-and-playoff-advice-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-21T21:16:51+00:00",
-      "timestamp": 1797887811,
-      "summary": "Welcome to fantasy semifinals week, which also happens to be the merriest week of the year. This week, we have NFL football on five straight days as the league continues to take over most major..."
+      "published": "2026-12-22T17:44:13+00:00",
+      "timestamp": 1797961453,
+      "summary": "The top Week 16 fantasy football streamer is Justin Herbert, who earned two of six expert votes as the favorite option under 40% rostered ahead of his matchup with the Dolphins. Harrison Wallace..."
+    },
+    {
+      "title": "Fantasy Football Players to Add, Drop and Hold (Week 16)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-players-to-add-drop-and-hold-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T17:33:57+00:00",
+      "timestamp": 1797960837,
+      "summary": "Congrats to everyone who made it to the fantasy football semifinals. Two more wins and you'll be etched into your league's history as a champion. Below, I'll break down the key roster decisions..."
+    },
+    {
+      "title": "Fantasy Football TE Streamers & Waiver Wire Targets (Week 16)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-te-streamers-waiver-wire-targets-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T17:31:14+00:00",
+      "timestamp": 1797960674,
+      "summary": "The fantasy football semifinals are here, and injuries to established pass catchers continue to create opportunities for tight ends who were barely rostered a few weeks ago. With at most two games..."
+    },
+    {
+      "title": "Beyond the Waiver Wire: Fantasy Football Moves to Make (Week 16)",
+      "url": "https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-16-2/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T17:28:07+00:00",
+      "timestamp": 1797960487,
+      "summary": "The Fantasy Football Playoff Ride continues. Let my \"Beyond the Waiver Wire\" series be your compass to Week 16 fantasy football success. Advanced metrics/data are provided by the NFL's Next Gen..."
+    },
+    {
+      "title": "Fantasy Football IDP Waiver Wire Pickups: Week 16 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-idp-waiver-wire-pickups-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T14:27:49+00:00",
+      "timestamp": 1797949669,
+      "summary": "Week 15 is now in the books. There are numerous fantasy football storylines to track, but perhaps the most significant is the overlooked IDP players who showed out in Week 15. There were a lot of..."
     },
     {
       "title": "Fantasy Football Waiver Wire Advice: Players to Add, Stash & Drop (Week 16)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-16-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-21T18:10:45+00:00",
-      "timestamp": 1797876645,
+      "published": "2026-12-22T12:12:45+00:00",
+      "timestamp": 1797941565,
       "summary": "The finish line is in sight, friends. Those of you who have reached the fantasy football semifinals are two wins away from trophies, title belts, prize money and eternal fulfillment. The residue..."
     },
     {
-      "title": "Fantasy Football Panic Meter: Week 16 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-panic-meter-week-16-2026/",
+      "title": "Fantasy Football QB Streamers & Waiver Wire Targets (Week 16)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-qb-streamers-waiver-wire-targets-week-16-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-21T17:57:55+00:00",
-      "timestamp": 1797875875,
-      "summary": "We've reached the fantasy semifinals, where every lineup decision feels like a life-or-death situation and one bad call can erase an entire season's worth of work. At this point, panic doesn't..."
+      "published": "2026-12-22T12:11:09+00:00",
+      "timestamp": 1797941469,
+      "summary": "Week 15 of the 2026 NFL season is in the books. Hopefully, your fantasy team earned a victory. However, the only easy win came last week. So, let's look at the top streaming quarterback options..."
     },
     {
-      "title": "Top 5 Fantasy Football Takeaways: Surprises & Disappointments",
-      "url": "https://www.fantasypros.com/2026/12/top-5-fantasy-football-takeaways-surprises-disappointments-week-15-2026/",
+      "title": "Fantasy Football Rankings: Week 16 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-week-16-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-21T12:07:42+00:00",
-      "timestamp": 1797854862,
-      "summary": "Only Monday Night Football remains in the opening week of the fantasy football playoffs in most leagues. Among the pleasant surprises in Week 15 were a high-octane offense delighting its home..."
+      "published": "2026-12-22T12:11:07+00:00",
+      "timestamp": 1797941467,
+      "summary": "Here are our analysts' fantasy football rankings for Week 16. You can find our expert consensus fantasy football rankings for the week here. You can also sync your fantasy football league for free..."
     },
     {
-      "title": "Week 16 Fantasy Football Waiver Wire Rankings & Top Pickups (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-rankings-pickups-week-16-2026/",
+      "title": "Top 5 Fantasy Football Waiver Wire Priority Pickups: Week 16 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/top-5-fantasy-football-waiver-wire-priority-pickups-week-16-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
-      "published": "2026-12-21T10:07:49+00:00",
-      "timestamp": 1797847669,
-      "summary": "Injuries opened up several backfields ahead of the Week 16 fantasy football semifinals. Sean Tucker leads this week's waiver wire rankings after scoring twice in Week 15, and Emanuel Wilson could..."
+      "published": "2026-12-22T12:11:05+00:00",
+      "timestamp": 1797941465,
+      "summary": "Injuries have opened up several backfields ahead of the fantasy semifinals. Sean Tucker leads our Week 16 fantasy football waiver wire rankings after rushing for 93 yards and two touchdowns, while..."
     },
     {
-      "title": "Luka Doncic: Nets 39 points with five treys",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "title": "Zach Charbonnet Injury: Fantasy Football Waiver Wire Pickups (Week 16)",
+      "url": "https://www.fantasypros.com/2026/12/zach-charbonnet-injury-fantasy-football-waiver-wire-pickups-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T12:11:02+00:00",
+      "timestamp": 1797941462,
+      "summary": "Zach Charbonnet sustained a concussion against the Philadelphia Eagles in Week 15, putting his availability for Friday's game against the Los Angeles Rams in doubt. Emanuel Wilson is the top..."
+    },
+    {
+      "title": "Joe Burrow: Set for limited practices in Week 16",
+      "url": "https://www.rotowire.com//football/player/joe-burrow-14442",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T11:06:00+00:00",
+      "timestamp": 1797937560,
+      "summary": "Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of The Cincinnati Enquirer reports...."
+    },
+    {
+      "title": "Chase Brown: Not being ruled out for Saturday",
+      "url": "https://www.rotowire.com//football/player/chase-brown-16934",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T10:04:00+00:00",
+      "timestamp": 1797933840,
+      "summary": "Bengals head coach Zac Taylor said Tuesday that Brown (ankle) has a shot to play Saturday against the Colts, Kelsey Conway of The Cincinnati Enquirer reports. Visit RotoWire.com for more analysis..."
+    },
+    {
+      "title": "Jabari Smith: Ruled out for Wednesday",
+      "url": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-21T09:42:00+00:00",
-      "timestamp": 1797846120,
-      "summary": "Doncic finished with 39 points (14-31 FG, 5-17 3Pt, 6-8 FT), six rebounds, seven assists and one block over 36 minutes in Monday's 109-108 win over the Pacers. Visit RotoWire.com for more analysis..."
+      "published": "2026-12-22T09:28:00+00:00",
+      "timestamp": 1797931680,
+      "summary": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "3 Fantasy Football Waiver Wire Pickups to Avoid Week 16 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/3-fantasy-football-waiver-wire-pickups-to-avoid-week-16-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-21T09:41:36+00:00",
-      "timestamp": 1797846096,
-      "summary": "Tank Dell, Marvin Harrison Jr., and Mike Washington Jr. are three fantasy football waiver wire pickups to avoid in Week 16. All three had productive games on Sunday, but none showed the kind of..."
-    },
-    {
-      "title": "Tommy DeVito: Leads momentous comeback win",
-      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-21T09:31:00+00:00",
-      "timestamp": 1797845460,
-      "summary": "DeVito completed 23 of 36 passes for 255 yards with two touchdowns and no interceptions while rushing twice for two yards in the Patriots' 23-20 win over the Chiefs on Monday night. He also lost a..."
-    },
-    {
-      "title": "Rashee Rice: Minimal yardage on two catches",
-      "url": "https://www.rotowire.com//football/player/rashee-rice-16963",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-21T09:22:00+00:00",
-      "timestamp": 1797844920,
-      "summary": "Rice secured two of four targets for seven yards in the Chiefs' 23-20 loss to the Patriots on Monday night. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Patrick Mahomes: Stymied by Patriots in loss",
-      "url": "https://www.rotowire.com//football/player/patrick-mahomes-11839",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-21T09:16:00+00:00",
-      "timestamp": 1797844560,
-      "summary": "Mahomes completed 13 of 27 passes for 109 yards with no touchdowns or interceptions and rushed three times for 21 yards in the Chiefs' 23-20 loss to the Patriots on Monday night. Visit..."
-    },
-    {
-      "title": "Josh Downs: Mostly quiet in Week 15",
-      "url": "https://www.rotowire.com//football/player/josh-downs-16689",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-21T09:11:00+00:00",
-      "timestamp": 1797844260,
-      "summary": "Downs caught one of two targets for six yards during Monday's 23-20 loss to the Patriots. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Travis Kelce: Paces pass catchers in loss",
-      "url": "https://www.rotowire.com//football/player/travis-kelce-8783",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-21T09:04:00+00:00",
-      "timestamp": 1797843840,
-      "summary": "Kelce secured five of eight targets for 62 yards in the Chiefs' 23-20 loss to the Patriots on Monday night. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Dylan Harper: Scores 30 points with seven dimes",
-      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
+      "title": "VJ Edgecombe: Contributes across multiple categories",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-21T08:38:00+00:00",
-      "timestamp": 1797842280,
-      "summary": "Harper had 30 points (11-21 FG, 2-4 3Pt, 6-6 FT), five rebounds, seven assists and one steal over 32 minutes during Monday's 118-103 victory over Milwaukee. Visit RotoWire.com for more analysis on..."
+      "published": "2026-12-22T09:03:00+00:00",
+      "timestamp": 1797930180,
+      "summary": "Edgecombe finished with nine points (4-8 FG, 0-2 3Pt, 1-2 FT), seven rebounds, five assists and two steals over 37 minutes during Monday's 107-96 loss to the Hornets. Visit RotoWire.com for more..."
     },
     {
-      "title": "Ryan Rollins: Scores 20 points with six assists",
-      "url": "https://www.rotowire.com//basketball/player/ryan-rollins-5668",
+      "title": "Coby White: Fuels victory with fourth-quarter surge",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-21T08:34:00+00:00",
-      "timestamp": 1797842040,
-      "summary": "Rollins notched 20 points (8-17 FG, 2-7 3Pt, 2-2 FT), three rebounds, six assists and three steals over 33 minutes during Monday's 118-103 loss to the Spurs. Visit RotoWire.com for more analysis..."
+      "published": "2026-12-22T08:57:00+00:00",
+      "timestamp": 1797929820,
+      "summary": "White ended with 18 points (7-12 FG, 2-6 3Pt, 2-2 FT) and four assists in 25 minutes during Monday's 107-96 win over the 76ers. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "LaMelo Ball: Nets 39 points with six treys",
-      "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
+      "title": "Drake Maye: Will remain out in Week 16",
+      "url": "https://www.rotowire.com//football/player/drake-maye-17673",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T08:53:00+00:00",
+      "timestamp": 1797929580,
+      "summary": "Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports...."
+    },
+    {
+      "title": "Brandon Miller: Adds 14 points in win",
+      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-21T08:28:00+00:00",
-      "timestamp": 1797841680,
-      "summary": "Ball posted 39 points (16-29 FG, 6-10 3Pt, 1-2 FT), four rebounds, seven assists, one block and one steal over 35 minutes during Monday's 119-113 loss to the Suns. Visit RotoWire.com for more..."
+      "published": "2026-12-22T08:46:00+00:00",
+      "timestamp": 1797929160,
+      "summary": "Miller supplied 14 points (6-12 FG, 2-7 3Pt, 0-1 FT), five rebounds and three assists over 31 minutes during Monday's 107-96 victory over the 76ers. Visit RotoWire.com for more analysis on this..."
     },
     {
-      "title": "Devin Booker: Erupts for 40 points in win",
-      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
+      "title": "Andy Dalton: Benched in favor of Daniel Jones",
+      "url": "https://www.rotowire.com//football/player/andy-dalton-7355",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-22T08:44:00+00:00",
+      "timestamp": 1797929040,
+      "summary": "Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16,..."
+    },
+    {
+      "title": "LeBron James: Sniffs double-double in defeat",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-21T08:22:00+00:00",
-      "timestamp": 1797841320,
-      "summary": "Booker closed with 40 points (10-29 FG, 3-10 3Pt, 17-18 FT), four rebounds, seven assists and one steal across 37 minutes during Monday's 119-113 victory over Minnesota. Visit RotoWire.com for..."
+      "published": "2026-12-22T08:38:00+00:00",
+      "timestamp": 1797928680,
+      "summary": "James amassed 21 points (8-16 FG, 5-10 3Pt), nine assists, five rebounds and one steal over 34 minutes during Monday's 107-96 loss to the Hornets. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Week 16 Early Waiver Wire Pickups (2026 Fantasy Football)",
-      "url": "https://www.fantasypros.com/2026/12/week-16-early-waiver-wire-pickups-2026-fantasy-football/",
-      "source": "FantasyPros",
+      "title": "Daniel Jones: Taking over as Atlanta's starter",
+      "url": "https://www.rotowire.com//football/player/daniel-jones-13491",
+      "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-21T00:45:17+00:00",
-      "timestamp": 1797813917,
-      "summary": "We're back with our second-to-last Early Waivers piece of the year! Whether you're rolling through the playoffs or trying to avoid a last-place punishment, congratulations on making it this far...."
+      "published": "2026-12-22T08:31:00+00:00",
+      "timestamp": 1797928260,
+      "summary": "The Falcons are planning to promote Jones from the practice squad to start Sunday's game against the Buccaneers, according to NFL reporter Jordan Schultz. Visit RotoWire.com for more analysis on..."
     },
     {
-      "title": "Fantasy Football Rankings From the Most Accurate Experts (Week 15)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-from-the-most-accurate-experts-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T12:36:15+00:00",
-      "timestamp": 1797770175,
-      "summary": "Setting your Week 15 fantasy football playoff lineup? Use the latest half-PPR Expert Consensus Rankings below to compare quarterbacks, running backs, wide receivers, tight ends, and flex options...."
-    },
-    {
-      "title": "Fantasy Football: Last-Minute Advice for Week 15 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-last-minute-advice-for-week-15-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T12:35:10+00:00",
-      "timestamp": 1797770110,
-      "summary": "We're here for three straight hours leading up to kickoff with live coverage to get you ready for NFL Sunday and help you dominate your fantasy football league. We'll be here for all your..."
-    },
-    {
-      "title": "Fantasy Football Week 15 Player Grades & Start/Sit Advice (2026)",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-15-player-grades-start-sit-advice-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-20T12:24:49+00:00",
-      "timestamp": 1797769489,
-      "summary": "Welcome to Week 15, friends. As always, we're here to provide you with some fantasy football Quick Grades (or Start/Sit Grades, if you prefer) for the week. We tappedÂ our consensus projections..."
+      "title": "Vladimir Guerrero: Playing in Dominican Winter League",
+      "url": "https://www.rotowire.com//baseball/player/vladimir-guerrero-13962",
+      "source": "RotoWire",
+      "sport": "Fantasy MLB",
+      "published": "2026-12-22T08:04:00+00:00",
+      "timestamp": 1797926640,
+      "summary": "Guerrero (eye) went 0-for-1 with two walks and a run scored in his debut for Tigres del Licey in the Dominican Winter League on Monday. Visit RotoWire.com for more analysis on this update."
     }
   ]
 }
