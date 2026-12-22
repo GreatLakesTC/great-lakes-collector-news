@@ -1,7 +1,56 @@
 {
-  "updated_at": "2026-12-21T15:27:23.009923+00:00",
+  "updated_at": "2026-12-22T00:38:31.238142+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
+      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
+      "source": "CBS NFL",
+      "published": "Mon, 21 Dec 2026 23:21:23 +0000",
+      "timestamp": 1797895283.0
+    },
+    {
+      "title": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
+      "url": "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/",
+      "source": "CBS NFL",
+      "published": "Mon, 21 Dec 2026 21:09:15 +0000",
+      "timestamp": 1797887355.0
+    },
+    {
+      "title": "Davante Adams injury update: Rams open up WR's practice window, have anticipated return date amid playoff push",
+      "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-rams-open-up-practice-window/",
+      "source": "CBS NFL",
+      "published": "Mon, 21 Dec 2026 17:42:44 +0000",
+      "timestamp": 1797874964.0
+    },
+    {
+      "title": "Lions' Jack Campbell out of hospital, continues to progress in recovery from neck injury",
+      "url": "https://www.cbssports.com/nfl/news/lions-jack-campbell-update-neck-injury-recovery/",
+      "source": "CBS NFL",
+      "published": "Mon, 21 Dec 2026 16:11:50 +0000",
+      "timestamp": 1797869510.0
+    },
+    {
+      "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
+      "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/",
+      "source": "CBS NBA",
+      "published": "Mon, 21 Dec 2026 16:06:50 +0000",
+      "timestamp": 1797869210.0
+    },
+    {
+      "title": "Will Tommy DeVito play vs. the Chiefs? Patriots QB listed as questionable ahead of 'MNF' matchup",
+      "url": "https://www.cbssports.com/nfl/news/will-tommy-devito-play-vs-chiefs-patriots-monday-night-football/",
+      "source": "CBS NFL",
+      "published": "Mon, 21 Dec 2026 15:49:02 +0000",
+      "timestamp": 1797868142.0
+    },
+    {
+      "title": "Titans' Carnell Tate considered week-to-week after injury vs. Indianapolis, per report",
+      "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+      "source": "CBS NFL",
+      "published": "Mon, 21 Dec 2026 15:38:46 +0000",
+      "timestamp": 1797867526.0
+    },
     {
       "title": "Baseball Hall of Fame: The holdover starting pitchers, from Félix Hernández to Mark Buehrle",
       "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-starting-pitchers-felix-hernandez-mark-buehrle-cole-hamels-andy-pettitte/",
@@ -10,46 +59,11 @@
       "timestamp": 1797861638.0
     },
     {
-      "title": "Chiefs-Patriots: Can Mahomes, Walker III bounce back against frisky, injured Patriots team?",
-      "url": "https://www.cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds/",
-      "source": "CBS NFL",
-      "published": "Mon, 21 Dec 2026 13:11:52 +0000",
-      "timestamp": 1797858712.0
-    },
-    {
-      "title": "Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings",
-      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-      "source": "CBS NFL",
-      "published": "Mon, 21 Dec 2026 03:47:44 +0000",
-      "timestamp": 1797824864.0
-    },
-    {
-      "title": "Joe Milton injury update: Eagles QB has high ankle sprain, potentially ending his season",
-      "url": "https://www.cbssports.com/nfl/news/joe-milton-injury-update-eagles-qb-high-ankle-sprain/",
-      "source": "CBS NFL",
-      "published": "Mon, 21 Dec 2026 00:16:51 +0000",
-      "timestamp": 1797812211.0
-    },
-    {
       "title": "2026 by the numbers: The Year in Prospects",
       "url": "https://www.mlb.com/news/mlb-pipeline-2026-by-the-numbers",
       "source": "MLB",
       "published": "Sun, 20 Dec 2026 23:55:00 GMT",
       "timestamp": 1797810900.0
-    },
-    {
-      "title": "Titans' Carnell Tate ruled out after suffering injury in first quarter vs. Colts",
-      "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
-      "source": "CBS NFL",
-      "published": "Sun, 20 Dec 2026 19:49:05 +0000",
-      "timestamp": 1797796145.0
-    },
-    {
-      "title": "Stefon Diggs reaches historic milestone as Commanders aim to catch Giants in NFC East race",
-      "url": "https://www.cbssports.com/nfl/news/commanders-stefon-diggs-reaches-historic-milestone-career-receptions/",
-      "source": "CBS NFL",
-      "published": "Sun, 20 Dec 2026 19:43:15 +0000",
-      "timestamp": 1797795795.0
     },
     {
       "title": "250 for 250: Top 10 records that define baseball",
@@ -197,20 +211,6 @@
       "source": "CBS NBA",
       "published": "Wed, 16 Dec 2026 21:47:10 +0000",
       "timestamp": 1797457630.0
-    },
-    {
-      "title": "Why Paul Skenes doesn't seem interested in discussing a contract extension with the Pirates",
-      "url": "https://www.cbssports.com/mlb/news/paul-skenes-pirates-contract-extension-negotiations-free-agency/",
-      "source": "CBS MLB",
-      "published": "Wed, 16 Dec 2026 16:23:02 +0000",
-      "timestamp": 1797438182.0
-    },
-    {
-      "title": "NBA rumors: Warriors would trade Draymond Green before Jimmy Butler; Knicks 'aggressive' in big-man pursuit",
-      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/",
-      "source": "CBS NBA",
-      "published": "Wed, 16 Dec 2026 14:40:39 +0000",
-      "timestamp": 1797432039.0
     }
   ]
 }
