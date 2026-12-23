@@ -1,20 +1,27 @@
 {
-  "updated_at": "2026-12-22T23:09:45.333877+00:00",
+  "updated_at": "2026-12-23T06:03:11.631407+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "These 10 prospects improved their stock the most in 2026",
+      "url": "https://www.mlb.com/news/mlb-prospects-rising-stock-after-2026-season",
+      "source": "MLB",
+      "published": "Wed, 23 Dec 2026 04:43:00 GMT",
+      "timestamp": 1798000980.0
+    },
+    {
+      "title": "We can thank Bing Crosby for recording Game 7 of the 1960 World Series",
+      "url": "https://www.mlb.com/news/bing-crosby-1960-world-series-game-7",
+      "source": "MLB",
+      "published": "Wed, 23 Dec 2026 04:35:46 GMT",
+      "timestamp": 1798000546.0
+    },
     {
       "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
       "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
       "source": "CBS NBA",
       "published": "Tue, 22 Dec 2026 18:14:38 +0000",
       "timestamp": 1797963278.0
-    },
-    {
-      "title": "PSA service raises questions after LeBron James rookie card grade changed following sale",
-      "url": "https://insider.cards/story/psa-service-raises-questions-after-lebron-james-rookie-card-grade-d03d01/",
-      "source": "Hobby",
-      "published": "Tue, 22 Dec 2026 16:48:44 +0000",
-      "timestamp": 1797958124.0
     },
     {
       "title": "Topps Makes Major AJ Dybantsa Announcement Ahead of Chrome Release",
@@ -115,13 +122,6 @@
       "timestamp": 1797915587.0
     },
     {
-      "title": "The 3 Must-See Refractors from 1998 Topps Finest Basketball",
-      "url": "https://insider.cards/story/the-3-must-see-refractors-from-1998-topps-finest-basketball-f9c01e/",
-      "source": "Hobby",
-      "published": "Tue, 22 Dec 2026 01:50:00 +0000",
-      "timestamp": 1797904200.0
-    },
-    {
       "title": "The Story of 2026 Topps Stadium Club Football",
       "url": "https://insider.cards/story/2026-topps-stadium-club-baseball-preview-and-review-is-it-worth-buying-351089/",
       "source": "Hobby",
@@ -185,6 +185,13 @@
       "timestamp": 1797868142.0
     },
     {
+      "title": "Titans' Carnell Tate considered week-to-week after injury vs. Indianapolis, per report",
+      "url": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+      "source": "CBS NFL",
+      "published": "Mon, 21 Dec 2026 15:38:46 +0000",
+      "timestamp": 1797867526.0
+    },
+    {
       "title": "Baseball Hall of Fame: The holdover starting pitchers, from Félix Hernández to Mark Buehrle",
       "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-starting-pitchers-felix-hernandez-mark-buehrle-cole-hamels-andy-pettitte/",
       "source": "CBS MLB",
@@ -199,18 +206,11 @@
       "timestamp": 1797810900.0
     },
     {
-      "title": "250 for 250: Top 10 records that define baseball",
-      "url": "https://www.mlb.com/news/top-records-that-define-baseball",
-      "source": "MLB",
-      "published": "Sun, 20 Dec 2026 04:15:00 GMT",
-      "timestamp": 1797740100.0
-    },
-    {
-      "title": "This trade for a Double-A righty changed the Braves' organization forever",
-      "url": "https://www.mlb.com/news/john-smoltz-trade-to-braves-from-tigers",
-      "source": "MLB",
-      "published": "Sun, 20 Dec 2026 03:56:41 GMT",
-      "timestamp": 1797739001.0
+      "title": "2026 Topps Finest Football Checklist And Hobby Box Preview",
+      "url": "https://insider.cards/story/2026-topps-finest-football-archives-9cfe5d/",
+      "source": "Hobby",
+      "published": "Sun, 20 Dec 2026 15:07:16 +0000",
+      "timestamp": 1797779236.0
     }
   ]
 }
