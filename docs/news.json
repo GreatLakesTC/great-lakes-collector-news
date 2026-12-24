@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-24T06:08:57.549967+00:00",
+  "updated_at": "2026-12-24T13:56:08.764346+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "A holiday gift idea for every NBA team: Blockbuster trades, better health, a little luck and more",
+      "url": "https://www.cbssports.com/nba/news/nba-christmas-wish-list-2026/",
+      "source": "CBS NBA",
+      "published": "Thu, 24 Dec 2026 13:30:16 +0000",
+      "timestamp": 1798119016.0
+    },
+    {
+      "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+      "source": "CBS NFL",
+      "published": "Thu, 24 Dec 2026 13:15:36 +0000",
+      "timestamp": 1798118136.0
+    },
     {
       "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
       "url": "https://www.cbssports.com/nfl/news/eagles-saquon-barkley-out-for-season-injury-2026/",
@@ -22,13 +36,6 @@
       "source": "CBS NFL",
       "published": "Wed, 23 Dec 2026 20:56:27 +0000",
       "timestamp": 1798059387.0
-    },
-    {
-      "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
-      "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
-      "source": "CBS NFL",
-      "published": "Wed, 23 Dec 2026 19:14:03 +0000",
-      "timestamp": 1798053243.0
     },
     {
       "title": "Cam Schlittler Cards: 1st Bowman and Rookie Guide",
@@ -73,13 +80,6 @@
       "timestamp": 1798031965.0
     },
     {
-      "title": "The Best 1st Bowman & Rookie Cards Of Jacob Misiorowski",
-      "url": "https://insider.cards/story/the-best-1st-bowman-and-rookie-cards-of-jacob-misiorowski-a50acd/",
-      "source": "Hobby",
-      "published": "Wed, 23 Dec 2026 05:20:37 +0000",
-      "timestamp": 1798003237.0
-    },
-    {
       "title": "These 10 prospects improved their stock the most in 2026",
       "url": "https://www.mlb.com/news/mlb-prospects-rising-stock-after-2026-season",
       "source": "MLB",
@@ -120,13 +120,6 @@
       "source": "CBS NFL",
       "published": "Tue, 22 Dec 2026 15:13:06 +0000",
       "timestamp": 1797952386.0
-    },
-    {
-      "title": "Pujols & Molina Lead Latin Hall Class, Topps Cuts Cards, Shoki Oda Stays Home | Back to the Bullpen",
-      "url": "https://insider.cards/story/pujols-and-molina-lead-latin-hall-class-topps-cuts-cards-shoki-oda-a16ec6/",
-      "source": "Hobby",
-      "published": "Tue, 22 Dec 2026 15:11:00 +0000",
-      "timestamp": 1797952260.0
     },
     {
       "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
@@ -211,6 +204,13 @@
       "source": "Hobby",
       "published": "Sun, 20 Dec 2026 15:07:16 +0000",
       "timestamp": 1797779236.0
+    },
+    {
+      "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
+      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
+      "source": "CBS NBA",
+      "published": "Sat, 19 Dec 2026 21:25:17 +0000",
+      "timestamp": 1797715517.0
     }
   ]
 }
