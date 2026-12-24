@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-24T13:56:08.764346+00:00",
+  "updated_at": "2026-12-24T22:57:46.163894+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
+      "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
+      "source": "CBS NFL",
+      "published": "Thu, 24 Dec 2026 19:16:38 +0000",
+      "timestamp": 1798139798.0
+    },
     {
       "title": "A holiday gift idea for every NBA team: Blockbuster trades, better health, a little luck and more",
       "url": "https://www.cbssports.com/nba/news/nba-christmas-wish-list-2026/",
@@ -10,11 +17,25 @@
       "timestamp": 1798119016.0
     },
     {
+      "title": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
+      "url": "https://www.cbssports.com/mlb/news/mlb-christmas-wish-list-2026/",
+      "source": "CBS MLB",
+      "published": "Thu, 24 Dec 2026 13:20:47 +0000",
+      "timestamp": 1798118447.0
+    },
+    {
       "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
       "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
       "source": "CBS NFL",
       "published": "Thu, 24 Dec 2026 13:15:36 +0000",
       "timestamp": 1798118136.0
+    },
+    {
+      "title": "Panini's Must-See Case Hits, Whammy! and Slammy!",
+      "url": "https://insider.cards/story/paninis-must-see-case-hits-whammy-and-slammy-e6d7f4/",
+      "source": "Hobby",
+      "published": "Thu, 24 Dec 2026 12:00:04 +0000",
+      "timestamp": 1798113604.0
     },
     {
       "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
@@ -36,13 +57,6 @@
       "source": "CBS NFL",
       "published": "Wed, 23 Dec 2026 20:56:27 +0000",
       "timestamp": 1798059387.0
-    },
-    {
-      "title": "Cam Schlittler Cards: 1st Bowman and Rookie Guide",
-      "url": "https://insider.cards/story/cam-schlittler-cards-1st-bowman-and-rookie-guide-313d17/",
-      "source": "Hobby",
-      "published": "Wed, 23 Dec 2026 18:05:48 +0000",
-      "timestamp": 1798049148.0
     },
     {
       "title": "Bobby Shantz, oldest living former MVP & WS champ, dies at 101",
@@ -73,11 +87,11 @@
       "timestamp": 1798033539.0
     },
     {
-      "title": "eBay Standard Envelope Spells Savings On Sports Cards [Updated 2023]",
-      "url": "https://insider.cards/story/ebay-standard-envelope-spells-savings-on-sports-cards-updated-2023-49ed91/",
+      "title": "2026 Topps Chrome Marvel Studios Review: Doctor Doom Takes Over",
+      "url": "https://insider.cards/story/2026-topps-chrome-marvel-studios-review-doctor-doom-takes-over-6d926b/",
       "source": "Hobby",
-      "published": "Wed, 23 Dec 2026 13:19:25 +0000",
-      "timestamp": 1798031965.0
+      "published": "Wed, 23 Dec 2026 09:58:00 +0000",
+      "timestamp": 1798019880.0
     },
     {
       "title": "These 10 prospects improved their stock the most in 2026",
@@ -115,46 +129,11 @@
       "timestamp": 1797953631.0
     },
     {
-      "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
-      "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
-      "source": "CBS NFL",
-      "published": "Tue, 22 Dec 2026 15:13:06 +0000",
-      "timestamp": 1797952386.0
-    },
-    {
-      "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
-      "url": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-      "source": "CBS NFL",
-      "published": "Tue, 22 Dec 2026 15:00:06 +0000",
-      "timestamp": 1797951606.0
-    },
-    {
-      "title": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
-      "url": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
-      "source": "CBS NFL",
-      "published": "Tue, 22 Dec 2026 14:42:16 +0000",
-      "timestamp": 1797950536.0
-    },
-    {
       "title": "Ranking the most successful MLB free-agent contracts of the century: Adrián Beltré, Jon Lester, a clear No. 1",
       "url": "https://www.cbssports.com/mlb/news/most-successful-mlb-free-agent-contracts-of-the-century/",
       "source": "CBS MLB",
       "published": "Tue, 22 Dec 2026 14:00:54 +0000",
       "timestamp": 1797948054.0
-    },
-    {
-      "title": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start",
-      "url": "https://www.cbssports.com/nfl/news/steelers-starting-qb-will-howard-what-to-know-first-nfl-start/",
-      "source": "CBS NFL",
-      "published": "Tue, 22 Dec 2026 13:54:13 +0000",
-      "timestamp": 1797947653.0
-    },
-    {
-      "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
-      "source": "CBS NFL",
-      "published": "Tue, 22 Dec 2026 04:59:47 +0000",
-      "timestamp": 1797915587.0
     },
     {
       "title": "2026 Topps Stadium Club Football Review: Photography, Rookie Chases And What We Know So Far",
@@ -171,13 +150,6 @@
       "timestamp": 1797878460.0
     },
     {
-      "title": "2026-27 Topps Chrome Basketball Archives",
-      "url": "https://insider.cards/story/2026-27-topps-chrome-basketball-archives-c05035/",
-      "source": "Hobby",
-      "published": "Mon, 21 Dec 2026 16:09:00 +0000",
-      "timestamp": 1797869340.0
-    },
-    {
       "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
       "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/",
       "source": "CBS NBA",
@@ -192,18 +164,11 @@
       "timestamp": 1797861638.0
     },
     {
-      "title": "2026 Topps Chrome Marvel Studios Review & Checklist",
-      "url": "https://insider.cards/story/2026-topps-chrome-marvel-studios-review-and-checklist-baf8cf/",
-      "source": "Hobby",
-      "published": "Mon, 21 Dec 2026 09:58:00 +0000",
-      "timestamp": 1797847080.0
-    },
-    {
       "title": "2026 Topps Finest Football Checklist And Hobby Box Preview",
       "url": "https://insider.cards/story/2026-topps-finest-football-archives-9cfe5d/",
       "source": "Hobby",
-      "published": "Sun, 20 Dec 2026 15:07:16 +0000",
-      "timestamp": 1797779236.0
+      "published": "Sun, 20 Dec 2026 19:02:19 +0000",
+      "timestamp": 1797793339.0
     },
     {
       "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
@@ -211,6 +176,41 @@
       "source": "CBS NBA",
       "published": "Sat, 19 Dec 2026 21:25:17 +0000",
       "timestamp": 1797715517.0
+    },
+    {
+      "title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
+      "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
+      "source": "CBS NBA",
+      "published": "Sat, 19 Dec 2026 20:27:08 +0000",
+      "timestamp": 1797712028.0
+    },
+    {
+      "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
+      "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
+      "source": "CBS NBA",
+      "published": "Sat, 19 Dec 2026 19:10:09 +0000",
+      "timestamp": 1797707409.0
+    },
+    {
+      "title": "Japanese pitching sensation Shoki Oda signs with NPB's Yomiuri Giants despite strong interest from MLB teams",
+      "url": "https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/",
+      "source": "CBS MLB",
+      "published": "Sat, 19 Dec 2026 16:38:11 +0000",
+      "timestamp": 1797698291.0
+    },
+    {
+      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
+      "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
+      "source": "CBS NBA",
+      "published": "Fri, 18 Dec 2026 21:13:00 +0000",
+      "timestamp": 1797628380.0
+    },
+    {
+      "title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
+      "url": "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/",
+      "source": "CBS NBA",
+      "published": "Fri, 18 Dec 2026 16:05:33 +0000",
+      "timestamp": 1797609933.0
     }
   ]
 }
