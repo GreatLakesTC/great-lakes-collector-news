@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-25T06:03:22.303436+00:00",
+  "updated_at": "2026-12-25T13:50:24.882318+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "The Best Sports Card Boxes To Buy With Your Christmas Money This Year",
+      "url": "https://insider.cards/story/the-best-sports-card-boxes-to-buy-with-your-christmas-money-this-year-ed50ee/",
+      "source": "Hobby",
+      "published": "Fri, 25 Dec 2026 06:01:00 +0000",
+      "timestamp": 1798178460.0
+    },
     {
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
       "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
@@ -204,13 +211,6 @@
       "source": "CBS MLB",
       "published": "Sat, 19 Dec 2026 16:38:11 +0000",
       "timestamp": 1797698291.0
-    },
-    {
-      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
-      "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
-      "source": "CBS NBA",
-      "published": "Fri, 18 Dec 2026 21:13:00 +0000",
-      "timestamp": 1797628380.0
     }
   ]
 }
