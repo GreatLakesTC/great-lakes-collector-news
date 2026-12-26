@@ -1,12 +1,21 @@
 {
-  "updated_at": "2026-12-26T17:39:03.789495+00:00",
-  "count": 20,
+  "updated_at": "2026-12-26T21:46:13.879593+00:00",
+  "count": 19,
   "counts": {
-    "Fantasy NFL": 15,
+    "Fantasy NFL": 14,
     "Fantasy NBA": 5,
     "Fantasy MLB": 0
   },
   "articles": [
+    {
+      "title": "Fantasy Football Week 16 Player Grades & Start/Sit Advice (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-16-player-grades-start-sit-advice-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-26T18:28:10+00:00",
+      "timestamp": 1798309690,
+      "summary": "Josh Allen (A+) is the top-graded quarterback in our Week 16 fantasy football Quick Grades, while Jahmyr Gibbs, Kenneth Walker III, and Chuba Hubbard all earn A+ grades at running back. Jaxon..."
+    },
     {
       "title": "5 Fantasy Football Waiver Wire Stashes: Week 16 (2026)",
       "url": "https://www.fantasypros.com/2026/12/5-fantasy-football-waiver-wire-stashes-week-16-2026/",
@@ -17,58 +26,94 @@
       "summary": "Before Sunday's Week 16 games, consider using an open bench spot to get ahead of next week's fantasy football waiver wire rush. Here are five players to stash, all rostered in fewer than 40% of..."
     },
     {
+      "title": "Amon-Ra St. Brown: Questionable for MNF",
+      "url": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-26T12:53:00+00:00",
+      "timestamp": 1798289580,
+      "summary": "St. Brown (ribs) is listed as questionable for Monday's game against the Giants. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Alex Sarr: Stuffs stat sheet in victory",
+      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-26T12:46:00+00:00",
+      "timestamp": 1798289160,
+      "summary": "Sarr supplied 24 points (10-18 FG, 4-7 3Pt, 0-3 FT), 10 rebounds, four blocks and four steals across 32 minutes in Saturday's 123-113 win over Portland. Visit RotoWire.com for more analysis on..."
+    },
+    {
       "title": "6 Fantasy Football Waiver Wire Pickups & Injury Replacements (Week 16)",
       "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-waiver-wire-pickups-injury-replacements-week-16-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
       "published": "2026-12-26T12:31:22+00:00",
       "timestamp": 1798288282,
-      "summary": "A late injury can send you back to the waiver wire just when you thought your fantasy football lineup was set. If you need a replacement for the semifinals, here are six players you can still pick..."
+      "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
     },
     {
-      "title": "Pat Freiermuth: Ruled out for Week 16",
-      "url": "https://www.rotowire.com//football/player/pat-freiermuth-15267",
+      "title": "Samaje Perine: Cincinnati's RB1 sans Brown",
+      "url": "https://www.rotowire.com//football/player/samaje-perine-11698",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-26T09:22:00+00:00",
-      "timestamp": 1798276920,
-      "summary": "Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports. Visit RotoWire.com for more..."
+      "published": "2026-12-26T12:14:00+00:00",
+      "timestamp": 1798287240,
+      "summary": "Perine is on track to be the Bengals' top running back against the Colts on Saturday due to the absence of Chase Brown (ankle), Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit..."
     },
     {
-      "title": "Amon-Ra St. Brown: Participating in Saturday's walkthrough",
-      "url": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
+      "title": "Chase Brown: Inactive for Saturday's game",
+      "url": "https://www.rotowire.com//football/player/chase-brown-16934",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-26T09:18:00+00:00",
-      "timestamp": 1798276680,
-      "summary": "Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for more analysis on..."
+      "published": "2026-12-26T12:09:00+00:00",
+      "timestamp": 1798286940,
+      "summary": "Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Kyshawn George: Ruled out Saturday",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "title": "Darryn Peterson: Will be re-evaluated in one week",
+      "url": "https://www.rotowire.com//basketball/player/darryn-peterson-6924",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-26T09:08:00+00:00",
-      "timestamp": 1798276080,
-      "summary": "George (groin) has been ruled out for Saturday's game against Portland. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-26T12:06:00+00:00",
+      "timestamp": 1798286760,
+      "summary": "Peterson (adductor) will be re-evaluated in one week. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Anthony Davis: Won't play Saturday",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "title": "Lauri Markkanen: Good to go Saturday",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-26T09:07:00+00:00",
-      "timestamp": 1798276020,
-      "summary": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-26T01:17:00+00:00",
+      "timestamp": 1798247820,
+      "summary": "Markkanen (calf) is available for Saturday's game against Indiana. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Davante Adams: Still affected by hamstring issue",
-      "url": "https://www.rotowire.com//football/player/davante-adams-9455",
+      "title": "Jusuf Nurkic: Out Saturday",
+      "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-26T01:14:00+00:00",
+      "timestamp": 1798247640,
+      "summary": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Daniel Jones: Elevated from practice squad",
+      "url": "https://www.rotowire.com//football/player/daniel-jones-13491",
       "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-26T05:48:00+00:00",
-      "timestamp": 1798264080,
-      "summary": "When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but..."
+      "published": "2026-12-26T01:05:00+00:00",
+      "timestamp": 1798247100,
+      "summary": "Jones was elevated from Atlanta's practice squad Saturday ahead of Sunday's game against the Buccaneers. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Ja Morant: Drops 35 points in return",
+      "url": "https://www.rotowire.com//basketball/player/ja-morant-4761",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-26T01:00:00+00:00",
+      "timestamp": 1798246800,
+      "summary": "Morant tallied 35 points (12-26 FG, 3-8 3Pt, 8-9 FT), eight rebounds and nine assists over 36 minutes in Saturday's 123-113 loss to the Wizards. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Fantasy Football Week 16 Start/Sit Advice: 16 Sleepers & Duds",
@@ -107,51 +152,6 @@
       "summary": "My bold predictions ran well last week, with two of three correct. My season ledger now sits at 12-32-1. My weekly goal for the bold predictions is to get each one right. Of course, if that were..."
     },
     {
-      "title": "VJ Edgecombe: Strong two-way effort",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-25T10:22:00+00:00",
-      "timestamp": 1798194120,
-      "summary": "Edgecombe recorded 21 points (8-12 FG, 1-3 3Pt, 4-5 FT), six rebounds, four assists, one block and two steals over 31 minutes during Friday's 126-104 win over the Lakers. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Matthew Stafford: Ragged performance in Week 16 loss",
-      "url": "https://www.rotowire.com//football/player/matthew-stafford-5971",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-25T10:16:00+00:00",
-      "timestamp": 1798193760,
-      "summary": "Stafford completed 24 of 41 passes for 191 yards with no touchdowns and two interceptions and rushed once for no gain in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more..."
-    },
-    {
-      "title": "Sam Darnold: Efficient performance in win",
-      "url": "https://www.rotowire.com//football/player/sam-darnold-12490",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-25T10:10:00+00:00",
-      "timestamp": 1798193400,
-      "summary": "Darnold completed 19 of 23 passes for 173 yards with one touchdown and no interceptions and rushed twice for three yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Jayson Tatum: Dominates in crushing win",
-      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-25T09:36:00+00:00",
-      "timestamp": 1798191360,
-      "summary": "Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Jaden McDaniels: Leads Minnesota in scoring Friday",
-      "url": "https://www.rotowire.com//basketball/player/jaden-mcdaniels-5221",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-25T09:34:00+00:00",
-      "timestamp": 1798191240,
-      "summary": "McDaniels finished with 22 points (10-19 FG, 2-3 3Pt), five rebounds, three assists and one steal over 36 minutes in Friday's 114-107 loss to Oklahoma City. Visit RotoWire.com for more analysis on..."
-    },
-    {
       "title": "Fantasy Football Rankings & Start/Sit Advice: Week 16 (2026)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-rankings-start-sit-advice-week-16-2026/",
       "source": "FantasyPros",
@@ -177,15 +177,6 @@
       "published": "2026-12-24T12:14:20+00:00",
       "timestamp": 1798114460,
       "summary": "Welcome to Week 16 of the fantasy football season. Today, we dive into six smash starts for Week 16 fantasy football lineups. However, first, let me explain how I differentiate a smash start..."
-    },
-    {
-      "title": "6 Fantasy Football Lineup Landmines: Start/Sit Advice (Week 16)",
-      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-lineup-landmines-start-sit-advice-week-16-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-24T12:13:10+00:00",
-      "timestamp": 1798114390,
-      "summary": "Arguably, the most frustrating thing in fantasy football is seeing someone in your starting lineup struggle that week. Therefore, the logic behind this article is simple - identify fantasy..."
     }
   ]
 }
