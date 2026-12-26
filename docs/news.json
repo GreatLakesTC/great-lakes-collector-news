@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-26T05:55:41.026950+00:00",
+  "updated_at": "2026-12-26T13:07:47.724924+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Vince Carter's Rare Rookie Card Value Has Tripled Since 2020",
+      "url": "https://insider.cards/story/vince-carters-rare-rookie-card-value-has-tripled-since-2020-099436/",
+      "source": "Hobby",
+      "published": "Sat, 26 Dec 2026 07:28:00 +0000",
+      "timestamp": 1798270080.0
+    },
+    {
+      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+      "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+      "source": "CBS NBA",
+      "published": "Sat, 26 Dec 2026 06:53:17 +0000",
+      "timestamp": 1798267997.0
+    },
     {
       "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
       "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
@@ -197,20 +211,6 @@
       "source": "CBS MLB",
       "published": "Sat, 12 Dec 2026 15:23:08 +0000",
       "timestamp": 1797088988.0
-    },
-    {
-      "title": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
-      "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
-      "source": "CBS MLB",
-      "published": "Fri, 11 Dec 2026 15:18:13 +0000",
-      "timestamp": 1797002293.0
-    },
-    {
-      "title": "Jon Lester's Hall of Fame case: Three-time World Series champion broke curses, but rarely records",
-      "url": "https://www.cbssports.com/mlb/news/jon-lester-hall-of-fame-case/",
-      "source": "CBS MLB",
-      "published": "Fri, 11 Dec 2026 14:15:19 +0000",
-      "timestamp": 1796998519.0
     }
   ]
 }
