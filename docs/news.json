@@ -1,34 +1,20 @@
 {
-  "updated_at": "2026-12-25T22:57:52.013374+00:00",
+  "updated_at": "2026-12-26T05:55:41.026950+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+      "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
+      "source": "CBS NFL",
+      "published": "Fri, 25 Dec 2026 23:13:17 +0000",
+      "timestamp": 1798240397.0
+    },
     {
       "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
       "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/",
       "source": "CBS NBA",
       "published": "Fri, 25 Dec 2026 22:26:24 +0000",
       "timestamp": 1798237584.0
-    },
-    {
-      "title": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
-      "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
-      "source": "CBS NFL",
-      "published": "Fri, 25 Dec 2026 22:18:00 +0000",
-      "timestamp": 1798237080.0
-    },
-    {
-      "title": "The Best Case Hit or SSP Sports Card of 2026",
-      "url": "https://insider.cards/story/the-best-case-hit-or-ssp-sports-card-of-2026-882062/",
-      "source": "Hobby",
-      "published": "Fri, 25 Dec 2026 17:01:32 +0000",
-      "timestamp": 1798218092.0
-    },
-    {
-      "title": "The Best Sports Card Boxes To Buy With Your Christmas Money This Year",
-      "url": "https://insider.cards/story/the-best-sports-card-boxes-to-buy-with-your-christmas-money-this-year-ed50ee/",
-      "source": "Hobby",
-      "published": "Fri, 25 Dec 2026 06:01:00 +0000",
-      "timestamp": 1798178460.0
     },
     {
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
@@ -64,6 +50,13 @@
       "source": "CBS MLB",
       "published": "Thu, 24 Dec 2026 13:20:47 +0000",
       "timestamp": 1798118447.0
+    },
+    {
+      "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+      "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+      "source": "CBS NFL",
+      "published": "Thu, 24 Dec 2026 13:15:36 +0000",
+      "timestamp": 1798118136.0
     },
     {
       "title": "Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end",
@@ -113,13 +106,6 @@
       "source": "MLB",
       "published": "Wed, 23 Dec 2026 04:43:00 GMT",
       "timestamp": 1798000980.0
-    },
-    {
-      "title": "We can thank Bing Crosby for recording Game 7 of the 1960 World Series",
-      "url": "https://www.mlb.com/news/bing-crosby-1960-world-series-game-7",
-      "source": "MLB",
-      "published": "Wed, 23 Dec 2026 04:35:46 GMT",
-      "timestamp": 1798000546.0
     },
     {
       "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
@@ -211,6 +197,20 @@
       "source": "CBS MLB",
       "published": "Sat, 12 Dec 2026 15:23:08 +0000",
       "timestamp": 1797088988.0
+    },
+    {
+      "title": "MLBPA rejects league's proposal to shorten regular season, expand playoffs during CBA negotiations, per report",
+      "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-shorten-regular-season-playoff-expansion/",
+      "source": "CBS MLB",
+      "published": "Fri, 11 Dec 2026 15:18:13 +0000",
+      "timestamp": 1797002293.0
+    },
+    {
+      "title": "Jon Lester's Hall of Fame case: Three-time World Series champion broke curses, but rarely records",
+      "url": "https://www.cbssports.com/mlb/news/jon-lester-hall-of-fame-case/",
+      "source": "CBS MLB",
+      "published": "Fri, 11 Dec 2026 14:15:19 +0000",
+      "timestamp": 1796998519.0
     }
   ]
 }
