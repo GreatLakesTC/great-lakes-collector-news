@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:39:20.107452+00:00",
+  "updated_at": "2026-12-27T18:02:09.959771+00:00",
   "count": 20,
   "counts": {
     "Fantasy NFL": 15,
@@ -8,13 +8,121 @@
   },
   "articles": [
     {
+      "title": "Onyeka Okongwu: Team-high 29 not enough Saturday",
+      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-27T12:21:00+00:00",
+      "timestamp": 1798374060,
+      "summary": "Okongwu logged 29 points (11-16 FG, 3-5 3Pt, 4-4 FT), eight rebounds, three assists and one block in 33 minutes during Saturday's 111-107 loss to Charlotte. Visit RotoWire.com for more analysis on..."
+    },
+    {
+      "title": "Fantasy Football: Last-Minute Advice for Week 16 (2026)",
+      "url": "https://www.fantasypros.com/2026/12/fantasy-football-last-minute-advice-for-week-16-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T12:15:29+00:00",
+      "timestamp": 1798373729,
+      "summary": "We're here for three straight hours leading up to kickoff with live coverage to get you ready for NFL Sunday and help you dominate your fantasy football league. We'll be here for all your..."
+    },
+    {
+      "title": "Week 16 Fantasy Football Expert Rankings & Start/Sit Advice (2026)",
+      "url": "https://www.fantasypros.com/2026/12/week-16-fantasy-football-expert-rankings-start-sit-advice-2026/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T12:15:26+00:00",
+      "timestamp": 1798373726,
+      "summary": "Making a last-minute start/sit decision for Week 16? Our free Who Should I Start? tool lets you compare players before kickoff. Below are the latest half-PPR rankings for quarterbacks, running..."
+    },
+    {
+      "title": "Brandon Miller: Contributes 19 points in Saturday's win",
+      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-27T12:14:00+00:00",
+      "timestamp": 1798373640,
+      "summary": "Miller ended with 19 points (7-15 FG, 2-4 3Pt, 3-3 FT), five rebounds and seven assists over 36 minutes during Saturday's 111-107 win over the Hawks. Visit RotoWire.com for more analysis on this..."
+    },
+    {
+      "title": "Kyshawn George: Ruled out Sunday",
+      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-27T09:40:00+00:00",
+      "timestamp": 1798364400,
+      "summary": "George (groin) has been ruled out for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Anthony Davis: Not listed on injury report",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-27T09:38:00+00:00",
+      "timestamp": 1798364280,
+      "summary": "Davis (back) isn't listed on the injury report for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Kel'el Ware: Good to go Sunday",
+      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
+      "source": "RotoWire",
+      "sport": "Fantasy NBA",
+      "published": "2026-12-27T08:51:00+00:00",
+      "timestamp": 1798361460,
+      "summary": "Ware (hamstring) is available for Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Jalen Coker: Active in Week 16",
+      "url": "https://www.rotowire.com//football/player/jalen-coker-17976",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T08:42:00+00:00",
+      "timestamp": 1798360920,
+      "summary": "Coker (quadriceps) is listed as active Sunday at Pittsburgh, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tommy DeVito: Active for Sunday's game versus Jets",
+      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T08:39:00+00:00",
+      "timestamp": 1798360740,
+      "summary": "DeVito (chest/ribs) is listed as active for Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Rhamondre Stevenson: Active for Sunday's game",
+      "url": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T08:37:00+00:00",
+      "timestamp": 1798360620,
+      "summary": "Stevenson (knee) is listed as active for Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Amon-Ra St. Brown: Week 16 status still TBD",
+      "url": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T08:33:00+00:00",
+      "timestamp": 1798360380,
+      "summary": "St. Brown (ribs) remains listed as questionable but believes he can play in Monday's game against the Giants, though the Lions aren't yet confident that the wideout will be available, Adam..."
+    },
+    {
+      "title": "Kyle Monangai: Expected absence of 2-to-4 weeks",
+      "url": "https://www.rotowire.com//football/player/kyle-monangai-18520",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T08:16:00+00:00",
+      "timestamp": 1798359360,
+      "summary": "Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more..."
+    },
+    {
       "title": "Fantasy Football Week 16 Player Grades & Start/Sit Advice (2026)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-16-player-grades-start-sit-advice-2026/",
       "source": "FantasyPros",
       "sport": "Fantasy NFL",
       "published": "2026-12-26T18:28:10+00:00",
       "timestamp": 1798309690,
-      "summary": "Josh Allen (A+) is the top-graded quarterback in our Week 16 fantasy football Quick Grades, while Jahmyr Gibbs, Kenneth Walker III, and Chuba Hubbard all earn A+ grades at running back. Jaxon..."
+      "summary": "Josh Allen (A+) is the top-graded quarterback in our Week 16 fantasy football Quick Grades, while Jahmyr Gibbs and Chuba Hubbard both earn A+ grades at running back. Jaxon Smith-Njigba, Ja'Marr..."
     },
     {
       "title": "5 Fantasy Football Waiver Wire Stashes: Week 16 (2026)",
@@ -33,96 +141,6 @@
       "published": "2026-12-26T12:31:22+00:00",
       "timestamp": 1798288282,
       "summary": "Fantasy football can be an extremely fun game to play. It can also be highly frustrating at times. Nothing is more annoying than needing to make a last-minute waiver-wire move because someone in..."
-    },
-    {
-      "title": "Stefon Diggs: Limited to one catch in win",
-      "url": "https://www.rotowire.com//football/player/stefon-diggs-10133",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-26T09:25:00+00:00",
-      "timestamp": 1798277100,
-      "summary": "Diggs brought in his only target for seven yards in the Commanders' 17-10 win over the Vikings on Saturday. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Desmond Bane: Continues impressive scoring stretch",
-      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-26T09:24:00+00:00",
-      "timestamp": 1798277040,
-      "summary": "Bane racked up 29 points (9-16 FG, 3-9 3Pt, 8-8 FT), two rebounds, six assists and one block in 38 minutes during Saturday's 94-84 win over Toronto. Visit RotoWire.com for more analysis on this..."
-    },
-    {
-      "title": "Collin Murray-Boyles: Outstanding defensive production Saturday",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-26T09:22:00+00:00",
-      "timestamp": 1798276920,
-      "summary": "Murray-Boyles supplied 12 points (5-8 FG, 1-2 3Pt, 1-1 FT), nine rebounds, two assists, four steals and two blocks in 27 minutes during Saturday's 94-84 loss to Orlando. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Immanuel Quickley: Registers season-high four steals",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-26T09:21:00+00:00",
-      "timestamp": 1798276860,
-      "summary": "Quickley recorded 17 points (7-22 FG, 0-9 3Pt, 3-4 FT), five rebounds, six assists and four steals in 35 minutes during Saturday's 94-84 loss to the Magic. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "RJ Barrett: Leads Toronto with 28 points",
-      "url": "https://www.rotowire.com//basketball/player/rj-barrett-4767",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-26T09:19:00+00:00",
-      "timestamp": 1798276740,
-      "summary": "Barrett amassed 28 points (12-21 FG, 1-5 3Pt, 3-6 FT), nine rebounds and five assists in 38 minutes during Saturday's 94-84 loss to Orlando. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jordan Mason: Generates 65 scrimmage yards in loss",
-      "url": "https://www.rotowire.com//football/player/jordan-mason-16163",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-26T09:16:00+00:00",
-      "timestamp": 1798276560,
-      "summary": "Mason rushed 10 times for 52 yards and brought in both targets for 13 yards in the Vikings' 17-10 loss to the Commanders on Saturday. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Jeremiah Fears: Solid offensive showing in loss",
-      "url": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-26T09:16:00+00:00",
-      "timestamp": 1798276560,
-      "summary": "Fears delivered 15 points (4-11 FG, 0-2 3Pt, 7-8 FT), five rebounds and four assists in 32 minutes during Saturday's 113-110 loss to Brooklyn. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Aaron Jones: Productive as lead back in loss",
-      "url": "https://www.rotowire.com//football/player/aaron-jones-11763",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-26T09:12:00+00:00",
-      "timestamp": 1798276320,
-      "summary": "Jones rushed 13 times for 71 yards and brought in all three targets for 24 yards in the Vikings' 17-10 loss to the Commanders on Saturday. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Kirk Cousins: Throws back-breaking INT in loss",
-      "url": "https://www.rotowire.com//football/player/kirk-cousins-8057",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-26T09:08:00+00:00",
-      "timestamp": 1798276080,
-      "summary": "Cousins completed 27 of 36 passes for 231 yards with no touchdowns and one interception while adding a one-yard touchdown on his one rush attempt in the Vikings' 17-10 loss to the Commanders on..."
-    },
-    {
-      "title": "Antonio Williams: Records game-winning TD on Saturday",
-      "url": "https://www.rotowire.com//football/player/antonio-williams-19237",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-26T08:54:00+00:00",
-      "timestamp": 1798275240,
-      "summary": "Williams brought in five of six targets for 103 yards and a touchdown in the Commanders' 17-10 win over the Vikings on Saturday. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Fantasy Football Week 16 Start/Sit Advice: 16 Sleepers & Duds",
@@ -168,24 +186,6 @@
       "published": "2026-12-25T08:03:32+00:00",
       "timestamp": 1798185812,
       "summary": "Merry Christmas! Week 16 of the fantasy football season is underway, and fantasy football championships are within reach. With a Christmas Day NFL slate and more games throughout the holiday..."
-    },
-    {
-      "title": "The Primer: Week 16 Edition (2026 Fantasy Football)",
-      "url": "https://www.fantasypros.com/2026/12/the-primer-week-16-edition-2026-fantasy-football/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-24T12:25:07+00:00",
-      "timestamp": 1798115107,
-      "summary": "The Primer is presented by Leaguebase. Leaguebase is the private clubhouse for the one league that actually matters: the one with a decade of rivalries and inside jokes behind it. Connect your..."
-    },
-    {
-      "title": "6 Fantasy Football Smash Starts: Week 16 (2026)",
-      "url": "https://www.fantasypros.com/2026/12/6-fantasy-football-smash-starts-week-16-2026/",
-      "source": "FantasyPros",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-24T12:14:20+00:00",
-      "timestamp": 1798114460,
-      "summary": "Welcome to Week 16 of the fantasy football season. Today, we dive into six smash starts for Week 16 fantasy football lineups. However, first, let me explain how I differentiate a smash start..."
     }
   ]
 }
