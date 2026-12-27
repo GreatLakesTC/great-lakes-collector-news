@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:02:09.959771+00:00",
+  "updated_at": "2026-12-27T22:13:06.922161+00:00",
   "count": 20,
   "counts": {
     "Fantasy NFL": 15,
@@ -7,15 +7,6 @@
     "Fantasy MLB": 0
   },
   "articles": [
-    {
-      "title": "Onyeka Okongwu: Team-high 29 not enough Saturday",
-      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
-      "source": "RotoWire",
-      "sport": "Fantasy NBA",
-      "published": "2026-12-27T12:21:00+00:00",
-      "timestamp": 1798374060,
-      "summary": "Okongwu logged 29 points (11-16 FG, 3-5 3Pt, 4-4 FT), eight rebounds, three assists and one block in 33 minutes during Saturday's 111-107 loss to Charlotte. Visit RotoWire.com for more analysis on..."
-    },
     {
       "title": "Fantasy Football: Last-Minute Advice for Week 16 (2026)",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-last-minute-advice-for-week-16-2026/",
@@ -35,85 +26,94 @@
       "summary": "Making a last-minute start/sit decision for Week 16? Our free Who Should I Start? tool lets you compare players before kickoff. Below are the latest half-PPR rankings for quarterbacks, running..."
     },
     {
-      "title": "Brandon Miller: Contributes 19 points in Saturday's win",
-      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+      "title": "Baker Mayfield: Bounces back in Week 16 win",
+      "url": "https://www.rotowire.com//football/player/baker-mayfield-12619",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T02:06:00+00:00",
+      "timestamp": 1798337160,
+      "summary": "Mayfield completed 23 of 30 passes for 212 yards with one touchdown and no interceptions and rushed three times for 16 yards in the Buccaneers' 26-9 win over the Falcons on Sunday. Visit..."
+    },
+    {
+      "title": "Cade Klubnik: Tosses two TDs after Geno hurt knee",
+      "url": "https://www.rotowire.com//football/player/cade-klubnik-19284",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T02:06:00+00:00",
+      "timestamp": 1798337160,
+      "summary": "Klubnik completed 18 of 27 passes for 260 yards and two touchdowns while rushing once for seven yards after replacing Geno Smith (knee) in the first quarter of Sunday's 34-0 win over the Patriots...."
+    },
+    {
+      "title": "Zay Flowers: Five catches in Week 16 win",
+      "url": "https://www.rotowire.com//football/player/zay-flowers-16919",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T02:00:00+00:00",
+      "timestamp": 1798336800,
+      "summary": "Flowers brought in five of 10 targets for 59 yards in the Ravens' 23-20 overtime win over the Browns on Sunday. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Sean Tucker: Excels in workhorse role",
+      "url": "https://www.rotowire.com//football/player/sean-tucker-16728",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T01:55:00+00:00",
+      "timestamp": 1798336500,
+      "summary": "Tucker rushed 30 times for 125 yards and a touchdown and brought in three of four targets for four yards in the Buccaneers' 26-9 win over the Falcons on Sunday. Visit RotoWire.com for more..."
+    },
+    {
+      "title": "Breece Hall: Records 80 yards but loses costly fumble",
+      "url": "https://www.rotowire.com//football/player/breece-hall-15810",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-27T01:55:00+00:00",
+      "timestamp": 1798336500,
+      "summary": "Hall rushed 21 times for 65 yards and caught two of three targets for 15 yards in Sunday's 34-0 win over the Patriots. He also lost a fumble. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Trey Murphy: Under minutes restriction Sunday",
+      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-27T12:14:00+00:00",
-      "timestamp": 1798373640,
-      "summary": "Miller ended with 19 points (7-15 FG, 2-4 3Pt, 3-3 FT), five rebounds and seven assists over 36 minutes during Saturday's 111-107 win over the Hawks. Visit RotoWire.com for more analysis on this..."
+      "published": "2026-12-27T01:43:00+00:00",
+      "timestamp": 1798335780,
+      "summary": "Murphy is available but will be under a minutes restriction during Sunday's game against the Knicks, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this..."
     },
     {
-      "title": "Kyshawn George: Ruled out Sunday",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "title": "Mikel Brown: Operating on minutes restriction Sunday",
+      "url": "https://www.rotowire.com//basketball/player/mikel-brown-6929",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-27T09:40:00+00:00",
-      "timestamp": 1798364400,
-      "summary": "George (groin) has been ruled out for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-27T01:38:00+00:00",
+      "timestamp": 1798335480,
+      "summary": "Brown will operate under a minutes restriction in Sunday's game against the Knicks, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Anthony Davis: Not listed on injury report",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "title": "Brandon Ingram: Won't play Sunday",
+      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-27T09:38:00+00:00",
-      "timestamp": 1798364280,
-      "summary": "Davis (back) isn't listed on the injury report for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-27T01:21:00+00:00",
+      "timestamp": 1798334460,
+      "summary": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Kel'el Ware: Good to go Sunday",
-      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
+      "title": "Darius Garland: Out Sunday",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-27T08:51:00+00:00",
-      "timestamp": 1798361460,
-      "summary": "Ware (hamstring) is available for Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-27T01:19:00+00:00",
+      "timestamp": 1798334340,
+      "summary": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Jalen Coker: Active in Week 16",
-      "url": "https://www.rotowire.com//football/player/jalen-coker-17976",
+      "title": "Scottie Barnes: Remains out for Monday",
+      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
       "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-27T08:42:00+00:00",
-      "timestamp": 1798360920,
-      "summary": "Coker (quadriceps) is listed as active Sunday at Pittsburgh, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Tommy DeVito: Active for Sunday's game versus Jets",
-      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-27T08:39:00+00:00",
-      "timestamp": 1798360740,
-      "summary": "DeVito (chest/ribs) is listed as active for Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Rhamondre Stevenson: Active for Sunday's game",
-      "url": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-27T08:37:00+00:00",
-      "timestamp": 1798360620,
-      "summary": "Stevenson (knee) is listed as active for Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Amon-Ra St. Brown: Week 16 status still TBD",
-      "url": "https://www.rotowire.com//football/player/amon-ra-st-brown-15332",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-27T08:33:00+00:00",
-      "timestamp": 1798360380,
-      "summary": "St. Brown (ribs) remains listed as questionable but believes he can play in Monday's game against the Giants, though the Lions aren't yet confident that the wideout will be available, Adam..."
-    },
-    {
-      "title": "Kyle Monangai: Expected absence of 2-to-4 weeks",
-      "url": "https://www.rotowire.com//football/player/kyle-monangai-18520",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-27T08:16:00+00:00",
-      "timestamp": 1798359360,
-      "summary": "Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more..."
+      "sport": "Fantasy NBA",
+      "published": "2026-12-27T01:16:00+00:00",
+      "timestamp": 1798334160,
+      "summary": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports. Visit RotoWire.com for more analysis on this update."
     },
     {
       "title": "Fantasy Football Week 16 Player Grades & Start/Sit Advice (2026)",
