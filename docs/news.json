@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:48:29.633286+00:00",
+  "updated_at": "2026-12-27T13:21:22.911244+00:00",
   "count": 30,
   "articles": [
     {
@@ -10,18 +10,32 @@
       "timestamp": 1798347600.0
     },
     {
+      "title": "‘One of the Coolest Cards in Sports History,’ ‘So Corny’ — Fans Have Mixed Feelings As Topps Reveals Historic LeBron James-Bronny James Dual Autograph Card",
+      "url": "https://insider.cards/story/one-of-the-coolest-cards-in-sports-history-so-corny-fans-have-mixed-8d7933/",
+      "source": "Hobby",
+      "published": "Sun, 27 Dec 2026 03:57:00 +0000",
+      "timestamp": 1798343820.0
+    },
+    {
+      "title": "Topps reveals incredible LeBron James, Bronny James autograph card",
+      "url": "https://insider.cards/story/topps-reveals-incredible-lebron-james-bronny-james-autograph-card-322b77/",
+      "source": "Hobby",
+      "published": "Sun, 27 Dec 2026 02:24:00 +0000",
+      "timestamp": 1798338240.0
+    },
+    {
+      "title": "Russell Wilson 133/146 Topps Prime Quad Relic",
+      "url": "https://insider.cards/story/russell-wilson-133-146-topps-prime-quad-relic-8e2808/",
+      "source": "Hobby",
+      "published": "Sat, 26 Dec 2026 21:46:38 +0000",
+      "timestamp": 1798321598.0
+    },
+    {
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
       "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
       "source": "CBS NBA",
       "published": "Sat, 26 Dec 2026 18:26:48 +0000",
       "timestamp": 1798309608.0
-    },
-    {
-      "title": "Topps Holiday Football: The Christmas Cards NFL Fans Are Opening",
-      "url": "https://insider.cards/story/topps-holiday-football-the-christmas-cards-nfl-fans-are-opening-e5ccb1/",
-      "source": "Hobby",
-      "published": "Sat, 26 Dec 2026 18:14:00 +0000",
-      "timestamp": 1798308840.0
     },
     {
       "title": "Sports Card Grading Costs Double",
@@ -64,13 +78,6 @@
       "source": "CBS NFL",
       "published": "Thu, 24 Dec 2026 22:45:40 +0000",
       "timestamp": 1798152340.0
-    },
-    {
-      "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
-      "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
-      "source": "CBS NFL",
-      "published": "Thu, 24 Dec 2026 19:16:38 +0000",
-      "timestamp": 1798139798.0
     },
     {
       "title": "A holiday gift idea for every NBA team: Blockbuster trades, better health, a little luck and more",
@@ -204,13 +211,6 @@
       "source": "CBS MLB",
       "published": "Fri, 11 Dec 2026 15:18:13 +0000",
       "timestamp": 1797002293.0
-    },
-    {
-      "title": "Jon Lester's Hall of Fame case: Three-time World Series champion broke curses, but rarely records",
-      "url": "https://www.cbssports.com/mlb/news/jon-lester-hall-of-fame-case/",
-      "source": "CBS MLB",
-      "published": "Fri, 11 Dec 2026 14:15:19 +0000",
-      "timestamp": 1796998519.0
     }
   ]
 }
