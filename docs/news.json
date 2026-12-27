@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-26T21:51:50.716673+00:00",
+  "updated_at": "2026-12-27T05:48:29.633286+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "The New Mexico gas station owner who once was home run king",
+      "url": "https://www.mlb.com/news/joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
+      "source": "MLB",
+      "published": "Sun, 27 Dec 2026 05:00:00 GMT",
+      "timestamp": 1798347600.0
+    },
     {
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
       "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
@@ -59,6 +66,13 @@
       "timestamp": 1798152340.0
     },
     {
+      "title": "Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report",
+      "url": "https://www.cbssports.com/nfl/news/alex-singleton-injury-broncos-lb-leading-tackler-out-playoffs-ankle-surgery-report/",
+      "source": "CBS NFL",
+      "published": "Thu, 24 Dec 2026 19:16:38 +0000",
+      "timestamp": 1798139798.0
+    },
+    {
       "title": "A holiday gift idea for every NBA team: Blockbuster trades, better health, a little luck and more",
       "url": "https://www.cbssports.com/nba/news/nba-christmas-wish-list-2026/",
       "source": "CBS NBA",
@@ -80,13 +94,6 @@
       "timestamp": 1798059644.0
     },
     {
-      "title": "Bobby Shantz, oldest living former MVP & WS champ, dies at 101",
-      "url": "https://www.mlb.com/news/bobby-shantz-dies-at-101",
-      "source": "MLB",
-      "published": "Wed, 23 Dec 2026 17:29:07 GMT",
-      "timestamp": 1798046947.0
-    },
-    {
       "title": "Bobby Shantz dies at 101: 1952 American League MVP was the last living member of Philadelphia Athletics",
       "url": "https://www.cbssports.com/mlb/news/bobby-shantz-dies-101-mvp-philadelphia-athletics-yankees-world-series/",
       "source": "CBS MLB",
@@ -106,13 +113,6 @@
       "source": "CBS NBA",
       "published": "Wed, 23 Dec 2026 13:45:39 +0000",
       "timestamp": 1798033539.0
-    },
-    {
-      "title": "These 10 prospects improved their stock the most in 2026",
-      "url": "https://www.mlb.com/news/mlb-prospects-rising-stock-after-2026-season",
-      "source": "MLB",
-      "published": "Wed, 23 Dec 2026 04:43:00 GMT",
-      "timestamp": 1798000980.0
     },
     {
       "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
