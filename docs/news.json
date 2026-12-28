@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-28T06:40:19.153705+00:00",
+  "updated_at": "2026-12-28T22:30:07.031473+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
+      "url": "https://www.cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension/",
+      "source": "CBS NFL",
+      "published": "Mon, 28 Dec 2026 20:33:46 +0000",
+      "timestamp": 1798490026.0
+    },
+    {
+      "title": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
+      "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
+      "source": "CBS NFL",
+      "published": "Mon, 28 Dec 2026 20:02:50 +0000",
+      "timestamp": 1798488170.0
+    },
+    {
+      "title": "Jaw-Dropper: 2026 Panini Prizm Football Packs a Punch",
+      "url": "https://insider.cards/story/jaw-dropper-2026-panini-prizm-football-packs-a-punch-d29430/",
+      "source": "Hobby",
+      "published": "Mon, 28 Dec 2026 19:46:12 +0000",
+      "timestamp": 1798487172.0
+    },
+    {
+      "title": "FLAWLESS FIFA WORLD CUP 2026™ SPRINTS ONTO PANINI BLOCKCHAIN",
+      "url": "https://insider.cards/story/flawless-fifa-world-cup-2026tm-sprints-onto-panini-blockchain-fb486d/",
+      "source": "Hobby",
+      "published": "Mon, 28 Dec 2026 17:56:12 +0000",
+      "timestamp": 1798480572.0
+    },
+    {
+      "title": "CeeDee Lamb in concussion protocol: What Cowboys injury means for Week 17, NFC East race",
+      "url": "https://www.cbssports.com/nfl/news/ceedee-lamb-concussion-protocol-cowboys-injury-means-week-17-nfc-east/",
+      "source": "CBS NFL",
+      "published": "Mon, 28 Dec 2026 17:25:53 +0000",
+      "timestamp": 1798478753.0
+    },
+    {
+      "title": "Mike Vrabel provides update on Drake Maye as Patriots QB continues to recover from fibula injury",
+      "url": "https://www.cbssports.com/nfl/news/mike-vrabel-update-drake-maye-patriots-qb-fibula-injury/",
+      "source": "CBS NFL",
+      "published": "Mon, 28 Dec 2026 17:07:10 +0000",
+      "timestamp": 1798477630.0
+    },
+    {
+      "title": "David Ortiz claims he was victim in loan scheme that used his name to target teenage baseball prospects",
+      "url": "https://www.cbssports.com/mlb/news/david-ortiz-predatory-loan-scheme-interest-rates-dominican-republic/",
+      "source": "CBS MLB",
+      "published": "Mon, 28 Dec 2026 16:14:38 +0000",
+      "timestamp": 1798474478.0
+    },
+    {
+      "title": "MLB rumors: Yankees fielded plenty of trade calls, plus Cubs' post-lockout targets and a Cardinals priority",
+      "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-will-warren-ryan-weathers-cubs-cardinals/",
+      "source": "CBS MLB",
+      "published": "Mon, 28 Dec 2026 15:53:12 +0000",
+      "timestamp": 1798473192.0
+    },
+    {
+      "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/",
+      "source": "CBS NBA",
+      "published": "Mon, 28 Dec 2026 15:24:20 +0000",
+      "timestamp": 1798471460.0
+    },
+    {
+      "title": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
+      "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/",
+      "source": "CBS NBA",
+      "published": "Mon, 28 Dec 2026 15:12:53 +0000",
+      "timestamp": 1798470773.0
+    },
+    {
+      "title": "19-year-old Marlins prospect Pedro Montero dies in motorcycle accident",
+      "url": "https://www.cbssports.com/mlb/news/marlins-pedro-montero-motorcycle-accident/",
+      "source": "CBS MLB",
+      "published": "Mon, 28 Dec 2026 15:09:06 +0000",
+      "timestamp": 1798470546.0
+    },
     {
       "title": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
@@ -17,48 +94,6 @@
       "timestamp": 1798414200.0
     },
     {
-      "title": "Mike McCarthy changing Steelers' starting QBs again following Sunday's disaster vs. Panthers",
-      "url": "https://www.cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers/",
-      "source": "CBS NFL",
-      "published": "Sun, 27 Dec 2026 22:33:59 +0000",
-      "timestamp": 1798410839.0
-    },
-    {
-      "title": "Jets QB Geno Smith suffers MCL injury in win over Patriots, will undergo further testing",
-      "url": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
-      "source": "CBS NFL",
-      "published": "Sun, 27 Dec 2026 21:42:17 +0000",
-      "timestamp": 1798407737.0
-    },
-    {
-      "title": "Brief Box Break: 2026 Bowman Signature Mega",
-      "url": "https://insider.cards/story/brief-box-break-2026-bowman-signature-mega-6c9104/",
-      "source": "Hobby",
-      "published": "Sun, 27 Dec 2026 21:26:29 +0000",
-      "timestamp": 1798406789.0
-    },
-    {
-      "title": "End the Year with Topps Black & White Baseball",
-      "url": "https://insider.cards/story/end-the-year-with-topps-black-and-white-baseball-6253f7/",
-      "source": "Hobby",
-      "published": "Sun, 27 Dec 2026 21:05:00 +0000",
-      "timestamp": 1798405500.0
-    },
-    {
-      "title": "Legend Of Zelda: Oracle Games Get Official 2027 Trading Cards In 40th Anniversary Panini Set",
-      "url": "https://insider.cards/story/legend-of-zelda-oracle-games-get-official-2027-trading-cards-in-40th-708f30/",
-      "source": "Hobby",
-      "published": "Sun, 27 Dec 2026 21:00:19 +0000",
-      "timestamp": 1798405219.0
-    },
-    {
-      "title": "Why One Specific 1949 Rookie Card Is Suddenly Worth More Than Ever",
-      "url": "https://insider.cards/story/why-one-specific-1949-rookie-card-is-suddenly-worth-more-than-ever-a52c22/",
-      "source": "Hobby",
-      "published": "Sun, 27 Dec 2026 20:41:19 +0000",
-      "timestamp": 1798404079.0
-    },
-    {
       "title": "Here are the breakout prospects of the year -- one for each team",
       "url": "https://www.mlb.com/news/one-breakout-prospect-from-each-mlb-club-2026",
       "source": "MLB",
@@ -66,25 +101,18 @@
       "timestamp": 1798403880.0
     },
     {
-      "title": "In 1957, Topps printed Johnny Unitas's rookie card; a near-mint copy just sold for a record $65,978, nearly $30,000 above the previous mark",
-      "url": "https://insider.cards/story/in-1957-topps-printed-johnny-unitass-rookie-card-a-near-mint-copy-just-3519f5/",
-      "source": "Hobby",
-      "published": "Sun, 27 Dec 2026 20:14:29 +0000",
-      "timestamp": 1798402469.0
-    },
-    {
-      "title": "2026 Topps Chrome Update MLB Debut Patch Tracker: Which 1/1 Cards Have Been Pulled?",
-      "url": "https://insider.cards/story/2026-topps-chrome-update-mlb-debut-patch-tracker-which-1-1-cards-have-8f0a5f/",
-      "source": "Hobby",
-      "published": "Sun, 27 Dec 2026 09:27:50 +0000",
-      "timestamp": 1798363670.0
-    },
-    {
       "title": "The New Mexico gas station owner who once was home run king",
       "url": "https://www.mlb.com/news/joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
       "source": "MLB",
       "published": "Sun, 27 Dec 2026 05:00:00 GMT",
       "timestamp": 1798347600.0
+    },
+    {
+      "title": "Topps reveals incredible LeBron James, Bronny James autograph card",
+      "url": "https://insider.cards/story/topps-reveals-incredible-lebron-james-bronny-james-autograph-card-322b77/",
+      "source": "Hobby",
+      "published": "Sun, 27 Dec 2026 02:24:00 +0000",
+      "timestamp": 1798338240.0
     },
     {
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
@@ -157,13 +185,6 @@
       "timestamp": 1797963278.0
     },
     {
-      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
-      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
-      "source": "CBS NBA",
-      "published": "Tue, 22 Dec 2026 15:45:27 +0000",
-      "timestamp": 1797954327.0
-    },
-    {
       "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
       "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
       "source": "CBS NBA",
@@ -178,20 +199,6 @@
       "timestamp": 1797948054.0
     },
     {
-      "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
-      "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/",
-      "source": "CBS NBA",
-      "published": "Mon, 21 Dec 2026 16:06:50 +0000",
-      "timestamp": 1797869210.0
-    },
-    {
-      "title": "Is 2026 Panini Prizm Football Worth $300 Without NFL Rookies?",
-      "url": "https://insider.cards/story/2026-panini-prizm-football-preview-a-new-era-for-football-card-5da6ff/",
-      "source": "Hobby",
-      "published": "Mon, 21 Dec 2026 15:45:00 +0000",
-      "timestamp": 1797867900.0
-    },
-    {
       "title": "Baseball Hall of Fame: The holdover starting pitchers, from Félix Hernández to Mark Buehrle",
       "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-starting-pitchers-felix-hernandez-mark-buehrle-cole-hamels-andy-pettitte/",
       "source": "CBS MLB",
@@ -204,13 +211,6 @@
       "source": "CBS MLB",
       "published": "Sat, 19 Dec 2026 16:38:11 +0000",
       "timestamp": 1797698291.0
-    },
-    {
-      "title": "Paul Skenes walks back comments about free agency, says long-term Pirates extension is not 'off the table'",
-      "url": "https://www.cbssports.com/mlb/news/paul-skenes-free-agency-pirates-extension-off-the-table/",
-      "source": "CBS MLB",
-      "published": "Thu, 17 Dec 2026 15:29:46 +0000",
-      "timestamp": 1797521386.0
     }
   ]
 }
