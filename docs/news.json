@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-28T22:30:07.031473+00:00",
+  "updated_at": "2026-12-29T07:10:59.850570+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "Jets QB Geno Smith suffers MCL sprain in win over Patriots, Week 17 status uncertain, per report",
+      "url": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
+      "source": "CBS NFL",
+      "published": "Tue, 29 Dec 2026 00:17:19 +0000",
+      "timestamp": 1798503439.0
+    },
     {
       "title": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
       "url": "https://www.cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension/",
@@ -87,13 +94,6 @@
       "timestamp": 1798423569.0
     },
     {
-      "title": "Jerry Rice's 1986 Topps Rookie Card Leads Weekly Top 5",
-      "url": "https://insider.cards/story/jerry-rices-1986-topps-rookie-card-leads-weekly-top-5-9504cb/",
-      "source": "Hobby",
-      "published": "Sun, 27 Dec 2026 23:30:00 +0000",
-      "timestamp": 1798414200.0
-    },
-    {
       "title": "Here are the breakout prospects of the year -- one for each team",
       "url": "https://www.mlb.com/news/one-breakout-prospect-from-each-mlb-club-2026",
       "source": "MLB",
@@ -106,13 +106,6 @@
       "source": "MLB",
       "published": "Sun, 27 Dec 2026 05:00:00 GMT",
       "timestamp": 1798347600.0
-    },
-    {
-      "title": "Topps reveals incredible LeBron James, Bronny James autograph card",
-      "url": "https://insider.cards/story/topps-reveals-incredible-lebron-james-bronny-james-autograph-card-322b77/",
-      "source": "Hobby",
-      "published": "Sun, 27 Dec 2026 02:24:00 +0000",
-      "timestamp": 1798338240.0
     },
     {
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
@@ -211,6 +204,13 @@
       "source": "CBS MLB",
       "published": "Sat, 19 Dec 2026 16:38:11 +0000",
       "timestamp": 1797698291.0
+    },
+    {
+      "title": "Paul Skenes walks back comments about free agency, says long-term Pirates extension is not 'off the table'",
+      "url": "https://www.cbssports.com/mlb/news/paul-skenes-free-agency-pirates-extension-off-the-table/",
+      "source": "CBS MLB",
+      "published": "Thu, 17 Dec 2026 15:29:46 +0000",
+      "timestamp": 1797521386.0
     }
   ]
 }
