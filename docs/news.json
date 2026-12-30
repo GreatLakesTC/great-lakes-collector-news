@@ -1,13 +1,111 @@
 {
-  "updated_at": "2026-12-30T06:33:35.799567+00:00",
+  "updated_at": "2026-12-30T19:34:49.210438+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "NBA Rookie Rankings: Darius Acuff Jr. remains No. 1, Mikel Brown Jr. enters list for the first time",
+      "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/",
+      "source": "CBS NBA",
+      "published": "Wed, 30 Dec 2026 18:15:22 +0000",
+      "timestamp": 1798654522.0
+    },
+    {
+      "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
+      "source": "CBS NBA",
+      "published": "Wed, 30 Dec 2026 16:30:13 +0000",
+      "timestamp": 1798648213.0
+    },
+    {
+      "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
+      "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/",
+      "source": "CBS NBA",
+      "published": "Wed, 30 Dec 2026 15:34:02 +0000",
+      "timestamp": 1798644842.0
+    },
+    {
+      "title": "Week 17 QB Power Rankings: Patrick Mahomes, Sam Darnold climb upwards as playoffs near",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-qb-power-rankings-patrick-mahomes-sam-darnold/",
+      "source": "CBS NFL",
+      "published": "Wed, 30 Dec 2026 15:02:58 +0000",
+      "timestamp": 1798642978.0
+    },
+    {
+      "title": "Ben Johnson 'not happy' with Zaire Franklin's actions that led to Kyle Monangai's injury",
+      "url": "https://www.cbssports.com/nfl/news/bears-ben-johnson-not-happy-packers-zaire-franklin-kyle-monangai-injury/",
+      "source": "CBS NFL",
+      "published": "Wed, 30 Dec 2026 15:01:47 +0000",
+      "timestamp": 1798642907.0
+    },
+    {
+      "title": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/",
+      "source": "CBS NBA",
+      "published": "Wed, 30 Dec 2026 14:30:27 +0000",
+      "timestamp": 1798641027.0
+    },
+    {
+      "title": "Ranking nine players who would have been free agents this offseason: Jesús Luzardo, Garrett Crochet and more",
+      "url": "https://www.cbssports.com/mlb/news/mlb-free-agency-extensions-luzardo-crochet-kirk/",
+      "source": "CBS MLB",
+      "published": "Wed, 30 Dec 2026 14:00:04 +0000",
+      "timestamp": 1798639204.0
+    },
+    {
+      "title": "Anthony Davis trade winners and losers; ranking top 10 NFL moments of 2026; CFP quarterfinal picks",
+      "url": "https://www.cbssports.com/nfl/news/anthony-davis-trade-winners-losers-ranking-nfl-moments-2026-cfp-quarterfinal-picks/",
+      "source": "CBS NBA",
+      "published": "Wed, 30 Dec 2026 13:47:20 +0000",
+      "timestamp": 1798638440.0
+    },
+    {
+      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
+      "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
+      "source": "CBS NFL",
+      "published": "Wed, 30 Dec 2026 13:16:59 +0000",
+      "timestamp": 1798636619.0
+    },
+    {
+      "title": "Ranking NFL MVP candidates into tiers: The seven finalists -- plus a defensive selection",
+      "url": "https://www.cbssports.com/nfl/news/ranking-nfl-mvp-candidates-into-tiers-seven-finalists/",
+      "source": "CBS NFL",
+      "published": "Wed, 30 Dec 2026 13:10:18 +0000",
+      "timestamp": 1798636218.0
+    },
+    {
+      "title": "2026 Topps Chrome Sapphire Baseball: Release & Checklist",
+      "url": "https://insider.cards/story/2026-topps-chrome-sapphire-baseball-release-and-checklist-69d979/",
+      "source": "Hobby",
+      "published": "Wed, 30 Dec 2026 12:28:03 +0000",
+      "timestamp": 1798633683.0
+    },
+    {
+      "title": "Top 10 NFL storylines of 2026: Aaron Rodgers-Steelers fallout, A.J. Brown trade, plus surprising MVP race",
+      "url": "https://www.cbssports.com/nfl/news/top-10-nfl-storylines-2026-aaron-rodgers-steelers-fallout-a-j-brown-trade/",
+      "source": "CBS NFL",
+      "published": "Wed, 30 Dec 2026 12:00:11 +0000",
+      "timestamp": 1798632011.0
+    },
     {
       "title": "20 exciting prospects set for professional debuts in 2027",
       "url": "https://www.mlb.com/news/top-prospects-set-for-minor-league-debuts-in-2027",
       "source": "MLB",
       "published": "Wed, 30 Dec 2026 05:12:00 GMT",
       "timestamp": 1798607520.0
+    },
+    {
+      "title": "2026 Topps Star Wars Masterwork Review and Checklist",
+      "url": "https://insider.cards/story/2026-topps-star-wars-masterwork-review-and-checklist-880917/",
+      "source": "Hobby",
+      "published": "Wed, 30 Dec 2026 05:09:18 +0000",
+      "timestamp": 1798607358.0
+    },
+    {
+      "title": "2026 Topps Star Wars Masterwork Review: A Premium Trip To A Galaxy Far, Far Away",
+      "url": "https://insider.cards/story/2026-topps-star-wars-masterwork-review-a-premium-trip-to-a-galaxy-far-248ae4/",
+      "source": "Hobby",
+      "published": "Wed, 30 Dec 2026 05:09:18 +0000",
+      "timestamp": 1798607358.0
     },
     {
       "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
@@ -17,18 +115,18 @@
       "timestamp": 1798594400.0
     },
     {
+      "title": "2026 Topps Chrome Update MLB Debut Patch Tracker: Which 1/1 Cards Have Been Pulled?",
+      "url": "https://insider.cards/story/2026-topps-chrome-update-mlb-debut-patch-tracker-which-1-1-cards-have-8f0a5f/",
+      "source": "Hobby",
+      "published": "Tue, 29 Dec 2026 23:59:46 +0000",
+      "timestamp": 1798588786.0
+    },
+    {
       "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
       "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
       "source": "CBS NBA",
       "published": "Tue, 29 Dec 2026 23:15:31 +0000",
       "timestamp": 1798586131.0
-    },
-    {
-      "title": "1953 Topps Baseball: Top Graded Sales of Mantle, Robinson, Paige & More",
-      "url": "https://insider.cards/story/1953-topps-baseball-top-graded-sales-of-mantle-robinson-paige-and-more-23eb6f/",
-      "source": "Hobby",
-      "published": "Tue, 29 Dec 2026 22:45:00 +0000",
-      "timestamp": 1798584300.0
     },
     {
       "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
@@ -45,20 +143,6 @@
       "timestamp": 1798582685.0
     },
     {
-      "title": "2026 Topps Chrome Update MLB Debut Patch Tracker: Which 1/1 Cards Have Been Pulled?",
-      "url": "https://insider.cards/story/2026-topps-chrome-update-mlb-debut-patch-tracker-which-1-1-cards-have-8f0a5f/",
-      "source": "Hobby",
-      "published": "Tue, 29 Dec 2026 22:11:22 +0000",
-      "timestamp": 1798582282.0
-    },
-    {
-      "title": "Should Giants explore QB market? Aaron Rodgers, Tua Tagovailoa among possibilities after J.J. McCarthy injury",
-      "url": "https://www.cbssports.com/nfl/news/giants-explore-qb-market-aaron-rodgers-tua-tagovailoa-j-j-mccarthy-injury/",
-      "source": "CBS NFL",
-      "published": "Tue, 29 Dec 2026 21:11:28 +0000",
-      "timestamp": 1798578688.0
-    },
-    {
       "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
       "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
       "source": "CBS NBA",
@@ -73,13 +157,6 @@
       "timestamp": 1798571219.0
     },
     {
-      "title": "- Topps España",
-      "url": "https://insider.cards/story/topps-espana-320fed/",
-      "source": "Hobby",
-      "published": "Tue, 29 Dec 2026 19:00:14 +0000",
-      "timestamp": 1798570814.0
-    },
-    {
       "title": "Prisco's NFL Week 17 Power Rankings: Seahawks surge back, but can they challenge the 49ers?",
       "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/",
       "source": "CBS NFL",
@@ -92,13 +169,6 @@
       "source": "CBS NBA",
       "published": "Tue, 29 Dec 2026 17:50:42 +0000",
       "timestamp": 1798566642.0
-    },
-    {
-      "title": "Topps Inception Football puts the newest NFL rookies on premium cards",
-      "url": "https://insider.cards/story/topps-inception-football-puts-the-newest-nfl-rookies-on-premium-cards-49c59b/",
-      "source": "Hobby",
-      "published": "Tue, 29 Dec 2026 17:47:00 +0000",
-      "timestamp": 1798566420.0
     },
     {
       "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
@@ -129,41 +199,6 @@
       "timestamp": 1798547850.0
     },
     {
-      "title": "2026-27 Topps Chrome Basketball Preview And Preorder Guide",
-      "url": "https://insider.cards/story/2026-27-topps-chrome-basketball-preview-and-preorder-guide-143ab7/",
-      "source": "Hobby",
-      "published": "Tue, 29 Dec 2026 07:19:57 +0000",
-      "timestamp": 1798528797.0
-    },
-    {
-      "title": "Jets QB Geno Smith suffers MCL sprain in win over Patriots, Week 17 status uncertain, per report",
-      "url": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
-      "source": "CBS NFL",
-      "published": "Tue, 29 Dec 2026 00:17:19 +0000",
-      "timestamp": 1798503439.0
-    },
-    {
-      "title": "Wemby Towers Over Top 5 Sports Cards of the Week",
-      "url": "https://insider.cards/story/wemby-towers-over-top-5-sports-cards-of-the-week-7c6dea/",
-      "source": "Hobby",
-      "published": "Mon, 28 Dec 2026 23:45:49 +0000",
-      "timestamp": 1798501549.0
-    },
-    {
-      "title": "How Cowboys can afford a George Pickens contract extension as Jerry Jones, Dak Prescott want to retain star WR",
-      "url": "https://www.cbssports.com/nfl/news/how-cowboys-can-afford-george-pickens-contract-extension/",
-      "source": "CBS NFL",
-      "published": "Mon, 28 Dec 2026 20:33:46 +0000",
-      "timestamp": 1798490026.0
-    },
-    {
-      "title": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
-      "url": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
-      "source": "CBS NFL",
-      "published": "Mon, 28 Dec 2026 20:02:50 +0000",
-      "timestamp": 1798488170.0
-    },
-    {
       "title": "David Ortiz claims he was victim in loan scheme that used his name to target teenage baseball prospects",
       "url": "https://www.cbssports.com/mlb/news/david-ortiz-predatory-loan-scheme-interest-rates-dominican-republic/",
       "source": "CBS MLB",
@@ -176,41 +211,6 @@
       "source": "CBS MLB",
       "published": "Mon, 28 Dec 2026 15:53:12 +0000",
       "timestamp": 1798473192.0
-    },
-    {
-      "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
-      "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/",
-      "source": "CBS NBA",
-      "published": "Mon, 28 Dec 2026 15:24:20 +0000",
-      "timestamp": 1798471460.0
-    },
-    {
-      "title": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
-      "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/",
-      "source": "CBS NBA",
-      "published": "Mon, 28 Dec 2026 15:12:53 +0000",
-      "timestamp": 1798470773.0
-    },
-    {
-      "title": "19-year-old Marlins prospect Pedro Montero dies in motorcycle accident",
-      "url": "https://www.cbssports.com/mlb/news/marlins-pedro-montero-motorcycle-accident/",
-      "source": "CBS MLB",
-      "published": "Mon, 28 Dec 2026 15:09:06 +0000",
-      "timestamp": 1798470546.0
-    },
-    {
-      "title": "Here are the breakout prospects of the year -- one for each team",
-      "url": "https://www.mlb.com/news/one-breakout-prospect-from-each-mlb-club-2026",
-      "source": "MLB",
-      "published": "Sun, 27 Dec 2026 20:38:00 GMT",
-      "timestamp": 1798403880.0
-    },
-    {
-      "title": "The New Mexico gas station owner who once was home run king",
-      "url": "https://www.mlb.com/news/joe-bauman-minor-league-home-run-king-who-hit-72-in-a-season",
-      "source": "MLB",
-      "published": "Sun, 27 Dec 2026 05:00:00 GMT",
-      "timestamp": 1798347600.0
     }
   ]
 }
