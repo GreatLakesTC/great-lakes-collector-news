@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:28:20.038247+00:00",
+  "updated_at": "2026-12-31T06:13:12.167489+00:00",
   "count": 20,
   "counts": {
     "Fantasy NFL": 15,
@@ -7,6 +7,15 @@
     "Fantasy MLB": 0
   },
   "articles": [
+    {
+      "title": "The 10 Most Intriguing Fantasy Football Players of Week 17",
+      "url": "https://www.fantasypros.com/2026/12/the-10-most-intriguing-fantasy-football-players-of-week-17/",
+      "source": "FantasyPros",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-30T22:14:23+00:00",
+      "timestamp": 1798668863,
+      "summary": "It's Week 17, and a lot of you are playing in at least one fantasy football championship game this week, so it's time for a pep talk. Here we go ... \"OK, Tiger, get out there and drink a lot of..."
+    },
     {
       "title": "Commemorate Your Fantasy Victory with TrophySmack",
       "url": "https://www.fantasypros.com/2026/12/commemorate-your-fantasy-victory-with-trophysmack/",
@@ -89,103 +98,94 @@
       "summary": "Brock Purdy had the highest Week 16 fantasy football playoff loss rate among FantasyPros users. Teams rostering him lost 69.7% of their matchups. Derrick Henry was close behind at 69.2%, followed..."
     },
     {
-      "title": "Cameron Boozer: Held to two points in loss",
-      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
+      "title": "Lauri Markkanen: Strong scoring display in loss",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-30T11:25:00+00:00",
-      "timestamp": 1798629900,
-      "summary": "Boozer finished with two points (0-4 FG, 2-2 FT), three rebounds and five assists over 25 minutes during Tuesday's 123-104 loss to the Spurs. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-30T10:09:00+00:00",
+      "timestamp": 1798625340,
+      "summary": "Markkanen finished with 24 points (7-16 FG, 5-11 3Pt, 5-5 FT), eight rebounds, one assist and two steals across 35 minutes in Wednesday's 115-111 loss to New York. Visit RotoWire.com for more..."
     },
     {
-      "title": "TreVeyon Henderson: Not practicing Wednesday",
-      "url": "https://www.rotowire.com//football/player/treveyon-henderson-18517",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-30T10:33:00+00:00",
-      "timestamp": 1798626780,
-      "summary": "Coach Mike Vrabel said that Henderson (illness) won't practice Wednesday, Taylor Kyles of CLNS Media reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "CeeDee Lamb: Remains in concussion protocol",
-      "url": "https://www.rotowire.com//football/player/ceedee-lamb-14411",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-30T10:26:00+00:00",
-      "timestamp": 1798626360,
-      "summary": "Head coach Brian Schottenheimer said Wednesday that Lamb is still in the concussion protocol, Patrik Walker of the Cowboys' official site reports. Visit RotoWire.com for more analysis on this update."
-    },
-    {
-      "title": "Bijan Robinson: Expects to play in Week 17",
-      "url": "https://www.rotowire.com//football/player/bijan-robinson-16739",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-30T10:00:00+00:00",
-      "timestamp": 1798624800,
-      "summary": "Robinson (knee) said Wednesday that he feels \"ready to go\" for Sunday's game versus the Saints, Daniel Flick of The Atlanta Journal-Constitution reports. Visit RotoWire.com for more analysis on..."
-    },
-    {
-      "title": "Klay Thompson: Drains four triples, swats three shots",
-      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
+      "title": "Jalen Brunson: Struggles with efficiency in win",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-30T09:57:00+00:00",
-      "timestamp": 1798624620,
-      "summary": "Thompson accumulated 13 points (4-9 FG, 4-8 3Pt, 1-1 FT), one rebound, one assist and three blocks over 26 minutes during Tuesday's 115-99 loss to the Mavericks. Visit RotoWire.com for more..."
+      "published": "2026-12-30T10:06:00+00:00",
+      "timestamp": 1798625160,
+      "summary": "Brunson registered 23 points (8-24 FG, 1-7 3Pt, 6-10 FT), four rebounds and six assists across 39 minutes in Wednesday's 115-111 win over the Jazz. Visit RotoWire.com for more analysis on this update."
     },
     {
-      "title": "Kyshawn George: Out for third straight game",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "title": "OG Anunoby: Paces Knicks in scoring",
+      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-30T09:50:00+00:00",
-      "timestamp": 1798624200,
-      "summary": "George (groin) has been ruled out for Wednesday's game against Toronto. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-30T09:55:00+00:00",
+      "timestamp": 1798624500,
+      "summary": "Anunoby posted 25 points (10-17 FG, 3-8 3Pt, 2-2 FT), eight rebounds, two assists, one steal and two blocks across 40 minutes in Wednesday's 115-111 win over Utah. Visit RotoWire.com for more..."
     },
     {
-      "title": "DJ Moore: To be listed as DNP in walk-through",
-      "url": "https://www.rotowire.com//football/player/dj-moore-12477",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-30T09:29:00+00:00",
-      "timestamp": 1798622940,
-      "summary": "Moore (knee) will be deemed non-participant in Wednesday's walk-through, per Bills head coach Joe Brady, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. Visit RotoWire.com for more analysis..."
-    },
-    {
-      "title": "Drake London: Progressing, but still in protocol",
-      "url": "https://www.rotowire.com//football/player/drake-london-15868",
-      "source": "RotoWire",
-      "sport": "Fantasy NFL",
-      "published": "2026-12-30T09:16:00+00:00",
-      "timestamp": 1798622160,
-      "summary": "Falcons head coach Kevin Stefanski said Wednesday that London remains in concussion protocol but is \"trending in the right direction,\" Marc Raimondi of ESPN.com reports. Visit RotoWire.com for..."
-    },
-    {
-      "title": "Michael Porter: Late addition to injury report",
-      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
+      "title": "Alperen Sengun: Sniffs triple-double Wednesday",
+      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-30T09:07:00+00:00",
-      "timestamp": 1798621620,
-      "summary": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit. Visit RotoWire.com for more analysis on this update."
+      "published": "2026-12-30T09:48:00+00:00",
+      "timestamp": 1798624080,
+      "summary": "Sengun collected 17 points (8-20 FG, 0-2 3Pt, 1-2 FT), 10 rebounds and nine assists across 34 minutes during Wednesday's 106-105 loss to Golden State. Visit RotoWire.com for more analysis on this..."
     },
     {
-      "title": "Giannis Antetokounmpo: Struggles with shooting efficiency",
-      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
+      "title": "Brandin Podziemski: Scores team-high 26 points prior to exit",
+      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
       "source": "RotoWire",
       "sport": "Fantasy NBA",
-      "published": "2026-12-30T08:52:00+00:00",
-      "timestamp": 1798620720,
-      "summary": "Antetokounmpo had 12 points (4-15 FG, 0-2 3Pt, 4-10 FT), nine rebounds, four assists and two steals across 34 minutes during Tuesday's 115-99 loss to Dallas. Visit RotoWire.com for more analysis..."
+      "published": "2026-12-30T09:41:00+00:00",
+      "timestamp": 1798623660,
+      "summary": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes. Visit RotoWire.com for more analysis on..."
     },
     {
-      "title": "Fantasy Football Start/Sit: Justice Hill, Audric Estime, Antonio Williams",
-      "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-justice-hill-audric-estime-antonio-williams-week-17-2026/",
-      "source": "FantasyPros",
+      "title": "Emanuel Wilson: Has shoulder injury",
+      "url": "https://www.rotowire.com//football/player/emanuel-wilson-17593",
+      "source": "RotoWire",
       "sport": "Fantasy NFL",
-      "published": "2026-12-30T08:34:13+00:00",
-      "timestamp": 1798619653,
-      "summary": "Justice Hill is the stronger half-PPR play of the two running backs, while Antonio Williams is a Week 17 WR3. Audric EstimÃ© offers touchdown upside if you need a deeper flex against Atlanta. Who..."
+      "published": "2026-12-30T03:58:00+00:00",
+      "timestamp": 1798603080,
+      "summary": "Wilson was limited Wednesday due to a shoulder injury, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Zach Charbonnet: Logs full practice Wednesday",
+      "url": "https://www.rotowire.com//football/player/zach-charbonnet-16897",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-30T03:51:00+00:00",
+      "timestamp": 1798602660,
+      "summary": "Charbonnet (concussion) practiced in full Wednesday, John Boyle of the Seahawks' official site reports. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Tommy DeVito: Limited in Wednesday's practice",
+      "url": "https://www.rotowire.com//football/player/tommy-devito-16797",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-30T03:10:00+00:00",
+      "timestamp": 1798600200,
+      "summary": "DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "Rhamondre Stevenson: Logs limited listing Wednesday",
+      "url": "https://www.rotowire.com//football/player/rhamondre-stevenson-15372",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-30T02:57:00+00:00",
+      "timestamp": 1798599420,
+      "summary": "Stevenson (knee) was officially listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update."
+    },
+    {
+      "title": "DeVonta Smith: Tending to calf injury",
+      "url": "https://www.rotowire.com//football/player/devonta-smith-15406",
+      "source": "RotoWire",
+      "sport": "Fantasy NFL",
+      "published": "2026-12-30T02:53:00+00:00",
+      "timestamp": 1798599180,
+      "summary": "Smith didn't practice Wednesday due to a calf injury. Visit RotoWire.com for more analysis on this update."
     }
   ]
 }
