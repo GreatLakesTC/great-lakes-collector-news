@@ -1,7 +1,14 @@
 {
-  "updated_at": "2027-01-02T06:22:29.814906+00:00",
+  "updated_at": "2027-01-02T18:25:44.784509+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "LeBron James records another triple-double, breaks his own record in first game as 42-year-old",
+      "url": "https://www.cbssports.com/nba/news/lebron-james-triple-double-record-76ers-bucks/",
+      "source": "CBS NBA",
+      "published": "Sat, 02 Jan 2027 14:48:55 +0000",
+      "timestamp": 1798901335.0
+    },
     {
       "title": "The 10 strangest trades in MLB history",
       "url": "https://www.mlb.com/news/strangest-trades-in-mlb-history",
@@ -17,18 +24,18 @@
       "timestamp": 1798862640.0
     },
     {
+      "title": "2026 Panini Flawless FIFA World Cup Soccer Review: Is It Worth $13,500?",
+      "url": "https://insider.cards/story/2026-panini-flawless-fifa-world-cup-soccer-review-is-it-worth-usd-13-500-6d9841/",
+      "source": "Hobby",
+      "published": "Sat, 02 Jan 2027 03:21:52 +0000",
+      "timestamp": 1798860112.0
+    },
+    {
       "title": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
       "source": "CBS NFL",
       "published": "Sat, 02 Jan 2027 02:55:17 +0000",
       "timestamp": 1798858517.0
-    },
-    {
-      "title": "Lewis Hamilton signs one-of-one Ferrari Topps card alongside hero Ayrton Senna",
-      "url": "https://insider.cards/story/lewis-hamilton-signs-one-of-one-ferrari-topps-card-alongside-hero-80cc3c/",
-      "source": "Hobby",
-      "published": "Sat, 02 Jan 2027 00:10:00 +0000",
-      "timestamp": 1798848600.0
     },
     {
       "title": "Lions' Jack Campbell provides notable update, says he's working to return from neck injury",
@@ -66,18 +73,11 @@
       "timestamp": 1798813619.0
     },
     {
-      "title": "Find Sports Card Shops & Dealers",
-      "url": "https://insider.cards/story/find-sports-card-shops-and-dealers-aca119/",
+      "title": "7 Predictions For The Sports Card Hobby In 2027",
+      "url": "https://insider.cards/story/7-predictions-for-the-sports-card-hobby-in-2027-0ffb77/",
       "source": "Hobby",
-      "published": "Fri, 01 Jan 2027 12:24:00 +0000",
-      "timestamp": 1798806240.0
-    },
-    {
-      "title": "2026 Panini Score-A-Treat Checklist Review",
-      "url": "https://insider.cards/story/2026-panini-score-a-treat-checklist-review-b8682e/",
-      "source": "Hobby",
-      "published": "Fri, 01 Jan 2027 10:58:28 +0000",
-      "timestamp": 1798801108.0
+      "published": "Fri, 01 Jan 2027 13:00:00 +0000",
+      "timestamp": 1798808400.0
     },
     {
       "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
@@ -106,34 +106,6 @@
       "source": "MLB",
       "published": "Thu, 31 Dec 2026 22:33:10 GMT",
       "timestamp": 1798756390.0
-    },
-    {
-      "title": "NFL on CBS breaks nearly 20-year-old record: Chiefs-49ers game becomes most-watched Sunday game in NFL history",
-      "url": "https://www.cbssports.com/nfl/news/cbs-breaks-nearly-20-year-old-record-chiefs-49ers-most-watched-sunday-game-history/",
-      "source": "CBS NFL",
-      "published": "Thu, 31 Dec 2026 17:23:03 +0000",
-      "timestamp": 1798737783.0
-    },
-    {
-      "title": "Pro Bowl roster snubs: Panthers historic trio ignored; Jordan Love, rookies deserved more love",
-      "url": "https://www.cbssports.com/nfl/news/nfl-pro-bowl-roster-snubs-panthers-bryce-young-chuba-hubbard-rookies/",
-      "source": "CBS NFL",
-      "published": "Thu, 31 Dec 2026 17:06:53 +0000",
-      "timestamp": 1798736813.0
-    },
-    {
-      "title": "NFL MVP rankings: He won't, but Jaxon Smith-Njigba should become first WR to win award",
-      "url": "https://www.cbssports.com/nfl/news/nfl-mvp-rankings-jaxon-smith-njigba-should-be-first-wr-to-win-award/",
-      "source": "CBS NFL",
-      "published": "Thu, 31 Dec 2026 14:42:04 +0000",
-      "timestamp": 1798728124.0
-    },
-    {
-      "title": "Giants explored reunion with former starter Daniel Jones after J.J. McCarthy injury, per report",
-      "url": "https://www.cbssports.com/nfl/news/giants-explored-reunion-with-falcons-daniel-jones-j-j-mccarthy-injury/",
-      "source": "CBS NFL",
-      "published": "Thu, 31 Dec 2026 14:02:35 +0000",
-      "timestamp": 1798725755.0
     },
     {
       "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
@@ -211,6 +183,34 @@
       "source": "MLB",
       "published": "Wed, 30 Dec 2026 05:12:00 GMT",
       "timestamp": 1798607520.0
+    },
+    {
+      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
+      "source": "CBS NBA",
+      "published": "Wed, 30 Dec 2026 01:33:20 +0000",
+      "timestamp": 1798594400.0
+    },
+    {
+      "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+      "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
+      "source": "CBS NBA",
+      "published": "Tue, 29 Dec 2026 23:15:31 +0000",
+      "timestamp": 1798586131.0
+    },
+    {
+      "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/",
+      "source": "CBS NBA",
+      "published": "Tue, 29 Dec 2026 22:32:38 +0000",
+      "timestamp": 1798583558.0
+    },
+    {
+      "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
+      "source": "CBS NBA",
+      "published": "Tue, 29 Dec 2026 20:21:09 +0000",
+      "timestamp": 1798575669.0
     }
   ]
 }
