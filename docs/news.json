@@ -1,7 +1,49 @@
 {
-  "updated_at": "2027-01-01T19:53:44.006181+00:00",
+  "updated_at": "2027-01-02T06:22:29.814906+00:00",
   "count": 30,
   "articles": [
+    {
+      "title": "The 10 strangest trades in MLB history",
+      "url": "https://www.mlb.com/news/strangest-trades-in-mlb-history",
+      "source": "MLB",
+      "published": "Sat, 02 Jan 2027 04:05:00 GMT",
+      "timestamp": 1798862700.0
+    },
+    {
+      "title": "A pitcher was traded for 60 cases of beer, and then quit",
+      "url": "https://www.mlb.com/news/the-pitcher-traded-for-60-cases-of-beer",
+      "source": "MLB",
+      "published": "Sat, 02 Jan 2027 04:04:00 GMT",
+      "timestamp": 1798862640.0
+    },
+    {
+      "title": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
+      "source": "CBS NFL",
+      "published": "Sat, 02 Jan 2027 02:55:17 +0000",
+      "timestamp": 1798858517.0
+    },
+    {
+      "title": "Lewis Hamilton signs one-of-one Ferrari Topps card alongside hero Ayrton Senna",
+      "url": "https://insider.cards/story/lewis-hamilton-signs-one-of-one-ferrari-topps-card-alongside-hero-80cc3c/",
+      "source": "Hobby",
+      "published": "Sat, 02 Jan 2027 00:10:00 +0000",
+      "timestamp": 1798848600.0
+    },
+    {
+      "title": "Lions' Jack Campbell provides notable update, says he's working to return from neck injury",
+      "url": "https://www.cbssports.com/nfl/news/lions-jack-campbell-neck-injury-update-full-mobility/",
+      "source": "CBS NFL",
+      "published": "Fri, 01 Jan 2027 23:22:13 +0000",
+      "timestamp": 1798845733.0
+    },
+    {
+      "title": "Bears TE Sam Roush played with lacerated kidney vs. Packers in Week 16, placed on injured reserve",
+      "url": "https://www.cbssports.com/nfl/news/bears-te-sam-roush-lacerated-kidney-packers-week-16-injured-reserve/",
+      "source": "CBS NFL",
+      "published": "Fri, 01 Jan 2027 20:10:52 +0000",
+      "timestamp": 1798834252.0
+    },
     {
       "title": "Aaron Glenn quiet on Geno Smith amid injury status. Should Cade Klubnik start Week 17 regardless?",
       "url": "https://www.cbssports.com/nfl/news/aaron-glenn-geno-smith-injury-status-cade-klubnik-start/",
@@ -24,11 +66,18 @@
       "timestamp": 1798813619.0
     },
     {
-      "title": "Sports Card Giant’s IPO Hint Comes at Fraught Moment for Wall Street",
-      "url": "https://insider.cards/story/sports-card-giants-ipo-hint-comes-at-fraught-moment-for-wall-street-768111/",
+      "title": "Find Sports Card Shops & Dealers",
+      "url": "https://insider.cards/story/find-sports-card-shops-and-dealers-aca119/",
       "source": "Hobby",
-      "published": "Fri, 01 Jan 2027 12:04:09 +0000",
-      "timestamp": 1798805049.0
+      "published": "Fri, 01 Jan 2027 12:24:00 +0000",
+      "timestamp": 1798806240.0
+    },
+    {
+      "title": "2026 Panini Score-A-Treat Checklist Review",
+      "url": "https://insider.cards/story/2026-panini-score-a-treat-checklist-review-b8682e/",
+      "source": "Hobby",
+      "published": "Fri, 01 Jan 2027 10:58:28 +0000",
+      "timestamp": 1798801108.0
     },
     {
       "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
@@ -50,13 +99,6 @@
       "source": "CBS NBA",
       "published": "Fri, 01 Jan 2027 00:54:56 +0000",
       "timestamp": 1798764896.0
-    },
-    {
-      "title": "2026 Topps Heritage Football Review: Checklist & Odds",
-      "url": "https://insider.cards/story/2026-topps-heritage-football-review-checklist-and-odds-7e51f4/",
-      "source": "Hobby",
-      "published": "Fri, 01 Jan 2027 00:43:31 +0000",
-      "timestamp": 1798764211.0
     },
     {
       "title": "10 prospect storylines to watch in 2027",
@@ -106,13 +148,6 @@
       "source": "CBS NBA",
       "published": "Thu, 31 Dec 2026 13:45:20 +0000",
       "timestamp": 1798724720.0
-    },
-    {
-      "title": "Week 17 Super Bowl stock report: Chiefs build compelling resume with win over 49ers, Broncos' luck runs out",
-      "url": "https://www.cbssports.com/nfl/news/week-17-super-bowl-stock-report-chiefs-over-49ers-broncos-luck-runs-out/",
-      "source": "CBS NFL",
-      "published": "Thu, 31 Dec 2026 12:48:57 +0000",
-      "timestamp": 1798721337.0
     },
     {
       "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
@@ -176,41 +211,6 @@
       "source": "MLB",
       "published": "Wed, 30 Dec 2026 05:12:00 GMT",
       "timestamp": 1798607520.0
-    },
-    {
-      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
-      "source": "CBS NBA",
-      "published": "Wed, 30 Dec 2026 01:33:20 +0000",
-      "timestamp": 1798594400.0
-    },
-    {
-      "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
-      "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
-      "source": "CBS NBA",
-      "published": "Tue, 29 Dec 2026 23:15:31 +0000",
-      "timestamp": 1798586131.0
-    },
-    {
-      "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/",
-      "source": "CBS NBA",
-      "published": "Tue, 29 Dec 2026 22:32:38 +0000",
-      "timestamp": 1798583558.0
-    },
-    {
-      "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
-      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
-      "source": "CBS NBA",
-      "published": "Tue, 29 Dec 2026 20:21:09 +0000",
-      "timestamp": 1798575669.0
-    },
-    {
-      "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-      "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/",
-      "source": "CBS NBA",
-      "published": "Tue, 29 Dec 2026 19:06:59 +0000",
-      "timestamp": 1798571219.0
     }
   ]
 }
